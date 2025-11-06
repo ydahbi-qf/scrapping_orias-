@@ -1,0 +1,48 @@
+2025-09-18 12:28:37.199 [info] Can't use the Electron fetcher in this environment.
+2025-09-18 12:28:37.199 [info] Using the Node fetch fetcher.
+2025-09-18 12:28:37.199 [info] Initializing Git extension service.
+2025-09-18 12:28:37.199 [info] Successfully activated the vscode.git extension.
+2025-09-18 12:28:37.199 [info] Enablement state of the vscode.git extension: true.
+2025-09-18 12:28:37.199 [info] Successfully registered Git commit message provider.
+2025-09-18 12:28:38.081 [info] Logged in as ydahbi-qf
+2025-09-18 12:28:39.206 [info] Got Copilot token for ydahbi-qf
+2025-09-18 12:28:39.979 [info] copilot token chat_enabled: true, sku: trial_30_monthly_subscriber_quota
+2025-09-18 12:28:39.979 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2025-09-18 12:28:40.016 [info] Registering default platform agent...
+2025-09-18 12:28:40.502 [info] Fetched model metadata in 1282ms 1c05eaf9-5c29-4c5d-bb21-c9396bf22716
+2025-09-18 12:28:40.616 [info] activationBlocker from 'languageModelAccess' took for 5439ms
+2025-09-18 12:58:46.549 [info] Logged in as ydahbi-qf
+2025-09-18 12:58:47.370 [info] Got Copilot token for ydahbi-qf
+2025-09-18 12:58:47.875 [info] copilot token chat_enabled: true, sku: trial_30_monthly_subscriber_quota
+2025-09-18 12:58:48.063 [info] Fetched model metadata in 690ms 3b197cf5-b550-48f2-87b3-3494e97fa709
+2025-09-18 13:56:12.585 [info] Logged in as ydahbi-qf
+2025-09-18 13:56:13.481 [info] Got Copilot token for ydahbi-qf
+2025-09-18 13:56:13.947 [info] copilot token chat_enabled: true, sku: trial_30_monthly_subscriber_quota
+2025-09-18 14:11:15.337 [info] Fetched model metadata in 795ms 936a6382-68cd-44a2-9c74-d9e598f4f93a
+2025-09-18 14:26:15.998 [info] Logged in as ydahbi-qf
+2025-09-18 14:26:16.905 [info] Got Copilot token for ydahbi-qf
+2025-09-18 14:26:17.443 [info] copilot token chat_enabled: true, sku: trial_30_monthly_subscriber_quota
+2025-09-18 14:26:17.590 [info] Fetched model metadata in 684ms ebcf80d7-0014-4c52-9f75-552b22069eda
+2025-09-18 14:56:18.372 [info] Logged in as ydahbi-qf
+2025-09-18 14:56:19.315 [info] Got Copilot token for ydahbi-qf
+2025-09-18 14:56:19.914 [info] copilot token chat_enabled: true, sku: trial_30_monthly_subscriber_quota
+2025-09-18 14:56:20.063 [info] Fetched model metadata in 745ms d68ccd90-c0d9-4abe-b904-a3adebfbabfd
+2025-09-18 15:11:21.598 [info] Fetched model metadata in 890ms 01aaa8c4-c601-4e5a-b1d4-14b8afebe129
+2025-09-18 15:26:22.252 [info] Logged in as ydahbi-qf
+2025-09-18 15:26:23.118 [info] Got Copilot token for ydahbi-qf
+2025-09-18 15:26:23.751 [info] copilot token chat_enabled: true, sku: trial_30_monthly_subscriber_quota
+2025-09-18 15:26:23.906 [info] Fetched model metadata in 786ms 495fdf87-63bb-406c-9c80-904acc9339f6
+2025-09-18 15:56:25.106 [info] Logged in as ydahbi-qf
+2025-09-18 15:56:25.970 [info] Got Copilot token for ydahbi-qf
+2025-09-18 15:56:26.633 [info] copilot token chat_enabled: true, sku: trial_30_monthly_subscriber_quota
+2025-09-18 16:26:27.645 [info] Logged in as ydahbi-qf
+2025-09-18 16:26:28.554 [info] Got Copilot token for ydahbi-qf
+2025-09-18 16:26:28.991 [info] copilot token chat_enabled: true, sku: trial_30_monthly_subscriber_quota
+2025-09-18 16:56:29.907 [info] Logged in as ydahbi-qf
+2025-09-18 16:56:30.828 [info] Got Copilot token for ydahbi-qf
+2025-09-18 16:56:31.232 [info] copilot token chat_enabled: true, sku: trial_30_monthly_subscriber_quota
+2025-09-18 17:11:32.327 [info] Fetched model metadata in 777ms 60cd4103-7ef5-4132-85df-a14c6b6a110c
+2025-09-18 17:26:32.721 [info] Logged in as ydahbi-qf
+2025-09-18 17:26:33.617 [info] Got Copilot token for ydahbi-qf
+2025-09-18 17:26:34.173 [info] copilot token chat_enabled: true, sku: trial_30_monthly_subscriber_quota
+2025-09-18 17:26:34.296 [info] Fetched model metadata in 677ms 79e09a26-0d0d-4cb6-baae-e9e3b968dd05

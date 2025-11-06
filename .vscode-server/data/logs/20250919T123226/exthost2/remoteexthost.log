@@ -1,0 +1,24 @@
+2025-09-19 12:32:39.887 [info] Extension host with pid 144689 started
+2025-09-19 12:32:39.945 [info] Lock '/home/ydahbi/.vscode-server/data/User/workspaceStorage/64d9b72ce954ca0f68d6c1f9005252ab/vscode.lock': Lock acquired.
+2025-09-19 12:32:40.262 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: false, activationEvent: '*', root cause: vscode.git
+2025-09-19 12:32:40.264 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-09-19 12:32:40.265 [info] ExtensionService#_doActivateExtension ms-python.python, startup: false, activationEvent: 'onLanguage:python', root cause: ms-python.debugpy
+2025-09-19 12:32:40.265 [info] ExtensionService#_doActivateExtension ms-toolsai.jupyter, startup: false, activationEvent: 'onLanguage:python'
+2025-09-19 12:32:42.601 [info] ExtensionService#_doActivateExtension ms-toolsai.jupyter-renderers, startup: false, activationEvent: 'api', root cause: ms-toolsai.jupyter
+2025-09-19 12:32:42.627 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: '*'
+2025-09-19 12:32:42.628 [info] ExtensionService#_doActivateExtension vscode.github, startup: false, activationEvent: '*'
+2025-09-19 12:32:43.784 [info] ExtensionService#_doActivateExtension ms-python.debugpy, startup: false, activationEvent: 'onLanguage:python'
+2025-09-19 12:32:43.784 [info] ExtensionService#_doActivateExtension ms-python.vscode-pylance, startup: false, activationEvent: 'onLanguage:python'
+2025-09-19 12:32:44.799 [info] Eager extensions activated
+2025-09-19 12:32:44.801 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-09-19 12:32:44.802 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-09-19 12:32:44.804 [info] ExtensionService#_doActivateExtension GitHub.copilot, startup: false, activationEvent: 'onStartupFinished'
+2025-09-19 12:32:44.805 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onStartupFinished'
+2025-09-19 16:35:08.860 [warning] GitHub.copilot-chat - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.rewrite.review.copilot'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-09-19 17:02:36.580 [warning] GitHub.copilot-chat - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.rewrite.review.copilot'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-09-19 18:13:07.678 [warning] GitHub.copilot-chat - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.rewrite.review.copilot'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-09-19 18:26:18.954 [warning] GitHub.copilot-chat - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.rewrite.review.copilot'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-09-19 18:27:40.484 [warning] GitHub.copilot-chat - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.rewrite.review.copilot'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-09-19 19:51:01.229 [info] Extension host terminating: renderer disconnected for too long (2)
+2025-09-19 19:51:01.234 [info] Lock '/home/ydahbi/.vscode-server/data/User/workspaceStorage/64d9b72ce954ca0f68d6c1f9005252ab/vscode.lock': Marking the lockfile as scheduled to be released in 6000 ms.
+2025-09-19 19:51:01.543 [info] Extension host with pid 144689 exiting with code 0

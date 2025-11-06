@@ -1,0 +1,56 @@
+2025-09-22 10:10:54.107 [info] (Client) Pylance async client (2025.6.1) started with python extension (2025.14.0)
+2025-09-22 10:10:55.526 [info] [Info  - 10:10:55 AM] (263037) Server root directory: file:///home/ydahbi/.vscode-server/extensions/ms-python.vscode-pylance-2025.6.1/dist
+2025-09-22 10:10:56.047 [info] [Info  - 10:10:56 AM] (263037) Pylance language server 2025.6.1 (pyright version 1.1.401, commit b249d11c) starting
+2025-09-22 10:10:56.067 [info] [Info  - 10:10:56 AM] (263037) Starting service instance "base_deals" for workspace "/home/ydahbi/base_deals"
+2025-09-22 10:10:56.930 [info] [Info  - 10:10:56 AM] (263037) Setting environmentName for service "base_deals": "3.11.2 (.venv venv)"
+2025-09-22 10:10:56.930 [info] [Info  - 10:10:56 AM] (263037) Setting pythonPath for service "base_deals": "/home/ydahbi/base_deals/.venv/bin/python"
+2025-09-22 10:10:56.930 [info] [Info  - 10:10:56 AM] (263037) No include entries specified; assuming /home/ydahbi/base_deals
+2025-09-22 10:10:56.930 [info] [Info  - 10:10:56 AM] (263037) Auto-excluding **/node_modules
+2025-09-22 10:10:56.930 [info] [Info  - 10:10:56 AM] (263037) Auto-excluding **/__pycache__
+2025-09-22 10:10:56.930 [info] [Info  - 10:10:56 AM] (263037) Auto-excluding **/.*
+2025-09-22 10:10:56.997 [info] [Info  - 10:10:56 AM] (263037) Assuming Python version 3.11.2.final.0
+2025-09-22 10:10:57.411 [info] [Info  - 10:10:57 AM] (263037) Found 15 source files
+2025-09-22 10:11:03.210 [info] [Info  - 10:11:03 AM] (263037) Setting environmentName for service "base_deals": "3.11.2 (.venv venv)"
+2025-09-22 10:11:03.210 [info] [Info  - 10:11:03 AM] (263037) Setting pythonPath for service "base_deals": "/home/ydahbi/base_deals/.venv/bin/python"
+2025-09-22 10:11:03.210 [info] [Info  - 10:11:03 AM] (263037) No include entries specified; assuming /home/ydahbi/base_deals
+2025-09-22 10:11:03.210 [info] [Info  - 10:11:03 AM] (263037) Auto-excluding **/node_modules
+2025-09-22 10:11:03.211 [info] [Info  - 10:11:03 AM] (263037) Auto-excluding **/__pycache__
+2025-09-22 10:11:03.220 [info] [Info  - 10:11:03 AM] (263037) Auto-excluding **/.*
+2025-09-22 10:11:03.221 [info] [Info  - 10:11:03 AM] (263037) Assuming Python version 3.11.2.final.0
+2025-09-22 10:11:03.221 [info] [Info  - 10:11:03 AM] (263037) Found 15 source files
+2025-09-22 10:11:03.270 [info] [Info  - 10:11:03 AM] (263037) BG: Priority queue background worker(2) root directory: file:///home/ydahbi/.vscode-server/extensions/ms-python.vscode-pylance-2025.6.1/dist
+2025-09-22 10:11:03.270 [info] [Info  - 10:11:03 AM] (263037) BG: Priority queue background worker(2) started
+2025-09-22 10:11:03.270 [info] [Info  - 10:11:03 AM] (263037) BG: Indexer background runner(3) root directory: file:///home/ydahbi/.vscode-server/extensions/ms-python.vscode-pylance-2025.6.1/dist (index)
+2025-09-22 10:11:03.270 [info] [Info  - 10:11:03 AM] (263037) BG: Indexing(3) started
+2025-09-22 10:11:04.025 [info] [Info  - 10:11:04 AM] (263037) BG: [BG(1)] Long operation: SemanticTokens range 0:0 - 68:0 at file:///home/ydahbi/base_deals/app/service/orchestrator.py (2358ms)
+2025-09-22 10:11:04.717 [info] [Info  - 10:11:04 AM] (263037) BG: [IDX(3)] Long operation: scan packages file:///home/ydahbi/base_deals (2551ms)
+2025-09-22 10:11:04.717 [info] [Info  - 10:11:04 AM] (263037) BG: scanned(3) 36 files over 1 exec env
+2025-09-22 10:11:05.556 [info] [Info  - 10:11:05 AM] (263037) BG: indexed(3) 36 files over 1 exec env
+2025-09-22 10:11:05.650 [info] [Info  - 10:11:05 AM] (263037) BG: Indexing finished(3).
+2025-09-22 10:17:28.808 [info] [Info  - 10:17:28 AM] (263037) Found 15 source files
+2025-09-22 10:17:37.553 [info] [Info  - 10:17:37 AM] (263037) Found 16 source files
+2025-09-22 10:19:46.499 [info] [Info  - 10:19:46 AM] (263037) Found 16 source files
+2025-09-22 10:19:54.208 [info] [Info  - 10:19:54 AM] (263037) Found 16 source files
+2025-09-22 10:21:28.984 [info] [Info  - 10:21:28 AM] (263037) Starting service instance "<default>" for workspace ""
+2025-09-22 10:21:29.088 [info] [Info  - 10:21:29 AM] (263037) Setting environmentName for service "<default>": "3.11.2 (.venv venv)"
+2025-09-22 10:21:29.088 [info] [Info  - 10:21:29 AM] (263037) Setting pythonPath for service "<default>": "/home/ydahbi/base_deals/.venv/bin/python"
+2025-09-22 10:21:29.089 [info] [Info  - 10:21:29 AM] (263037) No include entries specified; assuming /<default workspace root>
+2025-09-22 10:21:29.089 [info] [Info  - 10:21:29 AM] (263037) Auto-excluding **/node_modules
+2025-09-22 10:21:29.089 [info] [Info  - 10:21:29 AM] (263037) Auto-excluding **/__pycache__
+2025-09-22 10:21:29.089 [info] [Info  - 10:21:29 AM] (263037) Auto-excluding **/.*
+2025-09-22 10:21:29.148 [info] [Info  - 10:21:29 AM] (263037) Assuming Python version 3.11.2.final.0
+2025-09-22 10:21:29.335 [info] [Error - 10:21:29 AM] (263037) File or directory "/<default workspace root>" does not exist.
+2025-09-22 10:21:29.336 [info] [Info  - 10:21:29 AM] (263037) No source files found.
+2025-09-22 10:21:30.940 [info] [Info  - 10:21:30 AM] (263037) BG: Priority queue background worker(5) root directory: file:///home/ydahbi/.vscode-server/extensions/ms-python.vscode-pylance-2025.6.1/dist
+2025-09-22 10:21:30.944 [info] [Info  - 10:21:30 AM] (263037) BG: Priority queue background worker(5) started
+2025-09-22 10:54:40.047 [info] [Info  - 10:54:40 AM] (263037) Found 16 source files
+2025-09-22 10:55:09.314 [info] [Info  - 10:55:09 AM] (263037) Found 16 source files
+2025-09-22 12:25:36.027 [info] [Info  - 12:25:36 PM] (263037) Found 17 source files
+2025-09-22 12:32:56.818 [info] [Info  - 12:32:56 PM] (263037) Found 16 source files
+2025-09-22 12:37:43.815 [info] [Info  - 12:37:43 PM] (263037) Found 17 source files
+2025-09-22 12:49:42.547 [info] [Info  - 12:49:42 PM] (263037) Found 18 source files
+2025-09-22 13:03:31.889 [info] [Info  - 1:03:31 PM] (263037) Found 18 source files
+2025-09-22 13:24:50.771 [info] [Info  - 1:24:50 PM] (263037) Found 19 source files
+2025-09-22 13:29:15.224 [info] [Info  - 1:29:15 PM] (263037) Found 18 source files
+2025-09-22 13:30:01.220 [info] [Info  - 1:30:01 PM] (263037) Found 19 source files
+2025-09-22 14:56:19.218 [info] [Info  - 2:56:19 PM] (263037) Found 20 source files

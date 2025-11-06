@@ -1,0 +1,29 @@
+2025-09-26 22:51:32.273 [info] 
+
+
+
+
+2025-09-26 22:51:32.295 [info] Extension host agent started.
+2025-09-26 22:51:32.583 [info] [<unknown>][8ce6ae1c][ManagementConnection] New connection established.
+2025-09-26 22:51:32.610 [info] [<unknown>][f442ff7f][ExtensionHostConnection] New connection established.
+2025-09-26 22:51:32.855 [info] [<unknown>][f442ff7f][ExtensionHostConnection] <511990> Launched Extension Host Process.
+2025-09-26 22:52:06.379 [info] [<unknown>][8ce6ae1c][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-09-26 22:52:06.492 [info] [<unknown>][f442ff7f][ExtensionHostConnection] <511990> Extension Host Process exited with code: 0, signal: null.
+2025-09-26 22:52:06.493 [info] Cancelling previous shutdown timeout
+2025-09-26 22:52:06.493 [info] Last EH closed, waiting before shutting down
+2025-09-26 22:52:10.755 [info] [<unknown>][f6047fb9][ExtensionHostConnection] New connection established.
+2025-09-26 22:52:10.758 [info] [<unknown>][9c7d5074][ManagementConnection] New connection established.
+2025-09-26 22:52:10.765 [info] [<unknown>][f6047fb9][ExtensionHostConnection] <512197> Launched Extension Host Process.
+2025-09-26 22:52:35.429 [warning] [File Watcher (node.js)] Watcher shutdown because watched path got deleted
+2025-09-26 22:55:37.421 [info] [<unknown>][6e46ce72][ManagementConnection] New connection established.
+2025-09-26 22:55:37.431 [error] Error: Unexpected SIGPIPE
+    at process.<anonymous> (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/server-main.js:183:1060)
+    at process.emit (node:events:530:35)
+2025-09-26 22:55:37.445 [info] [<unknown>][5b262d39][ExtensionHostConnection] New connection established.
+2025-09-26 22:55:37.450 [info] [<unknown>][5b262d39][ExtensionHostConnection] <513289> Launched Extension Host Process.
+2025-09-26 22:55:42.750 [info] [<unknown>][6e46ce72][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-09-26 22:55:46.019 [info] [<unknown>][ad3ff47c][ManagementConnection] New connection established.
+2025-09-26 22:55:46.069 [info] [<unknown>][76c04cb9][ExtensionHostConnection] New connection established.
+2025-09-26 22:55:46.095 [info] [<unknown>][76c04cb9][ExtensionHostConnection] <513441> Launched Extension Host Process.
+2025-09-26 22:57:06.498 [info] New EH opened, aborting shutdown
+2025-09-26 23:00:48.480 [info] [<unknown>][5b262d39][ExtensionHostConnection] <513289> Extension Host Process exited with code: 0, signal: null.

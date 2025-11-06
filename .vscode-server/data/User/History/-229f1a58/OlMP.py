@@ -1,0 +1,19 @@
+from app.utils.utils_aggr import clean  
+
+from statistics import fmean, median
+
+def aggregate_numeric(value_by_source:dict, method: str) -> float | None:
+    """Remove None values from an iterable."""
+    value  = clean(value_by_source.values())
+    if not value:
+        return None
+    if method == "max":
+        return max(value)
+    if method == "min":
+        return min(value)
+    if method == "mean":
+        return fmean(value) 
+    if method == "median":
+        return median(value)
+
+

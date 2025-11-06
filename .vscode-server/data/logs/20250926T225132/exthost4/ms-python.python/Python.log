@@ -1,0 +1,10 @@
+2025-09-26 22:55:50.623 [info] Telemetry level is off
+2025-09-26 22:55:50.623 [info] Experiments are disabled, only manually opted experiments are active.
+2025-09-26 22:55:50.623 [warning] Dir "/home/ydahbi/base_deals/.pixi/envs" is not watchable (directory does not exist)
+2025-09-26 22:55:55.610 [info] Skipping ActivatedEnv Detection:  process.env.VSCODE_CLI !== '1'
+2025-09-26 22:55:58.282 [info] > pyenv which python
+2025-09-26 22:55:58.282 [info] cwd: .
+2025-09-26 22:55:59.358 [info] > conda info --json
+2025-09-26 22:56:00.255 [info] > ./.venv/bin/python -I ~/.vscode-server/extensions/ms-python.python-2025.14.0-linux-x64/python_files/get_output_via_markers.py ~/.vscode-server/extensions/ms-python.python-2025.14.0-linux-x64/python_files/interpreterInfo.py
+2025-09-26 22:56:00.365 [info] Python interpreter path: ./.venv/bin/python
+2025-09-26 22:56:08.441 [info] Starting Pylance language server.

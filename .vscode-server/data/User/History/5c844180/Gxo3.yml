@@ -1,0 +1,28 @@
+
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: app_user
+      POSTGRES_PASSWORD: app_password
+      POSTGRES_DB: appdb
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data  # ← volume pour garder tes données
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    depends_on:
+      - db
+    environment:
+      DATABASE_URL: postgresql+psycopg://app_user:app_password@db:5432/appdb
+    volumes:
+      - ./app:/app           # ← on monte ton code pour dev (pas besoin de rebuild)
+      - ./requirements.txt:/requirements.txt
+    command: ["sleep", "infinity"]  # conteneur reste allumé pour que tu l'utilises
+
+volumes:
+  pgdata:

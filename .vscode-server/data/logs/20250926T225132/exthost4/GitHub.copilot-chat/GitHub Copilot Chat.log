@@ -1,0 +1,24 @@
+2025-09-26 22:55:59.305 [info] Can't use the Electron fetcher in this environment.
+2025-09-26 22:55:59.305 [info] Using the Node fetch fetcher.
+2025-09-26 22:55:59.305 [info] Initializing Git extension service.
+2025-09-26 22:55:59.305 [info] Successfully activated the vscode.git extension.
+2025-09-26 22:55:59.305 [info] Enablement state of the vscode.git extension: true.
+2025-09-26 22:55:59.305 [info] Successfully registered Git commit message provider.
+2025-09-26 22:56:00.679 [info] Logged in as ydahbi-qf
+2025-09-26 22:56:01.892 [info] Got Copilot token for ydahbi-qf
+2025-09-26 22:56:02.844 [info] Fetched model metadata in 929ms 0b35ff65-470e-4203-a163-ac048dab406d
+2025-09-26 22:56:03.056 [info] copilot token chat_enabled: true, sku: monthly_subscriber_quota
+2025-09-26 22:56:03.056 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2025-09-26 22:56:03.094 [info] Registering default platform agent...
+2025-09-26 22:56:03.608 [info] activationBlocker from 'languageModelAccess' took for 5633ms
+2025-09-26 23:11:11.570 [info] Fetched model metadata in 942ms c3345cd3-a879-47b9-b2bd-fe234d1ec95d
+2025-09-26 23:26:12.498 [info] Logged in as ydahbi-qf
+2025-09-26 23:26:13.400 [info] Got Copilot token for ydahbi-qf
+2025-09-26 23:26:14.286 [info] copilot token chat_enabled: true, sku: monthly_subscriber_quota
+2025-09-26 23:26:14.302 [info] Fetched model metadata in 901ms d5c58679-a631-4de6-aecb-370233912dbb
+2025-09-27 00:00:12.890 [info] Logged in as ydahbi-qf
+2025-09-27 00:00:14.181 [info] Got Copilot token for ydahbi-qf
+2025-09-27 00:00:14.931 [info] copilot token chat_enabled: true, sku: monthly_subscriber_quota
+2025-09-27 00:30:16.378 [info] Logged in as ydahbi-qf
+2025-09-27 00:30:17.321 [info] Got Copilot token for ydahbi-qf
+2025-09-27 00:30:18.066 [info] copilot token chat_enabled: true, sku: monthly_subscriber_quota

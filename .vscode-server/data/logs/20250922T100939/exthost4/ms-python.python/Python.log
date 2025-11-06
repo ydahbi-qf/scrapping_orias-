@@ -1,0 +1,10 @@
+2025-09-22 15:32:07.172 [info] Telemetry level is off
+2025-09-22 15:32:07.172 [info] Experiments are disabled, only manually opted experiments are active.
+2025-09-22 15:32:07.172 [warning] Dir "/home/ydahbi/base_deals/.pixi/envs" is not watchable (directory does not exist)
+2025-09-22 15:32:11.317 [info] Skipping ActivatedEnv Detection:  process.env.VSCODE_CLI !== '1'
+2025-09-22 15:32:11.363 [info] Python interpreter path: ./.venv/bin/python
+2025-09-22 15:32:13.104 [info] > pyenv which python
+2025-09-22 15:32:13.105 [info] cwd: .
+2025-09-22 15:32:13.237 [info] > conda info --json
+2025-09-22 15:32:17.719 [info] Starting Pylance language server.
+2025-09-22 15:34:47.374 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/or.py

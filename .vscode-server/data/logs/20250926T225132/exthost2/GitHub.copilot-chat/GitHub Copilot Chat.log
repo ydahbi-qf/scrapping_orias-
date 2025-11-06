@@ -1,0 +1,27 @@
+2025-09-26 22:52:23.941 [info] Can't use the Electron fetcher in this environment.
+2025-09-26 22:52:23.941 [info] Using the Node fetch fetcher.
+2025-09-26 22:52:23.941 [info] Initializing Git extension service.
+2025-09-26 22:52:23.941 [info] Successfully activated the vscode.git extension.
+2025-09-26 22:52:23.941 [info] Enablement state of the vscode.git extension: true.
+2025-09-26 22:52:23.941 [info] Successfully registered Git commit message provider.
+2025-09-26 22:52:25.593 [info] Logged in as ydahbi-qf
+2025-09-26 22:52:26.998 [info] Got Copilot token for ydahbi-qf
+2025-09-26 22:52:27.846 [info] Fetched model metadata in 829ms c8cfbefd-2f4f-45de-ace4-e7d2d4dabbb0
+2025-09-26 22:52:28.128 [info] copilot token chat_enabled: true, sku: monthly_subscriber_quota
+2025-09-26 22:52:28.128 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2025-09-26 22:52:28.195 [info] Registering default platform agent...
+2025-09-26 22:52:31.882 [info] activationBlocker from 'languageModelAccess' took for 9498ms
+2025-09-26 23:07:37.473 [info] Fetched model metadata in 913ms a7979470-aaa4-4b74-ae5d-1394b54dde62
+2025-09-26 23:22:38.445 [info] Logged in as ydahbi-qf
+2025-09-26 23:22:39.332 [info] Got Copilot token for ydahbi-qf
+2025-09-26 23:22:40.093 [info] copilot token chat_enabled: true, sku: monthly_subscriber_quota
+2025-09-26 23:37:41.653 [info] Fetched model metadata in 842ms 63048e23-f47a-468c-9fe6-a0768cf3830b
+2025-09-26 23:52:42.406 [info] Logged in as ydahbi-qf
+2025-09-26 23:52:43.534 [info] Got Copilot token for ydahbi-qf
+2025-09-26 23:52:44.310 [info] copilot token chat_enabled: true, sku: monthly_subscriber_quota
+2025-09-26 23:52:44.365 [info] Fetched model metadata in 829ms dfb9f457-ad18-49fa-a4f7-5f3807d47fe9
+2025-09-27 00:07:45.979 [info] Fetched model metadata in 924ms a1e726af-2b22-4ab5-90fd-0fdf3e16c2de
+2025-09-27 00:22:46.969 [info] Logged in as ydahbi-qf
+2025-09-27 00:22:47.866 [info] Got Copilot token for ydahbi-qf
+2025-09-27 00:22:48.670 [info] copilot token chat_enabled: true, sku: monthly_subscriber_quota
+2025-09-27 00:22:48.700 [info] Fetched model metadata in 833ms 0c15640a-91b8-4ab0-8e86-41ab9965de6a

@@ -1,0 +1,9 @@
+
+services:
+  scraper:
+    build: .
+    container_name: scraper
+    volumes:
+      - .:/app
+    working_dir: /app
+

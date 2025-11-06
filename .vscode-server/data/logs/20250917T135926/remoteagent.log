@@ -1,0 +1,8 @@
+2025-09-17 13:59:26.431 [info] 
+
+
+
+
+2025-09-17 13:59:26.458 [info] Extension host agent started.
+2025-09-17 13:59:26.587 [error] [<unknown>][f732b0b9][ManagementConnection] Unknown reconnection token (never seen).
+2025-09-17 14:04:26.464 [info] Last EH closed, shutting down

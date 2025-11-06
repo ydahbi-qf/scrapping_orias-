@@ -1,0 +1,28 @@
+2025-09-18 12:28:29.583 [info] Extension host with pid 93658 started
+2025-09-18 12:28:29.617 [info] Lock '/home/ydahbi/.vscode-server/data/User/workspaceStorage/64d9b72ce954ca0f68d6c1f9005252ab/vscode.lock': Lock acquired.
+2025-09-18 12:28:29.705 [info] ExtensionService#_doActivateExtension vscode.ipynb, startup: false, activationEvent: 'onNotebookSerializer:jupyter-notebook'
+2025-09-18 12:28:29.708 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-09-18 12:28:29.708 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: false, activationEvent: '*', root cause: vscode.git
+2025-09-18 12:28:29.925 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: '*'
+2025-09-18 12:28:29.927 [info] ExtensionService#_doActivateExtension vscode.github, startup: false, activationEvent: '*'
+2025-09-18 12:28:30.215 [info] ExtensionService#_doActivateExtension ms-python.python, startup: true, activationEvent: 'workspaceContains:requirements.txt'
+2025-09-18 12:28:31.245 [info] Eager extensions activated
+2025-09-18 12:28:31.246 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-09-18 12:28:31.246 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-09-18 12:28:31.247 [info] ExtensionService#_doActivateExtension GitHub.copilot, startup: false, activationEvent: 'onStartupFinished'
+2025-09-18 12:28:31.247 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onStartupFinished'
+2025-09-18 12:28:33.489 [info] ExtensionService#_doActivateExtension ms-python.debugpy, startup: false, activationEvent: 'onLanguage:python'
+2025-09-18 12:28:33.490 [info] ExtensionService#_doActivateExtension ms-python.vscode-pylance, startup: false, activationEvent: 'onLanguage:python'
+2025-09-18 12:28:44.634 [info] ExtensionService#_doActivateExtension ms-toolsai.jupyter, startup: false, activationEvent: 'onLanguage:python'
+2025-09-18 12:28:44.634 [info] ExtensionService#_doActivateExtension ms-toolsai.vscode-jupyter-cell-tags, startup: false, activationEvent: 'onNotebook:jupyter-notebook'
+2025-09-18 12:28:44.634 [info] ExtensionService#_doActivateExtension ms-toolsai.vscode-jupyter-slideshow, startup: false, activationEvent: 'onNotebook:jupyter-notebook'
+2025-09-18 12:28:45.216 [info] ExtensionService#_doActivateExtension ms-toolsai.jupyter-renderers, startup: false, activationEvent: 'api', root cause: ms-toolsai.jupyter
+2025-09-18 12:28:47.001 [error] Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    at ChildProcess.<anonymous> (/home/ydahbi/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:296:45046)
+    at ChildProcess.emit (node:events:530:35)
+    at Process.ChildProcess._handle.onexit (node:internal/child_process:293:12)
+2025-09-18 15:03:20.075 [warning] GitHub.copilot-chat - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.rewrite.review.copilot'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-09-18 15:03:23.893 [warning] GitHub.copilot-chat - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.rewrite.review.copilot'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-09-18 20:49:41.757 [info] Extension host terminating: renderer disconnected for too long (1)
+2025-09-18 20:49:41.760 [info] Lock '/home/ydahbi/.vscode-server/data/User/workspaceStorage/64d9b72ce954ca0f68d6c1f9005252ab/vscode.lock': Marking the lockfile as scheduled to be released in 6000 ms.
+2025-09-18 20:49:42.084 [info] Extension host with pid 93658 exiting with code 0

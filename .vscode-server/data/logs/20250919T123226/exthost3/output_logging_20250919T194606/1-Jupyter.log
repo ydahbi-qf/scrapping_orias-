@@ -1,0 +1,19 @@
+Visual Studio Code (1.99.2, ssh-remote, desktop)
+Jupyter Extension Version: 2025.3.0.
+Python Extension Version: 2025.14.0.
+Pylance Extension Version: 2025.6.1.
+Platform: linux (x64).
+Home = /home/ydahbi
+Temp Storage folder ~/.vscode-server/data/User/globalStorage/ms-toolsai.jupyter/version-2025.3.0
+Workspace folder ~/base_deals
+19:46:19.679 [info] Telemetry level is off
+19:46:19.679 [info] Experiments are disabled, only manually opted experiments are active.
+20:49:22.618 [info] Starting Kernel (Python Path: ~/base_deals/.venv/bin/python, Venv, 3.11.2) for '~/base_deals/app/test.ipynb' (disableUI=true)
+20:49:22.737 [info] Dispose Kernel '~/base_deals/app/test.ipynb' associated with '~/base_deals/app/test.ipynb'
+20:49:22.759 [warn] Failed to shutdown kernel, .jvsc74a57bd022e058d67cc26a57f98d83f6558860a881a2f7ca6c2bd568dd2a393754042da9./home/~/base_deals/.venv/python./home/~/base_deals/.venv/python.-m#ipykernel_launcher TypeError: Cannot read properties of undefined (reading 'dispose')
+    at oT.shutdown (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:301:13745)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at sT.shutdown (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:301:22578)
+20:49:23.457 [info] Process Execution: ~/base_deals/.venv/bin/python -m pip list
+20:49:23.494 [info] Process Execution: ~/base_deals/.venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+00:11:04.527 [info] Dispose Kernel '~/base_deals/app/test.ipynb' associated with '~/base_deals/app/test.ipynb'

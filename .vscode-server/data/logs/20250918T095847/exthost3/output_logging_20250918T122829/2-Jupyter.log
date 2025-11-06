@@ -1,0 +1,246 @@
+Visual Studio Code (1.99.2, ssh-remote, desktop)
+Jupyter Extension Version: 2025.3.0.
+Python Extension Version: 2025.14.0.
+Pylance Extension Version: 2025.6.1.
+Platform: linux (x64).
+Home = /home/ydahbi
+Temp Storage folder ~/.vscode-server/data/User/globalStorage/ms-toolsai.jupyter/version-2025.3.0
+Workspace folder ~/base_deals
+12:28:45.095 [info] Telemetry level is off
+12:28:45.095 [info] Experiments are disabled, only manually opted experiments are active.
+12:28:45.525 [info] Starting Kernel (Python Path: /bin/python3, Unknown, 3.11.2) for '~/base_deals/app/test.ipynb' (disableUI=true)
+12:28:45.730 [warn] Failed to get activated env vars for /bin/python3 in 215ms
+12:28:45.733 [warn] Failed to get activated env vars for /bin/python3 in 120ms
+12:28:45.757 [info] Process Execution: /bin/python3 -c "import site;print("USER_BASE_VALUE");print(site.USER_BASE);print("USER_BASE_VALUE");"
+12:28:45.842 [info] Process Execution: /bin/python3 -m pip list
+12:28:45.861 [info] Process Execution: /bin/python3 -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+12:28:45.884 [info] Process Execution: /bin/python3 -m ipykernel_launcher --f=/run/user/1016/jupyter/runtime/kernel-v3b9b6f5dce0e7d0ed4d6fd8b7f8f843dc9a38b50f.json
+    > cwd: ~/base_deals/app
+12:28:45.985 [warn] Stderr output when getting ipykernel version & path Traceback (most recent call last):
+    File "<string>", line 1, in <module>
+    ModuleNotFoundError: No module named 'ipykernel' for /bin/python3
+12:28:45.992 [error] Disposing kernel process due to an error Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    > Kernel Id = .jvsc74a57bd0916dbcbb3f70747c44a77c7bcd40155683ae19c65e1c03b4aa3499c5328201f1./bin/python3./bin/python3.-m#ipykernel_launcher
+    > Interpreter Id = /bin/python3
+    > at ChildProcess.<anonymous> (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:296:45046)
+    > stdErr = /bin/python3: No module named ipykernel_launcher
+12:28:45.996 [error] Failed to connect raw kernel session: Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+12:28:45.996 [error] Failed to connect raw kernel session: Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+12:28:45.996 [warn] Failed to shutdown kernel, .jvsc74a57bd0916dbcbb3f70747c44a77c7bcd40155683ae19c65e1c03b4aa3499c5328201f1./bin/python3./bin/python3.-m#ipykernel_launcher TypeError: Cannot read properties of undefined (reading 'dispose')
+    at oT.shutdown (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:301:13745)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at sT.shutdown (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:301:22578)
+12:28:45.998 [warn] Error occurred while trying to start the kernel, options.disableUI=true Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    > Kernel Id = .jvsc74a57bd0916dbcbb3f70747c44a77c7bcd40155683ae19c65e1c03b4aa3499c5328201f1./bin/python3./bin/python3.-m#ipykernel_launcher
+    > Interpreter Id = /bin/python3
+    > at ChildProcess.<anonymous> (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:296:45046)
+    > stdErr = /bin/python3: No module named ipykernel_launcher
+12:28:50.170 [info] Starting Kernel (Python Path: /bin/python3, Unknown, 3.11.2) for '~/base_deals/app/test.ipynb' (disableUI=false)
+12:28:50.382 [warn] Failed to get activated env vars for /bin/python3 in 190ms
+12:28:50.396 [info] Process Execution: /bin/python3 -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+12:28:50.425 [info] Process Execution: /bin/python3 -m ipykernel_launcher --f=/run/user/1016/jupyter/runtime/kernel-v3f2684f01dfde5ade65decf67215618075aaa94c0.json
+    > cwd: ~/base_deals/app
+12:28:50.507 [warn] Stderr output when getting ipykernel version & path Traceback (most recent call last):
+    File "<string>", line 1, in <module>
+    ModuleNotFoundError: No module named 'ipykernel' for /bin/python3
+12:28:50.515 [error] Disposing kernel process due to an error Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    > Kernel Id = .jvsc74a57bd0916dbcbb3f70747c44a77c7bcd40155683ae19c65e1c03b4aa3499c5328201f1./bin/python3./bin/python3.-m#ipykernel_launcher
+    > Interpreter Id = /bin/python3
+    > at ChildProcess.<anonymous> (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:296:45046)
+    > stdErr = /bin/python3: No module named ipykernel_launcher
+12:28:50.516 [error] Failed to connect raw kernel session: Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+12:28:50.516 [error] Failed to connect raw kernel session: Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+12:28:50.517 [warn] Failed to shutdown kernel, .jvsc74a57bd0916dbcbb3f70747c44a77c7bcd40155683ae19c65e1c03b4aa3499c5328201f1./bin/python3./bin/python3.-m#ipykernel_launcher TypeError: Cannot read properties of undefined (reading 'dispose')
+    at oT.shutdown (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:301:13745)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at sT.shutdown (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:301:22578)
+12:28:50.518 [warn] Error occurred while trying to start the kernel, options.disableUI=false Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    > Kernel Id = .jvsc74a57bd0916dbcbb3f70747c44a77c7bcd40155683ae19c65e1c03b4aa3499c5328201f1./bin/python3./bin/python3.-m#ipykernel_launcher
+    > Interpreter Id = /bin/python3
+    > at ChildProcess.<anonymous> (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:296:45046)
+    > stdErr = /bin/python3: No module named ipykernel_launcher
+12:28:50.519 [warn] Kernel Error, context = start Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    > Kernel Id = .jvsc74a57bd0916dbcbb3f70747c44a77c7bcd40155683ae19c65e1c03b4aa3499c5328201f1./bin/python3./bin/python3.-m#ipykernel_launcher
+    > Interpreter Id = /bin/python3
+    > at ChildProcess.<anonymous> (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:296:45046)
+    > stdErr = /bin/python3: No module named ipykernel_launcher
+12:28:50.614 [warn] Failed to get activated env vars for /bin/python3 in 88ms
+12:28:50.637 [info] Process Execution: /bin/python3 -c "import ipykernel;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+12:28:50.722 [info] Check & install missing Kernel dependencies for /bin/python3, ui.disabled=false for resource '~/base_deals/app/test.ipynb'
+12:28:50.742 [info] Process Execution: /bin/python3 -c "import ipykernel;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+12:28:50.821 [info] Process Execution: /bin/python3 -c "import pip;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+12:28:54.004 [info] Process Execution: /bin/python3 -c "import pip;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+12:28:54.075 [info] Process Execution: /bin/python3 -m pip install -U --user ipykernel
+12:28:54.705 [error] Failed to install ipykernel error: externally-managed-environment
+
+× This environment is externally managed
+╰─> To install Python packages system-wide, try apt install
+    python3-xyz, where xyz is the package you are trying to
+    install.
+    
+    If you wish to install a non-Debian-packaged Python package,
+    create a virtual environment using python3 -m venv path/to/venv.
+    Then use path/to/venv/bin/python and path/to/venv/bin/pip. Make
+    sure you have python3-full installed.
+    
+    If you wish to install a non-Debian packaged Python application,
+    it may be easiest to use pipx install xyz, which will manage a
+    virtual environment for you. Make sure you have pipx installed.
+    
+    See /usr/share/doc/python3.11/README.venv for more information.
+
+note: If you believe this is a mistake, please contact your Python installation or OS distribution provider. You can override this, at the risk of breaking your Python installation or OS, by passing --break-system-packages.
+hint: See PEP 668 for the detailed specification.
+
+12:28:54.707 [info] Dispose Kernel '~/base_deals/app/test.ipynb' associated with '~/base_deals/app/test.ipynb'
+12:28:54.713 [error] Error in notebook cell execution Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    > Kernel Id = .jvsc74a57bd0916dbcbb3f70747c44a77c7bcd40155683ae19c65e1c03b4aa3499c5328201f1./bin/python3./bin/python3.-m#ipykernel_launcher
+    > Interpreter Id = /bin/python3
+    > at ChildProcess.<anonymous> (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:296:45046)
+    > stdErr = /bin/python3: No module named ipykernel_launcher
+12:28:54.715 [error] Error in execution (get message for cell) Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    > Kernel Id = .jvsc74a57bd0916dbcbb3f70747c44a77c7bcd40155683ae19c65e1c03b4aa3499c5328201f1./bin/python3./bin/python3.-m#ipykernel_launcher
+    > Interpreter Id = /bin/python3
+    > at ChildProcess.<anonymous> (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:296:45046)
+    > stdErr = /bin/python3: No module named ipykernel_launcher
+12:28:54.728 [info] Process Execution: /bin/python3 -c "import ipykernel;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+12:29:37.519 [info] Starting Kernel (Python Path: /bin/python3, Unknown, 3.11.2) for '~/base_deals/app/test.ipynb' (disableUI=false)
+12:29:37.536 [info] Process Execution: /bin/python3 -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+12:29:37.572 [info] Process Execution: /bin/python3 -m ipykernel_launcher --f=/run/user/1016/jupyter/runtime/kernel-v36fd4fc198078e67feb1d998bd9be57a9a38754ce.json
+    > cwd: ~/base_deals/app
+12:29:37.598 [warn] Stderr output when getting ipykernel version & path Traceback (most recent call last):
+    File "<string>", line 1, in <module>
+    ModuleNotFoundError: No module named 'ipykernel' for /bin/python3
+12:29:37.617 [error] Disposing kernel process due to an error Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    > Kernel Id = .jvsc74a57bd0916dbcbb3f70747c44a77c7bcd40155683ae19c65e1c03b4aa3499c5328201f1./bin/python3./bin/python3.-m#ipykernel_launcher
+    > Interpreter Id = /bin/python3
+    > at ChildProcess.<anonymous> (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:296:45046)
+    > stdErr = /bin/python3: No module named ipykernel_launcher
+12:29:37.619 [error] Failed to connect raw kernel session: Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+12:29:37.619 [error] Failed to connect raw kernel session: Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+12:29:37.619 [warn] Failed to shutdown kernel, .jvsc74a57bd0916dbcbb3f70747c44a77c7bcd40155683ae19c65e1c03b4aa3499c5328201f1./bin/python3./bin/python3.-m#ipykernel_launcher TypeError: Cannot read properties of undefined (reading 'dispose')
+    at oT.shutdown (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:301:13745)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at sT.shutdown (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:301:22578)
+12:29:37.621 [warn] Error occurred while trying to start the kernel, options.disableUI=false Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    > Kernel Id = .jvsc74a57bd0916dbcbb3f70747c44a77c7bcd40155683ae19c65e1c03b4aa3499c5328201f1./bin/python3./bin/python3.-m#ipykernel_launcher
+    > Interpreter Id = /bin/python3
+    > at ChildProcess.<anonymous> (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:296:45046)
+    > stdErr = /bin/python3: No module named ipykernel_launcher
+12:29:37.622 [warn] Kernel Error, context = start Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    > Kernel Id = .jvsc74a57bd0916dbcbb3f70747c44a77c7bcd40155683ae19c65e1c03b4aa3499c5328201f1./bin/python3./bin/python3.-m#ipykernel_launcher
+    > Interpreter Id = /bin/python3
+    > at ChildProcess.<anonymous> (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:296:45046)
+    > stdErr = /bin/python3: No module named ipykernel_launcher
+12:29:37.635 [info] Process Execution: /bin/python3 -c "import ipykernel;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+12:29:37.665 [info] Check & install missing Kernel dependencies for /bin/python3, ui.disabled=false for resource '~/base_deals/app/test.ipynb'
+12:29:37.676 [info] Process Execution: /bin/python3 -c "import ipykernel;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+12:29:37.730 [info] Process Execution: /bin/python3 -c "import pip;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+12:29:39.621 [info] Dispose Kernel '~/base_deals/app/test.ipynb' associated with '~/base_deals/app/test.ipynb'
+12:29:39.622 [error] Error in notebook cell execution Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    > Kernel Id = .jvsc74a57bd0916dbcbb3f70747c44a77c7bcd40155683ae19c65e1c03b4aa3499c5328201f1./bin/python3./bin/python3.-m#ipykernel_launcher
+    > Interpreter Id = /bin/python3
+    > at ChildProcess.<anonymous> (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:296:45046)
+    > stdErr = /bin/python3: No module named ipykernel_launcher
+12:29:39.623 [error] Error in execution (get message for cell) Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    > Kernel Id = .jvsc74a57bd0916dbcbb3f70747c44a77c7bcd40155683ae19c65e1c03b4aa3499c5328201f1./bin/python3./bin/python3.-m#ipykernel_launcher
+    > Interpreter Id = /bin/python3
+    > at ChildProcess.<anonymous> (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:296:45046)
+    > stdErr = /bin/python3: No module named ipykernel_launcher
+12:29:39.635 [info] Process Execution: /bin/python3 -c "import ipykernel;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+12:29:57.052 [info] Check & install missing Kernel dependencies for ~/base_deals/.venv/bin/python, ui.disabled=false for resource '~/base_deals/app/test.ipynb'
+12:29:57.430 [info] Process Execution: ~/base_deals/.venv/bin/python -c "import ipykernel;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+12:29:57.615 [info] Process Execution: ~/base_deals/.venv/bin/python -c "import pip;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+12:29:57.631 [info] Process Execution: ~/base_deals/.venv/bin/python -m pip list
+12:29:58.066 [info] Process Execution: ~/base_deals/.venv/bin/python -c "import pip;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+12:29:58.145 [info] Process Execution: ~/base_deals/.venv/bin/python -m pip install -U ipykernel
+12:30:11.279 [info] Process Execution: ~/base_deals/.venv/bin/python -c "import ipykernel;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+12:30:11.580 [info] Process Execution: ~/base_deals/.venv/bin/python -m pip list
+12:30:11.646 [info] Starting Kernel (Python Path: ~/base_deals/.venv/bin/python, Venv, 3.11.2) for '~/base_deals/app/test.ipynb' (disableUI=true)
+12:30:11.711 [info] Process Execution: ~/base_deals/.venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+12:30:11.854 [info] Process Execution: ~/base_deals/.venv/bin/python -m ipykernel_launcher --f=/run/user/1016/jupyter/runtime/kernel-v3662b5ca9bea8b4b0b77857ebb60e2a95dad0409a.json
+    > cwd: ~/base_deals/app
+12:30:14.664 [info] Kernel successfully started
+12:30:14.704 [info] Process Execution: ~/base_deals/.venv/bin/python /home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/pythonFiles/printJupyterDataDir.py
+12:33:36.430 [warn] Cell completed with errors su [Error]: 'set' object is not subscriptable
+    at n.execute (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:294:4958) {
+  ename: 'TypeError',
+  evalue: "'set' object is not subscriptable",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[7]\x1B[39m\x1B[32m, line 14\x1B[39m\n' +
+      '\x1B[32m     12\x1B[39m \x1B[38;5;28;01mfor\x1B[39;00m i \x1B[38;5;129;01min\x1B[39;00m value:\n' +
+      '\x1B[32m     13\x1B[39m     \x1B[38;5;28mlist\x1B[39m.update(i)\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m14\x1B[39m \x1B[38;5;28mprint\x1B[39m(\x1B[38;5;28;43mlist\x1B[39;49m\x1B[43m[\x1B[49m\x1B[38;5;28;43mlist\x1B[39;49m\x1B[43m]\x1B[49m)\n',
+    "\x1B[31mTypeError\x1B[39m: 'set' object is not subscriptable"
+  ]
+}
+12:33:48.392 [warn] Cell completed with errors su [Error]: 'set' object is not callable
+    at n.execute (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:294:4958) {
+  ename: 'TypeError',
+  evalue: "'set' object is not callable",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[8]\x1B[39m\x1B[32m, line 14\x1B[39m\n' +
+      '\x1B[32m     12\x1B[39m \x1B[38;5;28;01mfor\x1B[39;00m i \x1B[38;5;129;01min\x1B[39;00m value:\n' +
+      '\x1B[32m     13\x1B[39m     \x1B[38;5;28mlist\x1B[39m.update(i)\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m14\x1B[39m \x1B[38;5;28mprint\x1B[39m(\x1B[38;5;28;43mlist\x1B[39;49m\x1B[43m(\x1B[49m\x1B[38;5;28;43mlist\x1B[39;49m\x1B[43m)\x1B[49m)\n',
+    "\x1B[31mTypeError\x1B[39m: 'set' object is not callable"
+  ]
+}
+12:33:51.967 [warn] Cell completed with errors su [Error]: 'set' object is not callable
+    at n.execute (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:294:4958) {
+  ename: 'TypeError',
+  evalue: "'set' object is not callable",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[9]\x1B[39m\x1B[32m, line 14\x1B[39m\n' +
+      '\x1B[32m     12\x1B[39m \x1B[38;5;28;01mfor\x1B[39;00m i \x1B[38;5;129;01min\x1B[39;00m value:\n' +
+      '\x1B[32m     13\x1B[39m     \x1B[38;5;28mlist\x1B[39m.update(i)\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m14\x1B[39m \x1B[38;5;28mprint\x1B[39m(\x1B[38;5;28;43mlist\x1B[39;49m\x1B[43m(\x1B[49m\x1B[43mliste\x1B[49m\x1B[43m)\x1B[49m)\n',
+    "\x1B[31mTypeError\x1B[39m: 'set' object is not callable"
+  ]
+}
+12:33:59.254 [warn] Cell completed with errors su [Error]: 'set' object is not callable
+    at n.execute (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:294:4958) {
+  ename: 'TypeError',
+  evalue: "'set' object is not callable",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[10]\x1B[39m\x1B[32m, line 14\x1B[39m\n' +
+      '\x1B[32m     12\x1B[39m \x1B[38;5;28;01mfor\x1B[39;00m i \x1B[38;5;129;01min\x1B[39;00m value:\n' +
+      '\x1B[32m     13\x1B[39m     liste.update(i)\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m14\x1B[39m \x1B[38;5;28mprint\x1B[39m(\x1B[38;5;28;43mlist\x1B[39;49m\x1B[43m(\x1B[49m\x1B[43mliste\x1B[49m\x1B[43m)\x1B[49m)\n',
+    "\x1B[31mTypeError\x1B[39m: 'set' object is not callable"
+  ]
+}
+12:34:28.665 [warn] Cell completed with errors su [Error]: 'set' object is not callable
+    at n.execute (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:294:4958) {
+  ename: 'TypeError',
+  evalue: "'set' object is not callable",
+  traceback: [
+    '\x1B[31m---------------------------------------------------------------------------\x1B[39m',
+    '\x1B[31mTypeError\x1B[39m                                 Traceback (most recent call last)',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[11]\x1B[39m\x1B[32m, line 15\x1B[39m\n' +
+      '\x1B[32m     13\x1B[39m         aggregated.update(lst)\n' +
+      '\x1B[32m     14\x1B[39m     \x1B[38;5;28;01mreturn\x1B[39;00m \x1B[38;5;28mlist\x1B[39m(aggregated)\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m15\x1B[39m \x1B[38;5;28mprint\x1B[39m(\x1B[43maggregate_list\x1B[49m\x1B[43m(\x1B[49m\x1B[43minvestors_by_source\x1B[49m\x1B[43m)\x1B[49m)\n',
+    '\x1B[36mCell\x1B[39m\x1B[36m \x1B[39m\x1B[32mIn[11]\x1B[39m\x1B[32m, line 14\x1B[39m, in \x1B[36maggregate_list\x1B[39m\x1B[34m(list_by_source)\x1B[39m\n' +
+      '\x1B[32m     12\x1B[39m \x1B[38;5;28;01mfor\x1B[39;00m lst \x1B[38;5;129;01min\x1B[39;00m list_by_source.values():\n' +
+      '\x1B[32m     13\x1B[39m     aggregated.update(lst)\n' +
+      '\x1B[32m---> \x1B[39m\x1B[32m14\x1B[39m \x1B[38;5;28;01mreturn\x1B[39;00m \x1B[38;5;28;43mlist\x1B[39;49m\x1B[43m(\x1B[49m\x1B[43maggregated\x1B[49m\x1B[43m)\x1B[49m\n',
+    "\x1B[31mTypeError\x1B[39m: 'set' object is not callable"
+  ]
+}
+12:35:04.115 [info] Restart requested ~/base_deals/app/test.ipynb
+12:35:04.148 [info] Process Execution: ~/base_deals/.venv/bin/python -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+12:35:04.190 [info] Process Execution: ~/base_deals/.venv/bin/python -m ipykernel_launcher --f=/run/user/1016/jupyter/runtime/kernel-v3ac7ab37a8b7e3783e936dd8ea5448246f75adabd.json
+    > cwd: ~/base_deals/app
+12:35:05.022 [info] Restarted cb2a220b-7b18-47fa-8705-bd3f229078cf
+20:49:41.832 [info] Dispose Kernel '~/base_deals/app/test.ipynb' associated with '~/base_deals/app/test.ipynb'
+20:49:41.832 [info] Dispose Kernel '~/base_deals/app/test.ipynb' associated with '~/base_deals/app/test.ipynb'
+20:49:41.832 [info] Dispose Kernel '~/base_deals/app/test.ipynb' associated with '~/base_deals/app/test.ipynb'

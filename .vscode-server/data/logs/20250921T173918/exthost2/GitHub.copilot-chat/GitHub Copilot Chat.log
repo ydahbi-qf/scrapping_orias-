@@ -1,0 +1,26 @@
+2025-09-21 17:39:58.333 [info] Can't use the Electron fetcher in this environment.
+2025-09-21 17:39:58.333 [info] Using the Node fetch fetcher.
+2025-09-21 17:39:58.333 [info] Initializing Git extension service.
+2025-09-21 17:39:58.333 [info] Successfully activated the vscode.git extension.
+2025-09-21 17:39:58.333 [info] Enablement state of the vscode.git extension: true.
+2025-09-21 17:39:58.333 [info] Successfully registered Git commit message provider.
+2025-09-21 17:39:59.778 [info] Logged in as ydahbi-qf
+2025-09-21 17:40:01.582 [info] Got Copilot token for ydahbi-qf
+2025-09-21 17:40:06.906 [info] Fetched model metadata in 5194ms 3b1ee06e-9cd1-45bf-9fdf-affc589d1e7e
+2025-09-21 17:40:07.082 [info] copilot token chat_enabled: true, sku: monthly_subscriber_quota
+2025-09-21 17:40:07.082 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2025-09-21 17:40:07.121 [info] Registering default platform agent...
+2025-09-21 17:40:07.482 [info] activationBlocker from 'languageModelAccess' took for 10423ms
+2025-09-21 17:55:12.752 [info] Fetched model metadata in 943ms 978bfe8f-d59f-4375-8caa-ecf5b6826ebf
+2025-09-21 18:10:13.621 [info] Logged in as ydahbi-qf
+2025-09-21 18:10:14.418 [info] Got Copilot token for ydahbi-qf
+2025-09-21 18:10:15.212 [info] copilot token chat_enabled: true, sku: monthly_subscriber_quota
+2025-09-21 18:25:16.940 [info] Fetched model metadata in 900ms b656795c-8b3f-4c1f-9bf7-41ef68133614
+2025-09-21 18:40:17.712 [info] Logged in as ydahbi-qf
+2025-09-21 18:40:18.526 [info] Got Copilot token for ydahbi-qf
+2025-09-21 18:40:19.340 [info] Fetched model metadata in 813ms 600d4f43-9fdc-4025-9e45-d3ac69678e7f
+2025-09-21 18:40:19.343 [info] copilot token chat_enabled: true, sku: monthly_subscriber_quota
+2025-09-21 19:10:20.781 [info] Logged in as ydahbi-qf
+2025-09-21 19:10:21.590 [info] Got Copilot token for ydahbi-qf
+2025-09-21 19:10:22.528 [info] copilot token chat_enabled: true, sku: monthly_subscriber_quota
+2025-09-21 19:10:22.611 [info] Fetched model metadata in 1019ms 362f59a3-1dd3-4f80-b7e4-32281231ed3b

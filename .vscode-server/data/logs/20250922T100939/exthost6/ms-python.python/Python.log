@@ -1,0 +1,50 @@
+2025-09-22 19:18:25.913 [info] Telemetry level is off
+2025-09-22 19:18:25.914 [info] Experiments are disabled, only manually opted experiments are active.
+2025-09-22 19:18:25.914 [warning] Dir "/home/ydahbi/deals/.pixi/envs" is not watchable (directory does not exist)
+2025-09-22 19:18:26.192 [info] Starting Environment refresh
+2025-09-22 19:18:26.193 [info] Starting Environment refresh
+2025-09-22 19:18:27.803 [info] Skipping ActivatedEnv Detection:  process.env.VSCODE_CLI !== '1'
+2025-09-22 19:18:27.804 [info] Skipping ActivatedEnv Detection:  process.env.VSCODE_CLI !== '1'
+2025-09-22 19:18:27.826 [info] > hatch env show --json
+2025-09-22 19:18:27.827 [info] cwd: .
+2025-09-22 19:18:27.865 [info] Environments refresh finished (event): 1675 milliseconds
+2025-09-22 19:18:27.866 [info] Environments refresh paths discovered: 1676 milliseconds
+2025-09-22 19:18:27.866 [info] Environments refresh finished (event): 1674 milliseconds
+2025-09-22 19:18:27.866 [info] Environments refresh paths discovered: 1674 milliseconds
+2025-09-22 19:18:27.871 [info] Environment refresh took 1682 milliseconds
+2025-09-22 19:18:27.872 [info] Environment refresh took 1680 milliseconds
+2025-09-22 19:18:27.887 [info] > pyenv which python
+2025-09-22 19:18:27.887 [info] cwd: .
+2025-09-22 19:18:27.980 [info] > /bin/python3 -I ~/.vscode-server/extensions/ms-python.python-2025.14.0-linux-x64/python_files/get_output_via_markers.py ~/.vscode-server/extensions/ms-python.python-2025.14.0-linux-x64/python_files/interpreterInfo.py
+2025-09-22 19:18:28.090 [info] > conda info --json
+2025-09-22 19:18:28.102 [info] Python interpreter path: /bin/python3
+2025-09-22 19:18:31.276 [info] Starting Pylance language server.
+2025-09-22 19:19:21.156 [info] Running installed packages checker:  {
+  id: '/bin/python3',
+  sysPrefix: '/usr',
+  envType: 'Global',
+  envName: '',
+  envPath: '/',
+  path: '/bin/python3',
+  architecture: 3,
+  sysVersion: '3.11.2 (main, Nov 30 2024, 21:22:50) [GCC 12.2.0]',
+  version: {
+    raw: '3.11.2',
+    major: 3,
+    minor: 11,
+    patch: 2,
+    build: [],
+    prerelease: [ 'final', '0' ]
+  },
+  displayName: 'Python 3.11.2 64-bit',
+  detailedDisplayName: 'Python 3.11.2 64-bit',
+  type: undefined
+} /home/ydahbi/.vscode-server/extensions/ms-python.python-2025.14.0-linux-x64/python_files/installed_check.py /home/ydahbi/deals/requirements.txt
+2025-09-22 19:19:21.157 [info] > /bin/python3 ~/.vscode-server/extensions/ms-python.python-2025.14.0-linux-x64/python_files/installed_check.py ./requirements.txt
+2025-09-22 19:23:32.084 [info] Discover tests for workspace name: deals - uri: /home/ydahbi/deals/app/db/session.py
+2025-09-22 19:26:13.624 [info] Discover tests for workspace name: deals - uri: /home/ydahbi/deals/app/models/article.py
+2025-09-22 19:26:20.248 [info] Discover tests for workspace name: deals - uri: /home/ydahbi/deals/app/models/article.py
+2025-09-22 19:27:24.168 [info] Discover tests for workspace name: deals - uri: /home/ydahbi/deals/app/db/articles_models.py
+2025-09-22 19:30:57.827 [info] Discover tests for workspace name: deals - uri: /home/ydahbi/deals/app/schemas/articles.py
+2025-09-22 19:32:27.316 [info] Discover tests for workspace name: deals - uri: /home/ydahbi/deals/app/schemas/deals.py
+2025-09-22 19:32:46.563 [info] Discover tests for workspace name: deals - uri: /home/ydahbi/deals/app/schemas/deals.py

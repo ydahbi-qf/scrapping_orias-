@@ -1,0 +1,28 @@
+2025-09-22 15:32:15.074 [info] (Client) Pylance async client (2025.6.1) started with python extension (2025.14.0)
+2025-09-22 15:32:17.620 [info] [Info  - 3:32:17 PM] (319139) Server root directory: file:///home/ydahbi/.vscode-server/extensions/ms-python.vscode-pylance-2025.6.1/dist
+2025-09-22 15:32:17.651 [info] [Info  - 3:32:17 PM] (319139) Pylance language server 2025.6.1 (pyright version 1.1.401, commit b249d11c) starting
+2025-09-22 15:32:17.654 [info] [Info  - 3:32:17 PM] (319139) Starting service instance "base_deals" for workspace "/home/ydahbi/base_deals"
+2025-09-22 15:32:22.014 [info] [Info  - 3:32:22 PM] (319139) Setting environmentName for service "base_deals": "3.11.2 (.venv venv)"
+2025-09-22 15:32:22.014 [info] [Info  - 3:32:22 PM] (319139) Setting pythonPath for service "base_deals": "/home/ydahbi/base_deals/.venv/bin/python"
+2025-09-22 15:32:22.015 [info] [Info  - 3:32:22 PM] (319139) No include entries specified; assuming /home/ydahbi/base_deals
+2025-09-22 15:32:22.020 [info] [Info  - 3:32:22 PM] (319139) Auto-excluding **/node_modules
+2025-09-22 15:32:22.020 [info] [Info  - 3:32:22 PM] (319139) Auto-excluding **/__pycache__
+2025-09-22 15:32:22.020 [info] [Info  - 3:32:22 PM] (319139) Auto-excluding **/.*
+2025-09-22 15:32:22.157 [info] [Info  - 3:32:22 PM] (319139) Assuming Python version 3.11.2.final.0
+2025-09-22 15:32:22.596 [info] [Info  - 3:32:22 PM] (319139) Found 20 source files
+2025-09-22 15:32:22.847 [info] [Info  - 3:32:22 PM] (319139) Setting environmentName for service "base_deals": "3.11.2 (.venv venv)"
+2025-09-22 15:32:22.847 [info] [Info  - 3:32:22 PM] (319139) Setting pythonPath for service "base_deals": "/home/ydahbi/base_deals/.venv/bin/python"
+2025-09-22 15:32:22.848 [info] [Info  - 3:32:22 PM] (319139) No include entries specified; assuming /home/ydahbi/base_deals
+2025-09-22 15:32:22.848 [info] [Info  - 3:32:22 PM] (319139) Auto-excluding **/node_modules
+2025-09-22 15:32:22.848 [info] [Info  - 3:32:22 PM] (319139) Auto-excluding **/__pycache__
+2025-09-22 15:32:22.861 [info] [Info  - 3:32:22 PM] (319139) Auto-excluding **/.*
+2025-09-22 15:32:23.089 [info] [Info  - 3:32:23 PM] (319139) Assuming Python version 3.11.2.final.0
+2025-09-22 15:32:23.427 [info] [Info  - 3:32:23 PM] (319139) Found 20 source files
+2025-09-22 15:32:25.519 [info] [Info  - 3:32:25 PM] (319139) BG: Priority queue background worker(2) root directory: file:///home/ydahbi/.vscode-server/extensions/ms-python.vscode-pylance-2025.6.1/dist
+2025-09-22 15:32:25.522 [info] [Info  - 3:32:25 PM] (319139) BG: Priority queue background worker(2) started
+2025-09-22 15:32:26.377 [info] [Info  - 3:32:26 PM] (319139) BG: Indexer background runner(3) root directory: file:///home/ydahbi/.vscode-server/extensions/ms-python.vscode-pylance-2025.6.1/dist (index)
+2025-09-22 15:32:26.378 [info] [Info  - 3:32:26 PM] (319139) BG: Indexing(3) started
+2025-09-22 15:32:28.918 [info] [Info  - 3:32:28 PM] (319139) BG: [IDX(3)] Long operation: scan packages file:///home/ydahbi/base_deals (2033ms)
+2025-09-22 15:32:28.918 [info] [Info  - 3:32:28 PM] (319139) BG: scanned(3) 36 files over 1 exec env
+2025-09-22 15:32:29.548 [info] [Info  - 3:32:29 PM] (319139) BG: indexed(3) 36 files over 1 exec env
+2025-09-22 15:32:29.772 [info] [Info  - 3:32:29 PM] (319139) BG: Indexing finished(3).

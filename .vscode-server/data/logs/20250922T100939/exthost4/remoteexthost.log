@@ -1,0 +1,20 @@
+2025-09-22 15:32:04.304 [info] Extension host with pid 318973 started
+2025-09-22 15:32:04.369 [info] Lock '/home/ydahbi/.vscode-server/data/User/workspaceStorage/64d9b72ce954ca0f68d6c1f9005252ab/vscode.lock': Lock acquired.
+2025-09-22 15:32:04.500 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: false, activationEvent: '*', root cause: vscode.git
+2025-09-22 15:32:04.505 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-09-22 15:32:04.508 [info] ExtensionService#_doActivateExtension ms-python.python, startup: false, activationEvent: 'onLanguage:python', root cause: ms-python.debugpy
+2025-09-22 15:32:04.509 [info] ExtensionService#_doActivateExtension ms-toolsai.jupyter, startup: false, activationEvent: 'onLanguage:python'
+2025-09-22 15:32:06.848 [info] ExtensionService#_doActivateExtension ms-toolsai.jupyter-renderers, startup: false, activationEvent: 'api', root cause: ms-toolsai.jupyter
+2025-09-22 15:32:06.872 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: '*'
+2025-09-22 15:32:06.872 [info] ExtensionService#_doActivateExtension vscode.github, startup: false, activationEvent: '*'
+2025-09-22 15:32:07.880 [info] ExtensionService#_doActivateExtension ms-python.debugpy, startup: false, activationEvent: 'onLanguage:python'
+2025-09-22 15:32:07.881 [info] ExtensionService#_doActivateExtension ms-python.vscode-pylance, startup: false, activationEvent: 'onLanguage:python'
+2025-09-22 15:32:08.814 [info] Eager extensions activated
+2025-09-22 15:32:08.816 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-09-22 15:32:08.817 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-09-22 15:32:08.817 [info] ExtensionService#_doActivateExtension GitHub.copilot, startup: false, activationEvent: 'onStartupFinished'
+2025-09-22 15:32:08.818 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onStartupFinished'
+2025-09-22 19:18:45.484 [info] ExtensionService#_doActivateExtension ms-azuretools.vscode-containers, startup: false, activationEvent: 'onLanguage:dockerfile'
+2025-09-23 03:49:27.953 [info] Extension host terminating: renderer disconnected for too long (1)
+2025-09-23 03:49:27.956 [info] Lock '/home/ydahbi/.vscode-server/data/User/workspaceStorage/64d9b72ce954ca0f68d6c1f9005252ab/vscode.lock': Marking the lockfile as scheduled to be released in 6000 ms.
+2025-09-23 03:49:28.253 [info] Extension host with pid 318973 exiting with code 0

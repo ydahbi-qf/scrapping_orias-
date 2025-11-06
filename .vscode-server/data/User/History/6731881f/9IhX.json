@@ -1,0 +1,10 @@
+{
+    "api_config": {
+      "api_key": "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",
+      "model": "gpt-4o-mini",
+      "temperature": 0,
+      "max_tokens": 1000
+    },
+    "detail": "high"
+  }
+  

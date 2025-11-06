@@ -1,0 +1,210 @@
+2025-09-19 12:32:27.099 [info] 
+
+
+
+
+2025-09-19 12:32:27.129 [info] Extension host agent started.
+2025-09-19 12:32:27.280 [info] [<unknown>][104b276c][ManagementConnection] New connection established.
+2025-09-19 12:32:27.366 [info] [<unknown>][ef386aef][ExtensionHostConnection] New connection established.
+2025-09-19 12:32:27.794 [info] [<unknown>][ef386aef][ExtensionHostConnection] <144533> Launched Extension Host Process.
+2025-09-19 12:32:38.409 [info] [<unknown>][a16c5473][ExtensionHostConnection] New connection established.
+2025-09-19 12:32:38.418 [info] [<unknown>][a16c5473][ExtensionHostConnection] <144689> Launched Extension Host Process.
+2025-09-19 12:32:38.423 [info] [<unknown>][0aef9007][ManagementConnection] New connection established.
+2025-09-19 12:33:05.601 [info] [<unknown>][104b276c][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-09-19 12:37:27.134 [info] New EH opened, aborting shutdown
+2025-09-19 12:37:27.142 [error] Error: Unexpected SIGPIPE
+    at process.<anonymous> (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/server-main.js:183:1060)
+    at process.emit (node:events:530:35)
+2025-09-19 12:37:42.084 [info] [<unknown>][ef386aef][ExtensionHostConnection] <144533> Extension Host Process exited with code: 0, signal: null.
+2025-09-19 15:33:11.625 [info] [<unknown>][104b276c][ManagementConnection] The reconnection grace time of 3h has expired, so the connection will be disposed.
+2025-09-19 19:17:46.703 [info] [<unknown>][0aef9007][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-09-19 19:45:28.331 [info] [<unknown>][0aef9007][ManagementConnection] Another client has connected, will shorten the wait for reconnection 5m before disposing...
+2025-09-19 19:45:28.335 [info] [<unknown>][b91c4224][ManagementConnection] New connection established.
+2025-09-19 19:45:28.337 [info] [<unknown>][71c31ea4][ExtensionHostConnection] New connection established.
+2025-09-19 19:45:28.364 [info] [<unknown>][71c31ea4][ExtensionHostConnection] <215661> Launched Extension Host Process.
+2025-09-19 19:46:07.912 [error] CodeExpectedError: Could not find pty 63 on pty host
+    at $.W (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:47:6392)
+    at $.updateIcon (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:47:1889)
+    at O.s.<computed> (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:46:2962)
+    at Object.call (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:28:4204)
+    at rl.s (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:81166)
+    at rl.q (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80689)
+    at ps.value (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80091)
+    at x.B (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2373)
+    at x.fire (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2591)
+    at process.C (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:24:29879)
+    at process.emit (node:events:518:28)
+    at emit (node:internal/child_process:950:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:83:21)
+2025-09-19 19:46:07.918 [error] CodeExpectedError: Could not find pty 63 on pty host
+    at $.W (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:47:6392)
+    at $.updateTitle (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:47:1839)
+    at O.s.<computed> (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:46:2962)
+    at Object.call (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:28:4204)
+    at rl.s (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:81166)
+    at rl.q (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80689)
+    at ps.value (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80091)
+    at x.B (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2373)
+    at x.fire (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2591)
+    at process.C (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:24:29879)
+    at process.emit (node:events:518:28)
+    at emit (node:internal/child_process:950:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:83:21)
+2025-09-19 19:46:07.918 [error] CodeExpectedError: Could not find pty 63 on pty host
+    at $.W (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:47:6392)
+    at $.updateTitle (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:47:1839)
+    at O.s.<computed> (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:46:2962)
+    at Object.call (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:28:4204)
+    at rl.s (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:81166)
+    at rl.q (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80689)
+    at ps.value (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80091)
+    at x.B (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2373)
+    at x.fire (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2591)
+    at process.C (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:24:29879)
+    at process.emit (node:events:518:28)
+    at emit (node:internal/child_process:950:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:83:21)
+2025-09-19 19:46:33.997 [error] CodeExpectedError: Could not find pty 63 on pty host
+    at $.W (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:47:6392)
+    at $.updateTitle (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:47:1839)
+    at O.s.<computed> (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:46:2962)
+    at Object.call (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:28:4204)
+    at rl.s (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:81166)
+    at rl.q (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80689)
+    at ps.value (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80091)
+    at x.B (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2373)
+    at x.fire (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2591)
+    at process.C (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:24:29879)
+    at process.emit (node:events:518:28)
+    at emit (node:internal/child_process:950:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:83:21)
+2025-09-19 19:46:44.568 [info] [<unknown>][df2b95a4][ExtensionHostConnection] New connection established.
+2025-09-19 19:46:44.577 [info] [<unknown>][8012ac16][ManagementConnection] New connection established.
+2025-09-19 19:46:44.603 [info] [<unknown>][df2b95a4][ExtensionHostConnection] <215955> Launched Extension Host Process.
+2025-09-19 19:47:15.963 [warning] No ptyHost heartbeat after 6 seconds
+2025-09-19 19:47:35.792 [info] [<unknown>][8012ac16][ManagementConnection] The client has disconnected gracefully, so the connection will be disposed.
+2025-09-19 19:47:37.151 [error] CodeExpectedError: Could not find pty 65 on pty host
+    at $.W (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:47:6392)
+    at $.updateIcon (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:47:1889)
+    at O.s.<computed> (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:46:2962)
+    at Object.call (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:28:4204)
+    at rl.s (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:81166)
+    at rl.q (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80689)
+    at ps.value (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80091)
+    at x.B (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2373)
+    at x.fire (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2591)
+    at process.C (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:24:29879)
+    at process.emit (node:events:518:28)
+    at emit (node:internal/child_process:950:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:83:21)
+2025-09-19 19:47:37.156 [error] CodeExpectedError: Could not find pty 65 on pty host
+    at $.W (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:47:6392)
+    at $.updateTitle (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:47:1839)
+    at O.s.<computed> (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:46:2962)
+    at Object.call (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:28:4204)
+    at rl.s (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:81166)
+    at rl.q (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80689)
+    at ps.value (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80091)
+    at x.B (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2373)
+    at x.fire (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2591)
+    at process.C (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:24:29879)
+    at process.emit (node:events:518:28)
+    at emit (node:internal/child_process:950:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:83:21)
+2025-09-19 19:47:37.156 [error] CodeExpectedError: Could not find pty 65 on pty host
+    at $.W (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:47:6392)
+    at $.updateTitle (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:47:1839)
+    at O.s.<computed> (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:46:2962)
+    at Object.call (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:28:4204)
+    at rl.s (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:81166)
+    at rl.q (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80689)
+    at ps.value (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80091)
+    at x.B (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2373)
+    at x.fire (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2591)
+    at process.C (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:24:29879)
+    at process.emit (node:events:518:28)
+    at emit (node:internal/child_process:950:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:83:21)
+2025-09-19 19:47:37.665 [info] [<unknown>][71c31ea4][ExtensionHostConnection] The client has reconnected.
+2025-09-19 19:47:38.722 [info] [<unknown>][b91c4224][ManagementConnection] The client has reconnected.
+2025-09-19 19:47:40.211 [error] CodeExpectedError: Could not find pty 65 on pty host
+    at $.W (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:47:6392)
+    at $.updateTitle (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:47:1839)
+    at O.s.<computed> (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:46:2962)
+    at Object.call (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:28:4204)
+    at rl.s (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:81166)
+    at rl.q (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80689)
+    at ps.value (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80091)
+    at x.B (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2373)
+    at x.fire (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2591)
+    at process.C (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:24:29879)
+    at process.emit (node:events:518:28)
+    at emit (node:internal/child_process:950:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:83:21)
+2025-09-19 19:47:58.608 [info] [<unknown>][71c31ea4][ExtensionHostConnection] The client has reconnected.
+2025-09-19 19:51:01.619 [info] [<unknown>][a16c5473][ExtensionHostConnection] <144689> Extension Host Process exited with code: 0, signal: null.
+2025-09-19 19:51:13.580 [info] [<unknown>][0aef9007][ManagementConnection] The reconnection short grace time of 5m has expired, so the connection will be disposed.
+2025-09-19 19:52:38.214 [info] [<unknown>][df2b95a4][ExtensionHostConnection] <215955> Extension Host Process exited with code: 0, signal: null.
+2025-09-19 20:44:10.311 [info] [<unknown>][b91c4224][ManagementConnection] The client has reconnected.
+2025-09-19 20:44:11.406 [error] CodeExpectedError: Could not find pty 66 on pty host
+    at $.W (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:47:6392)
+    at $.updateIcon (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:47:1889)
+    at O.s.<computed> (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:46:2962)
+    at Object.call (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:28:4204)
+    at rl.s (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:81166)
+    at rl.q (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80689)
+    at ps.value (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80091)
+    at x.B (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2373)
+    at x.fire (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2591)
+    at process.C (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:24:29879)
+    at process.emit (node:events:518:28)
+    at emit (node:internal/child_process:950:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:83:21)
+2025-09-19 20:44:11.407 [error] CodeExpectedError: Could not find pty 66 on pty host
+    at $.W (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:47:6392)
+    at $.updateTitle (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:47:1839)
+    at O.s.<computed> (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:46:2962)
+    at Object.call (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:28:4204)
+    at rl.s (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:81166)
+    at rl.q (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80689)
+    at ps.value (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80091)
+    at x.B (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2373)
+    at x.fire (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2591)
+    at process.C (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:24:29879)
+    at process.emit (node:events:518:28)
+    at emit (node:internal/child_process:950:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:83:21)
+2025-09-19 20:44:11.407 [error] CodeExpectedError: Could not find pty 66 on pty host
+    at $.W (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:47:6392)
+    at $.updateTitle (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:47:1839)
+    at O.s.<computed> (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:46:2962)
+    at Object.call (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:28:4204)
+    at rl.s (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:81166)
+    at rl.q (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80689)
+    at ps.value (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80091)
+    at x.B (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2373)
+    at x.fire (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2591)
+    at process.C (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:24:29879)
+    at process.emit (node:events:518:28)
+    at emit (node:internal/child_process:950:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:83:21)
+2025-09-19 20:44:11.408 [error] CodeExpectedError: Could not find pty 66 on pty host
+    at $.W (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:47:6392)
+    at $.updateTitle (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:47:1839)
+    at O.s.<computed> (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:46:2962)
+    at Object.call (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:28:4204)
+    at rl.s (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:81166)
+    at rl.q (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80689)
+    at ps.value (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:80091)
+    at x.B (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2373)
+    at x.fire (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:26:2591)
+    at process.C (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/platform/terminal/node/ptyHostMain.js:24:29879)
+    at process.emit (node:events:518:28)
+    at emit (node:internal/child_process:950:14)
+    at process.processTicksAndRejections (node:internal/process/task_queues:83:21)
+2025-09-19 20:44:25.118 [info] [<unknown>][71c31ea4][ExtensionHostConnection] The client has reconnected.
+2025-09-19 21:11:24.500 [info] [<unknown>][b91c4224][ManagementConnection] The client has disconnected, will wait for reconnection 3h before disposing...
+2025-09-20 00:11:04.832 [info] [<unknown>][71c31ea4][ExtensionHostConnection] <215661> Extension Host Process exited with code: 0, signal: null.
+2025-09-20 00:11:04.834 [info] Last EH closed, waiting before shutting down
+2025-09-20 00:11:32.497 [info] [<unknown>][b91c4224][ManagementConnection] The reconnection grace time of 3h has expired, so the connection will be disposed.
+2025-09-20 00:16:04.839 [info] Last EH closed, shutting down

@@ -1,0 +1,9 @@
+2025-09-18 21:09:37.604 [info] 
+
+
+
+
+2025-09-18 21:09:37.629 [info] Extension host agent started.
+2025-09-18 21:09:37.881 [error] [<unknown>][758fdb4a][ManagementConnection] Unknown reconnection token (never seen).
+2025-09-18 21:09:37.973 [info] Deleted marked for removal extension from disk ms-python.python /home/ydahbi/.vscode-server/extensions/ms-python.python-2025.8.0-linux-x64
+2025-09-18 21:14:37.634 [info] Last EH closed, shutting down

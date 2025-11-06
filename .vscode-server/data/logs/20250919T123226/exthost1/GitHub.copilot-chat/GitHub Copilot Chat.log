@@ -1,0 +1,8 @@
+2025-09-19 12:32:34.690 [info] Can't use the Electron fetcher in this environment.
+2025-09-19 12:32:34.690 [info] Using the Node fetch fetcher.
+2025-09-19 12:32:34.690 [info] Initializing Git extension service.
+2025-09-19 12:32:34.690 [info] Successfully activated the vscode.git extension.
+2025-09-19 12:32:34.690 [info] Enablement state of the vscode.git extension: true.
+2025-09-19 12:32:34.690 [info] Successfully registered Git commit message provider.
+2025-09-19 12:32:35.495 [info] Logged in as ydahbi-qf
+2025-09-19 12:32:36.582 [info] Got Copilot token for ydahbi-qf

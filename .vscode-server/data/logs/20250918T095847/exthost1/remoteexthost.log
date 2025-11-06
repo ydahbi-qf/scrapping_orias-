@@ -1,0 +1,22 @@
+2025-09-18 09:59:07.291 [info] Extension host with pid 66729 started
+2025-09-18 09:59:07.309 [info] Lock '/home/ydahbi/.vscode-server/data/User/workspaceStorage/64d9b72ce954ca0f68d6c1f9005252ab/vscode.lock': Lock acquired.
+2025-09-18 09:59:07.392 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: false, activationEvent: '*', root cause: vscode.git
+2025-09-18 09:59:07.394 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-09-18 09:59:07.395 [info] ExtensionService#_doActivateExtension ms-python.python, startup: false, activationEvent: 'onLanguage:python', root cause: ms-python.debugpy
+2025-09-18 09:59:08.173 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: '*'
+2025-09-18 09:59:08.174 [info] ExtensionService#_doActivateExtension vscode.github, startup: false, activationEvent: '*'
+2025-09-18 09:59:08.689 [info] ExtensionService#_doActivateExtension ms-python.debugpy, startup: false, activationEvent: 'onLanguage:python'
+2025-09-18 09:59:08.690 [info] ExtensionService#_doActivateExtension ms-python.vscode-pylance, startup: false, activationEvent: 'onLanguage:python'
+2025-09-18 09:59:09.452 [info] Eager extensions activated
+2025-09-18 09:59:09.452 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-09-18 09:59:09.453 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-09-18 09:59:09.453 [info] ExtensionService#_doActivateExtension GitHub.copilot, startup: false, activationEvent: 'onStartupFinished'
+2025-09-18 09:59:09.454 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onStartupFinished'
+2025-09-18 12:23:44.515 [info] ExtensionService#_doActivateExtension vscode.ipynb, startup: false, activationEvent: 'onNotebookSerializer:jupyter-notebook'
+2025-09-18 12:24:08.478 [info] ExtensionService#_doActivateExtension ms-toolsai.vscode-jupyter-slideshow, startup: false, activationEvent: 'onNotebook:jupyter-notebook'
+2025-09-18 12:24:08.479 [info] ExtensionService#_doActivateExtension ms-toolsai.vscode-jupyter-cell-tags, startup: false, activationEvent: 'onNotebook:jupyter-notebook'
+2025-09-18 12:24:08.479 [info] ExtensionService#_doActivateExtension ms-toolsai.jupyter, startup: false, activationEvent: 'onLanguage:python'
+2025-09-18 12:24:09.204 [info] ExtensionService#_doActivateExtension ms-toolsai.jupyter-renderers, startup: false, activationEvent: 'api', root cause: ms-toolsai.jupyter
+2025-09-18 12:24:28.648 [info] Extension host terminating: received terminate message from renderer
+2025-09-18 12:24:28.657 [info] Lock '/home/ydahbi/.vscode-server/data/User/workspaceStorage/64d9b72ce954ca0f68d6c1f9005252ab/vscode.lock': Marking the lockfile as scheduled to be released in 6000 ms.
+2025-09-18 12:24:29.001 [info] Extension host with pid 66729 exiting with code 0

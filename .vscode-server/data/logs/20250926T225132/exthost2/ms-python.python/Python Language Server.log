@@ -1,0 +1,55 @@
+2025-09-26 22:52:26.230 [info] (Client) Pylance async client (2025.6.1) started with python extension (2025.14.0)
+2025-09-26 22:52:31.969 [info] [Info  - 10:52:31 PM] (512496) Server root directory: file:///home/ydahbi/.vscode-server/extensions/ms-python.vscode-pylance-2025.6.1/dist
+2025-09-26 22:52:31.986 [info] [Info  - 10:52:31 PM] (512496) Pylance language server 2025.6.1 (pyright version 1.1.401, commit b249d11c) starting
+2025-09-26 22:52:31.988 [info] [Info  - 10:52:31 PM] (512496) Starting service instance "deals" for workspace "/home/ydahbi/deals"
+2025-09-26 22:52:32.330 [info] [Info  - 10:52:32 PM] (512496) Setting environmentName for service "deals": "3.7.3 (global)"
+2025-09-26 22:52:32.330 [info] [Info  - 10:52:32 PM] (512496) Setting pythonPath for service "deals": "/bin/python3"
+2025-09-26 22:52:32.330 [info] [Info  - 10:52:32 PM] (512496) No include entries specified; assuming /home/ydahbi/deals
+2025-09-26 22:52:32.330 [info] [Info  - 10:52:32 PM] (512496) Auto-excluding **/node_modules
+2025-09-26 22:52:32.330 [info] [Info  - 10:52:32 PM] (512496) Auto-excluding **/__pycache__
+2025-09-26 22:52:32.331 [info] [Info  - 10:52:32 PM] (512496) Auto-excluding **/.*
+2025-09-26 22:52:32.739 [info] [Info  - 10:52:32 PM] (512496) Assuming Python version 3.11.2.final.0
+2025-09-26 22:52:33.014 [info] [Info  - 10:52:33 PM] (512496) Found 10 source files
+2025-09-26 22:52:33.296 [info] [Info  - 10:52:33 PM] (512496) Setting environmentName for service "deals": "3.7.3 (global)"
+2025-09-26 22:52:33.296 [info] [Info  - 10:52:33 PM] (512496) Setting pythonPath for service "deals": "/bin/python3"
+2025-09-26 22:52:33.309 [info] [Info  - 10:52:33 PM] (512496) No include entries specified; assuming /home/ydahbi/deals
+2025-09-26 22:52:33.320 [info] [Info  - 10:52:33 PM] (512496) Auto-excluding **/node_modules
+2025-09-26 22:52:33.321 [info] [Info  - 10:52:33 PM] (512496) Auto-excluding **/__pycache__
+2025-09-26 22:52:33.321 [info] [Info  - 10:52:33 PM] (512496) Auto-excluding **/.*
+2025-09-26 22:52:33.504 [info] [Info  - 10:52:33 PM] (512496) Assuming Python version 3.11.2.final.0
+2025-09-26 22:52:33.910 [info] [Info  - 10:52:33 PM] (512496) Found 10 source files
+2025-09-26 22:52:37.453 [info] [Info  - 10:52:37 PM] (512496) BG: Priority queue background worker(2) root directory: file:///home/ydahbi/.vscode-server/extensions/ms-python.vscode-pylance-2025.6.1/dist
+2025-09-26 22:52:37.457 [info] [Info  - 10:52:37 PM] (512496) BG: Priority queue background worker(2) started
+2025-09-26 22:52:38.425 [info] [Info  - 10:52:38 PM] (512496) BG: Indexer background runner(3) root directory: file:///home/ydahbi/.vscode-server/extensions/ms-python.vscode-pylance-2025.6.1/dist (index)
+2025-09-26 22:52:38.425 [info] [Info  - 10:52:38 PM] (512496) BG: Indexing(3) started
+2025-09-26 22:52:38.645 [info] [Error - 10:52:38 PM] (512496) File or directory "/home/ydahbi/deals" does not exist.
+2025-09-26 22:52:38.671 [info] [Info  - 10:52:38 PM] (512496) Found 1 source file
+2025-09-26 22:52:41.119 [info] [Info  - 10:52:41 PM] (512496) BG: [IDX(3)] Long operation: scan packages file:///home/ydahbi/deals (2431ms)
+2025-09-26 22:52:41.119 [info] [Info  - 10:52:41 PM] (512496) BG: scanned(3) 75 files over 1 exec env
+2025-09-26 22:52:41.859 [info] [Info  - 10:52:41 PM] (512496) BG: indexed(3) 75 files over 1 exec env
+2025-09-26 22:52:41.976 [info] [Info  - 10:52:41 PM] (512496) BG: Indexing finished(3).
+2025-09-26 23:01:42.064 [info] [Info  - 11:01:42 PM] (512496) Setting environmentName for service "deals": "3.7.3 (global)"
+2025-09-26 23:01:42.065 [info] [Info  - 11:01:42 PM] (512496) Setting pythonPath for service "deals": "/bin/python3"
+2025-09-26 23:01:42.066 [info] [Info  - 11:01:42 PM] (512496) No include entries specified; assuming /home/ydahbi/deals
+2025-09-26 23:01:42.066 [info] [Info  - 11:01:42 PM] (512496) Auto-excluding **/node_modules
+2025-09-26 23:01:42.066 [info] [Info  - 11:01:42 PM] (512496) Auto-excluding **/__pycache__
+2025-09-26 23:01:42.066 [info] [Info  - 11:01:42 PM] (512496) Auto-excluding **/.*
+2025-09-26 23:01:42.133 [info] [Info  - 11:01:42 PM] (512496) Assuming Python version 3.11.2.final.0
+2025-09-26 23:01:42.442 [info] [Info  - 11:01:42 PM] (512496) Found 8 source files
+2025-09-26 23:01:44.643 [info] [Info  - 11:01:44 PM] (512496) BG: Indexer background runner(4) root directory: file:///home/ydahbi/.vscode-server/extensions/ms-python.vscode-pylance-2025.6.1/dist (index)
+2025-09-26 23:01:44.644 [info] [Info  - 11:01:44 PM] (512496) BG: Indexing(4) started
+2025-09-26 23:01:45.799 [info] [Info  - 11:01:45 PM] (512496) BG: scanned(4) 75 files over 1 exec env
+2025-09-26 23:01:46.640 [info] [Info  - 11:01:46 PM] (512496) BG: indexed(4) 75 files over 1 exec env
+2025-09-26 23:01:46.723 [info] [Info  - 11:01:46 PM] (512496) BG: Indexing finished(4).
+2025-09-26 23:31:01.400 [info] [Info  - 11:31:01 PM] (512496) Starting service instance "<default>" for workspace ""
+2025-09-26 23:31:01.563 [info] [Info  - 11:31:01 PM] (512496) Setting environmentName for service "<default>": "3.7.3 (global)"
+2025-09-26 23:31:01.564 [info] [Info  - 11:31:01 PM] (512496) Setting pythonPath for service "<default>": "/bin/python3"
+2025-09-26 23:31:01.564 [info] [Info  - 11:31:01 PM] (512496) No include entries specified; assuming /<default workspace root>
+2025-09-26 23:31:01.566 [info] [Info  - 11:31:01 PM] (512496) Auto-excluding **/node_modules
+2025-09-26 23:31:01.566 [info] [Info  - 11:31:01 PM] (512496) Auto-excluding **/__pycache__
+2025-09-26 23:31:01.566 [info] [Info  - 11:31:01 PM] (512496) Auto-excluding **/.*
+2025-09-26 23:31:01.639 [info] [Info  - 11:31:01 PM] (512496) Assuming Python version 3.11.2.final.0
+2025-09-26 23:31:01.907 [info] [Error - 11:31:01 PM] (512496) File or directory "/<default workspace root>" does not exist.
+2025-09-26 23:31:01.908 [info] [Info  - 11:31:01 PM] (512496) No source files found.
+2025-09-26 23:31:04.442 [info] [Info  - 11:31:04 PM] (512496) BG: Priority queue background worker(6) root directory: file:///home/ydahbi/.vscode-server/extensions/ms-python.vscode-pylance-2025.6.1/dist
+2025-09-26 23:31:04.447 [info] [Info  - 11:31:04 PM] (512496) BG: Priority queue background worker(6) started

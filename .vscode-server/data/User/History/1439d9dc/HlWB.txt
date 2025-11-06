@@ -1,0 +1,5 @@
+Extract all visible content from this image, exactly as it appears, without summarizing, interpreting, or omitting anything.
+Transcribe all text, reproduce all tables in full, and describe any signatures, stamps, logos, or symbols with their location.
+For any blurry or unreadable areas, state this explicitly.
+Do not add or invent anything. Output only the extracted content, structured as closely as possible to the original image.
+

@@ -1,0 +1,45 @@
+2025-09-22 19:18:28.735 [info] (Client) Pylance async client (2025.6.1) started with python extension (2025.14.0)
+2025-09-22 19:18:31.173 [info] [Info  - 7:18:31 PM] (396798) Server root directory: file:///home/ydahbi/.vscode-server/extensions/ms-python.vscode-pylance-2025.6.1/dist
+2025-09-22 19:18:31.173 [info] [Info  - 7:18:31 PM] (396798) Pylance language server 2025.6.1 (pyright version 1.1.401, commit b249d11c) starting
+2025-09-22 19:18:31.195 [info] [Info  - 7:18:31 PM] (396798) Starting service instance "deals" for workspace "/home/ydahbi/deals"
+2025-09-22 19:18:31.492 [info] [Info  - 7:18:31 PM] (396798) Setting environmentName for service "deals": "3.11.2 (global)"
+2025-09-22 19:18:31.492 [info] [Info  - 7:18:31 PM] (396798) Setting pythonPath for service "deals": "/bin/python3"
+2025-09-22 19:18:31.493 [info] [Info  - 7:18:31 PM] (396798) No include entries specified; assuming /home/ydahbi/deals
+2025-09-22 19:18:31.494 [info] [Info  - 7:18:31 PM] (396798) Auto-excluding **/node_modules
+2025-09-22 19:18:31.495 [info] [Info  - 7:18:31 PM] (396798) Auto-excluding **/__pycache__
+2025-09-22 19:18:31.495 [info] [Info  - 7:18:31 PM] (396798) Auto-excluding **/.*
+2025-09-22 19:18:31.541 [info] [Info  - 7:18:31 PM] (396798) Assuming Python version 3.11.2.final.0
+2025-09-22 19:18:31.827 [info] [Info  - 7:18:31 PM] (396798) Found 1 source file
+2025-09-22 19:18:31.943 [info] [Info  - 7:18:31 PM] (396798) Setting environmentName for service "deals": "3.11.2 (global)"
+2025-09-22 19:18:31.945 [info] [Info  - 7:18:31 PM] (396798) Setting pythonPath for service "deals": "/bin/python3"
+2025-09-22 19:18:31.952 [info] [Info  - 7:18:31 PM] (396798) No include entries specified; assuming /home/ydahbi/deals
+2025-09-22 19:18:31.953 [info] [Info  - 7:18:31 PM] (396798) Auto-excluding **/node_modules
+2025-09-22 19:18:31.957 [info] [Info  - 7:18:31 PM] (396798) Auto-excluding **/__pycache__
+2025-09-22 19:18:31.957 [info] [Info  - 7:18:31 PM] (396798) Auto-excluding **/.*
+2025-09-22 19:18:32.083 [info] [Info  - 7:18:32 PM] (396798) Assuming Python version 3.11.2.final.0
+2025-09-22 19:18:32.452 [info] [Info  - 7:18:32 PM] (396798) Found 1 source file
+2025-09-22 19:18:35.217 [info] [Info  - 7:18:35 PM] (396798) BG: Priority queue background worker(2) root directory: file:///home/ydahbi/.vscode-server/extensions/ms-python.vscode-pylance-2025.6.1/dist
+2025-09-22 19:18:35.220 [info] [Info  - 7:18:35 PM] (396798) BG: Priority queue background worker(2) started
+2025-09-22 19:18:36.466 [info] [Info  - 7:18:36 PM] (396798) BG: Indexer background runner(3) root directory: file:///home/ydahbi/.vscode-server/extensions/ms-python.vscode-pylance-2025.6.1/dist (index)
+2025-09-22 19:18:36.466 [info] [Info  - 7:18:36 PM] (396798) BG: Indexing(3) started
+2025-09-22 19:18:38.850 [info] [Info  - 7:18:38 PM] (396798) BG: [IDX(3)] Long operation: scan packages file:///home/ydahbi/deals (2184ms)
+2025-09-22 19:18:38.850 [info] [Info  - 7:18:38 PM] (396798) BG: scanned(3) 75 files over 1 exec env
+2025-09-22 19:18:41.931 [info] [Info  - 7:18:41 PM] (396798) BG: [IDX(3)] Long operation: index execution environment file:///home/ydahbi/deals (2388ms)
+2025-09-22 19:18:41.964 [info] [Info  - 7:18:41 PM] (396798) BG: [IDX(3)] Long operation: index packages file:///home/ydahbi/deals (2469ms)
+2025-09-22 19:18:41.965 [info] [Info  - 7:18:41 PM] (396798) BG: indexed(3) 75 files over 1 exec env
+2025-09-22 19:18:42.184 [info] [Info  - 7:18:42 PM] (396798) BG: Indexing finished(3).
+2025-09-22 19:20:47.800 [info] [Info  - 7:20:47 PM] (396798) Found 1 source file
+2025-09-22 19:22:53.092 [info] [Info  - 7:22:53 PM] (396798) Found 2 source files
+2025-09-22 19:23:01.921 [info] [Info  - 7:23:01 PM] (396798) Found 3 source files
+2025-09-22 19:24:02.421 [info] [Info  - 7:24:02 PM] (396798) Found 4 source files
+2025-09-22 19:24:12.997 [info] [Info  - 7:24:12 PM] (396798) Found 5 source files
+2025-09-22 19:24:19.557 [info] [Info  - 7:24:19 PM] (396798) Found 6 source files
+2025-09-22 19:27:04.212 [info] [Info  - 7:27:04 PM] (396798) Found 7 source files
+2025-09-22 19:29:27.244 [info] [Info  - 7:29:27 PM] (396798) Found 8 source files
+2025-09-22 19:29:35.435 [info] [Info  - 7:29:35 PM] (396798) Found 5 source files
+2025-09-22 19:30:25.973 [info] [Info  - 7:30:25 PM] (396798) Found 6 source files
+2025-09-22 19:30:54.920 [info] [Info  - 7:30:54 PM] (396798) Found 7 source files
+2025-09-22 19:31:10.144 [info] [Info  - 7:31:10 PM] (396798) Found 8 source files
+2025-09-22 19:33:09.951 [info] [Info  - 7:33:09 PM] (396798) Found 9 source files
+2025-09-22 19:36:07.567 [info] [Info  - 7:36:07 PM] (396798) Found 10 source files
+2025-09-22 19:36:27.471 [info] [Info  - 7:36:27 PM] (396798) Found 10 source files

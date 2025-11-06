@@ -1,0 +1,805 @@
+2025-09-26 22:52:15.547 [info] [main] Log level: Info
+2025-09-26 22:52:15.547 [info] [main] Validating found git in: "git"
+2025-09-26 22:52:15.547 [info] [main] Using git "2.39.5" from "git"
+2025-09-26 22:52:15.547 [info] [Model][doInitialScan] Initial repository scan started
+2025-09-26 22:52:15.547 [info] > git rev-parse --show-toplevel [11ms]
+2025-09-26 22:52:15.547 [info] > git rev-parse --git-dir --git-common-dir [4ms]
+2025-09-26 22:52:15.547 [info] [Model][openRepository] Opened repository: /home/ydahbi/deals
+2025-09-26 22:52:15.547 [info] > git rev-parse --show-toplevel [24ms]
+2025-09-26 22:52:15.547 [info] [Model][doInitialScan] Initial repository scan completed - repositories (1), closed repositories (0), parent repositories (0), unsafe repositories (0)
+2025-09-26 22:52:15.547 [info] > git config --get commit.template [35ms]
+2025-09-26 22:52:15.566 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [12ms]
+2025-09-26 22:52:15.580 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ydahbi/deals/.git/refs/remotes/origin/main'
+2025-09-26 22:52:15.584 [info] > git rev-parse refs/remotes/origin/main [4ms]
+2025-09-26 22:52:15.597 [info] > git status -z -uall [7ms]
+2025-09-26 22:52:15.599 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2025-09-26 22:52:15.673 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [17ms]
+2025-09-26 22:52:15.687 [info] > git config --get commit.template [19ms]
+2025-09-26 22:52:15.701 [info] > git config --get --local branch.main.vscode-merge-base [16ms]
+2025-09-26 22:52:15.727 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/main refs/remotes/origin/main [14ms]
+2025-09-26 22:52:15.738 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [38ms]
+2025-09-26 22:52:15.742 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ydahbi/deals/.git/refs/remotes/origin/main'
+2025-09-26 22:52:15.744 [info] > git merge-base refs/heads/main refs/remotes/origin/main [8ms]
+2025-09-26 22:52:15.750 [info] > git rev-parse refs/remotes/origin/main [8ms]
+2025-09-26 22:52:15.764 [info] > git status -z -uall [10ms]
+2025-09-26 22:52:15.765 [info] > git diff --name-status -z --diff-filter=ADMR c0d2d03cb685f119ec4242e31d566e1cad2c3d4d...refs/remotes/origin/main [17ms]
+2025-09-26 22:52:15.767 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [8ms]
+2025-09-26 22:52:16.225 [info] > git check-ignore -v -z --stdin [53ms]
+2025-09-26 22:52:20.331 [info] > git show --textconv :config.py [4009ms]
+2025-09-26 22:52:20.331 [info] > git show --textconv HEAD:config.py [4003ms]
+2025-09-26 22:52:20.331 [info] > git ls-tree -l HEAD -- config.py [3994ms]
+2025-09-26 22:52:20.344 [info] > git ls-files --stage -- config.py [4011ms]
+2025-09-26 22:52:20.378 [info] > git cat-file -s e69de29bb2d1d6434b8b29ae775ad8c2e48c5391 [28ms]
+2025-09-26 22:52:20.379 [info] > git hash-object -t tree /dev/null [36ms]
+2025-09-26 22:52:20.380 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/config.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fconfig.py%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-26 22:52:20.401 [info] > git hash-object -t tree /dev/null [42ms]
+2025-09-26 22:52:20.401 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/config.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fconfig.py%22%2C%22ref%22%3A%22HEAD%22%7D
+2025-09-26 22:52:22.482 [info] > git check-ignore -v -z --stdin [1127ms]
+2025-09-26 22:52:22.489 [info] > git config --get commit.template [20ms]
+2025-09-26 22:52:22.720 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [37ms]
+2025-09-26 22:52:23.791 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ydahbi/deals/.git/refs/remotes/origin/main'
+2025-09-26 22:52:23.884 [info] > git rev-parse refs/remotes/origin/main [94ms]
+2025-09-26 22:52:23.923 [info] > git status -z -uall [30ms]
+2025-09-26 22:52:23.931 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [26ms]
+2025-09-26 22:52:26.165 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [360ms]
+2025-09-26 22:52:39.393 [warning] [Git][getHEAD] Failed to parse HEAD file: ENOENT: no such file or directory, open '/home/ydahbi/deals/.git/HEAD'
+2025-09-26 22:52:39.431 [warning] [Git][getRemotes] Error: ENOENT: no such file or directory, open '/home/ydahbi/deals/.git/config'
+2025-09-26 22:52:39.505 [warning] [Git][getHEAD] Failed to parse HEAD file: ENOENT: no such file or directory, open '/home/ydahbi/deals/.git/HEAD'
+2025-09-26 22:52:39.525 [warning] [Git][getRemotes] Error: ENOENT: no such file or directory, open '/home/ydahbi/deals/.git/config'
+2025-09-26 22:53:23.097 [info] > git rev-parse --show-toplevel [3ms]
+2025-09-26 22:53:23.107 [info] > git rev-parse --git-dir --git-common-dir [1ms]
+2025-09-26 22:53:23.117 [info] [Model][openRepository] Opened repository: /home/ydahbi/deals
+2025-09-26 22:53:23.142 [info] > git config --get commit.template [11ms]
+2025-09-26 22:53:23.144 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [3ms]
+2025-09-26 22:53:23.156 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ydahbi/deals/.git/refs/remotes/origin/main'
+2025-09-26 22:53:23.157 [info] > git rev-parse refs/remotes/origin/main [2ms]
+2025-09-26 22:53:23.178 [info] > git status -z -uall [10ms]
+2025-09-26 22:53:23.180 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [4ms]
+2025-09-26 22:53:23.223 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [25ms]
+2025-09-26 22:53:23.242 [info] > git config --get commit.template [31ms]
+2025-09-26 22:53:23.244 [info] > git config --get --local branch.main.vscode-merge-base [11ms]
+2025-09-26 22:53:23.244 [warning] [Git][config] git config failed: Failed to execute git
+2025-09-26 22:53:23.268 [info] > git reflog main --grep-reflog=branch: Created from *. [12ms]
+2025-09-26 22:53:23.280 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [14ms]
+2025-09-26 22:53:23.288 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ydahbi/deals/.git/refs/remotes/origin/main'
+2025-09-26 22:53:23.300 [info] > git symbolic-ref --short refs/remotes/origin/HEAD [22ms]
+2025-09-26 22:53:23.308 [info] > git rev-parse refs/remotes/origin/main [21ms]
+2025-09-26 22:53:23.334 [info] > git status -z -uall [13ms]
+2025-09-26 22:53:23.337 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/main refs/remotes/origin/main [28ms]
+2025-09-26 22:53:23.350 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [18ms]
+2025-09-26 22:53:23.369 [info] > git config --add --local branch.main.vscode-merge-base origin/main [23ms]
+2025-09-26 22:53:23.387 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [23ms]
+2025-09-26 22:53:23.556 [info] > git config --get commit.template [170ms]
+2025-09-26 22:53:23.559 [info] > git config --get --local branch.main.vscode-merge-base [159ms]
+2025-09-26 22:53:23.580 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/origin/main refs/remotes/origin/main [10ms]
+2025-09-26 22:53:23.593 [info] > git for-each-ref --format=%(refname)%00%(upstream:short)%00%(objectname)%00%(upstream:track)%00%(upstream:remotename)%00%(upstream:remoteref) refs/heads/main refs/remotes/main [15ms]
+2025-09-26 22:53:23.604 [warning] [Git][revParse] Unable to read file: ENOENT: no such file or directory, open '/home/ydahbi/deals/.git/refs/remotes/origin/main'
+2025-09-26 22:53:23.605 [info] > git merge-base refs/heads/main refs/remotes/origin/main [14ms]
+2025-09-26 22:53:23.627 [info] > git rev-parse refs/remotes/origin/main [23ms]
+2025-09-26 22:53:23.650 [info] > git status -z -uall [13ms]
+2025-09-26 22:53:23.651 [info] > git diff --name-status -z --diff-filter=ADMR c0d2d03cb685f119ec4242e31d566e1cad2c3d4d...refs/remotes/origin/main [38ms]
+2025-09-26 22:53:23.652 [info] > git for-each-ref --sort -committerdate --format %(refname)%00%(objectname)%00%(*objectname) [5ms]
+2025-09-26 22:53:23.737 [info] > git check-ignore -v -z --stdin [4ms]
+2025-09-26 22:53:24.301 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [4ms]
+2025-09-26 22:53:41.117 [info] > git check-ignore -v -z --stdin [2ms]
+2025-09-26 22:53:50.681 [info] > git show --textconv :src/models/deal.py [17ms]
+2025-09-26 22:53:50.698 [info] > git ls-files --stage -- src/models/deal.py [22ms]
+2025-09-26 22:53:50.709 [info] > git hash-object -t tree /dev/null [16ms]
+2025-09-26 22:53:50.710 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/models/deal.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmodels%2Fdeal.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 22:53:50.711 [info] > git hash-object -t tree /dev/null [3ms]
+2025-09-26 22:53:50.711 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/models/deal.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmodels%2Fdeal.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 22:53:50.798 [info] > git check-ignore -v -z --stdin [4ms]
+2025-09-26 22:53:53.704 [info] > git blame --root --incremental c0d2d03cb685f119ec4242e31d566e1cad2c3d4d -- src/models/deal.py [28ms]
+2025-09-26 22:53:53.704 [info] fatal: no such path src/models/deal.py in c0d2d03cb685f119ec4242e31d566e1cad2c3d4d
+2025-09-26 22:54:18.739 [info] > git check-ignore -v -z --stdin [3ms]
+2025-09-26 22:54:25.817 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [5ms]
+2025-09-26 22:56:01.690 [info] > git check-ignore -v -z --stdin [4ms]
+2025-09-26 22:56:25.861 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [37ms]
+2025-09-26 22:56:27.010 [info] > git check-ignore -v -z --stdin [14ms]
+2025-09-26 22:57:54.751 [info] > git check-ignore -v -z --stdin [9ms]
+2025-09-26 22:58:10.746 [info] > git show --textconv :.env.example [20ms]
+2025-09-26 22:58:10.747 [info] > git ls-files --stage -- .env.example [5ms]
+2025-09-26 22:58:10.748 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/.env.example.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2F.env.example%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 22:58:10.749 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/.env.example.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2F.env.example%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 22:58:10.835 [info] > git check-ignore -v -z --stdin [19ms]
+2025-09-26 22:58:19.388 [info] > git show --textconv :.gitignore [14ms]
+2025-09-26 22:58:19.389 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/.gitignore.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2F.gitignore%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 22:58:19.390 [info] > git ls-files --stage -- .gitignore [4ms]
+2025-09-26 22:58:19.391 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/.gitignore.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2F.gitignore%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 22:58:19.575 [info] > git check-ignore -v -z --stdin [2ms]
+2025-09-26 22:58:25.813 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [6ms]
+2025-09-26 22:58:48.836 [info] > git show --textconv :requirements.txt [18ms]
+2025-09-26 22:58:48.837 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/requirements.txt.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Frequirements.txt%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 22:58:48.849 [info] > git ls-files --stage -- requirements.txt [16ms]
+2025-09-26 22:58:48.850 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/requirements.txt.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Frequirements.txt%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 22:58:52.467 [info] > git show --textconv :.env [15ms]
+2025-09-26 22:58:52.468 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/.env.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2F.env%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 22:58:52.469 [info] > git ls-files --stage -- .env [3ms]
+2025-09-26 22:58:52.470 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/.env.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2F.env%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 22:58:52.561 [info] > git check-ignore -v -z --stdin [5ms]
+2025-09-26 22:59:07.626 [info] > git show --textconv :Docker [16ms]
+2025-09-26 22:59:07.627 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/Docker.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2FDocker%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 22:59:07.632 [info] > git ls-files --stage -- Docker [12ms]
+2025-09-26 22:59:07.632 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/Docker.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2FDocker%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 22:59:07.737 [info] > git check-ignore -v -z --stdin [4ms]
+2025-09-26 22:59:25.640 [info] > git check-ignore -v -z --stdin [3ms]
+2025-09-26 22:59:25.816 [info] > git show --textconv :Dockerfile [26ms]
+2025-09-26 22:59:25.817 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/Dockerfile.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2FDockerfile%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 22:59:25.825 [info] > git ls-files --stage -- Dockerfile [16ms]
+2025-09-26 22:59:25.826 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/Dockerfile.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2FDockerfile%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 22:59:35.961 [info] > git show --textconv :docker-compose.yml [13ms]
+2025-09-26 22:59:35.962 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/docker-compose.yml.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fdocker-compose.yml%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 22:59:35.963 [info] > git ls-files --stage -- docker-compose.yml [4ms]
+2025-09-26 22:59:35.964 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/docker-compose.yml.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fdocker-compose.yml%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 22:59:36.114 [info] > git check-ignore -v -z --stdin [2ms]
+2025-09-26 22:59:57.566 [info] > git show --textconv :src/config.py [17ms]
+2025-09-26 22:59:57.567 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/config.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fconfig.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 22:59:57.568 [info] > git ls-files --stage -- src/config.py [6ms]
+2025-09-26 22:59:57.568 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/config.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fconfig.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 22:59:57.705 [info] > git check-ignore -v -z --stdin [4ms]
+2025-09-26 23:00:04.816 [info] > git show --textconv :__init__.py [15ms]
+2025-09-26 23:00:04.817 [info] > git ls-files --stage -- __init__.py [5ms]
+2025-09-26 23:00:04.817 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/__init__.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2F__init__.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:00:04.818 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/__init__.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2F__init__.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:00:04.894 [info] > git check-ignore -v -z --stdin [3ms]
+2025-09-26 23:00:11.569 [info] > git show --textconv :src/__init__.py [17ms]
+2025-09-26 23:00:11.569 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/__init__.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2F__init__.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:00:11.572 [info] > git ls-files --stage -- src/__init__.py [5ms]
+2025-09-26 23:00:11.577 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/__init__.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2F__init__.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:00:11.723 [info] > git check-ignore -v -z --stdin [2ms]
+2025-09-26 23:00:17.350 [info] > git show --textconv :src/utils/__init__.py [13ms]
+2025-09-26 23:00:17.352 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/__init__.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2F__init__.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:00:17.353 [info] > git ls-files --stage -- src/utils/__init__.py [4ms]
+2025-09-26 23:00:17.354 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/__init__.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2F__init__.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:00:17.489 [info] > git check-ignore -v -z --stdin [2ms]
+2025-09-26 23:00:19.942 [info] > git show --textconv :src/schemas/__init__.py [14ms]
+2025-09-26 23:00:19.943 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/schemas/__init__.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fschemas%2F__init__.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:00:19.944 [info] > git ls-files --stage -- src/schemas/__init__.py [7ms]
+2025-09-26 23:00:19.944 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/schemas/__init__.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fschemas%2F__init__.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:00:20.107 [info] > git check-ignore -v -z --stdin [2ms]
+2025-09-26 23:00:21.981 [info] > git show --textconv :src/models/__init__.py [16ms]
+2025-09-26 23:00:21.982 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/models/__init__.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmodels%2F__init__.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:00:21.983 [info] > git ls-files --stage -- src/models/__init__.py [6ms]
+2025-09-26 23:00:21.984 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/models/__init__.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmodels%2F__init__.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:00:22.188 [info] > git check-ignore -v -z --stdin [2ms]
+2025-09-26 23:00:24.489 [info] > git show --textconv :src/db/__init__.py [20ms]
+2025-09-26 23:00:24.490 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/db/__init__.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fdb%2F__init__.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:00:24.492 [info] > git ls-files --stage -- src/db/__init__.py [9ms]
+2025-09-26 23:00:24.492 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/db/__init__.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fdb%2F__init__.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:00:24.744 [info] > git check-ignore -v -z --stdin [6ms]
+2025-09-26 23:00:25.811 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [3ms]
+2025-09-26 23:00:31.736 [info] > git show --textconv :cli/__init__.py [30ms]
+2025-09-26 23:00:31.736 [info] > git check-ignore -v -z --stdin [2ms]
+2025-09-26 23:00:31.739 [info] > git ls-files --stage -- cli/__init__.py [21ms]
+2025-09-26 23:00:31.739 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/cli/__init__.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fcli%2F__init__.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:00:31.740 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/cli/__init__.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fcli%2F__init__.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:00:59.346 [info] > git blame --root --incremental c0d2d03cb685f119ec4242e31d566e1cad2c3d4d -- cli/__init__.py [4ms]
+2025-09-26 23:00:59.346 [info] fatal: no such path cli/__init__.py in c0d2d03cb685f119ec4242e31d566e1cad2c3d4d
+2025-09-26 23:01:12.482 [info] > git show --textconv :Dockerfile [17ms]
+2025-09-26 23:01:12.483 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/Dockerfile.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2FDockerfile%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:01:12.484 [info] > git ls-files --stage -- Dockerfile [4ms]
+2025-09-26 23:01:12.485 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/Dockerfile.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2FDockerfile%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:01:14.571 [info] > git show --textconv :cli/__init__.py [14ms]
+2025-09-26 23:01:14.572 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/cli/__init__.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fcli%2F__init__.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:01:14.573 [info] > git ls-files --stage -- cli/__init__.py [5ms]
+2025-09-26 23:01:14.573 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/cli/__init__.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fcli%2F__init__.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:01:18.259 [info] > git show --textconv :Dockerfile [14ms]
+2025-09-26 23:01:18.260 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/Dockerfile.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2FDockerfile%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:01:18.261 [info] > git ls-files --stage -- Dockerfile [3ms]
+2025-09-26 23:01:18.262 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/Dockerfile.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2FDockerfile%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:01:19.298 [info] > git blame --root --incremental c0d2d03cb685f119ec4242e31d566e1cad2c3d4d -- Dockerfile [4ms]
+2025-09-26 23:01:19.298 [info] fatal: no such path Dockerfile in c0d2d03cb685f119ec4242e31d566e1cad2c3d4d
+2025-09-26 23:01:41.968 [info] > git log --format=%H%n%aN%n%aE%n%at%n%ct%n%P%n%D%n%B -z --shortstat --diff-merges=first-parent -n50 --skip=0 --topo-order --decorate=full --stdin [44ms]
+2025-09-26 23:02:25.816 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [6ms]
+2025-09-26 23:03:33.769 [info] > git show --textconv :docker-compose.yml [13ms]
+2025-09-26 23:03:33.771 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/docker-compose.yml.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fdocker-compose.yml%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:03:33.773 [info] > git ls-files --stage -- docker-compose.yml [5ms]
+2025-09-26 23:03:33.774 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/docker-compose.yml.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fdocker-compose.yml%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:04:07.216 [info] > git show --textconv :Dockerfile [14ms]
+2025-09-26 23:04:07.217 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/Dockerfile.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2FDockerfile%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:04:07.219 [info] > git ls-files --stage -- Dockerfile [5ms]
+2025-09-26 23:04:07.220 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/Dockerfile.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2FDockerfile%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:04:25.810 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [4ms]
+2025-09-26 23:04:37.841 [info] > git show --textconv :src/db/session.py [12ms]
+2025-09-26 23:04:37.842 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/db/session.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fdb%2Fsession.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:04:37.849 [info] > git ls-files --stage -- src/db/session.py [9ms]
+2025-09-26 23:04:37.850 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/db/session.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fdb%2Fsession.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:04:37.964 [info] > git check-ignore -v -z --stdin [7ms]
+2025-09-26 23:04:41.981 [info] > git blame --root --incremental c0d2d03cb685f119ec4242e31d566e1cad2c3d4d -- src/db/session.py [6ms]
+2025-09-26 23:04:41.981 [info] fatal: no such path src/db/session.py in c0d2d03cb685f119ec4242e31d566e1cad2c3d4d
+2025-09-26 23:05:21.834 [info] > git show --textconv :src/models/article.py [17ms]
+2025-09-26 23:05:21.834 [info] > git ls-files --stage -- src/models/article.py [3ms]
+2025-09-26 23:05:21.835 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/models/article.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmodels%2Farticle.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:05:21.836 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/models/article.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmodels%2Farticle.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:05:22.075 [info] > git check-ignore -v -z --stdin [4ms]
+2025-09-26 23:05:28.244 [info] > git show --textconv :cli/__init__.py [14ms]
+2025-09-26 23:05:28.245 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/cli/__init__.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fcli%2F__init__.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:05:28.247 [info] > git ls-files --stage -- cli/__init__.py [6ms]
+2025-09-26 23:05:28.247 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/cli/__init__.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fcli%2F__init__.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:05:32.897 [info] > git show --textconv :cli/__init__.py [18ms]
+2025-09-26 23:05:32.899 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/cli/__init__.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fcli%2F__init__.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:05:32.900 [info] > git ls-files --stage -- cli/__init__.py [4ms]
+2025-09-26 23:05:32.901 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/cli/__init__.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fcli%2F__init__.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:06:02.602 [info] > git show --textconv :src/models/article.py [16ms]
+2025-09-26 23:06:02.603 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/models/article.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmodels%2Farticle.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:06:02.605 [info] > git ls-files --stage -- src/models/article.py [5ms]
+2025-09-26 23:06:02.606 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/models/article.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmodels%2Farticle.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:06:03.793 [info] > git blame --root --incremental c0d2d03cb685f119ec4242e31d566e1cad2c3d4d -- src/models/article.py [9ms]
+2025-09-26 23:06:03.793 [info] fatal: no such path src/models/article.py in c0d2d03cb685f119ec4242e31d566e1cad2c3d4d
+2025-09-26 23:06:25.814 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [3ms]
+2025-09-26 23:06:31.669 [info] > git show --textconv :src/models/de [15ms]
+2025-09-26 23:06:31.670 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/models/de.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmodels%2Fde%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:06:31.671 [info] > git ls-files --stage -- src/models/de [3ms]
+2025-09-26 23:06:31.672 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/models/de.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmodels%2Fde%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:06:31.689 [info] > git check-ignore -v -z --stdin [2ms]
+2025-09-26 23:06:33.453 [info] > git show --textconv :src/models/article.py [18ms]
+2025-09-26 23:06:33.456 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/models/article.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmodels%2Farticle.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:06:33.459 [info] > git ls-files --stage -- src/models/article.py [10ms]
+2025-09-26 23:06:33.459 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/models/article.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmodels%2Farticle.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:06:41.048 [info] > git show --textconv :src/models/deal.py [14ms]
+2025-09-26 23:06:41.049 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/models/deal.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmodels%2Fdeal.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:06:41.050 [info] > git ls-files --stage -- src/models/deal.py [4ms]
+2025-09-26 23:06:41.051 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/models/deal.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmodels%2Fdeal.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:07:28.088 [info] > git show --textconv :src/db/session.py [15ms]
+2025-09-26 23:07:28.089 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/db/session.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fdb%2Fsession.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:07:28.093 [info] > git ls-files --stage -- src/db/session.py [7ms]
+2025-09-26 23:07:28.093 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/db/session.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fdb%2Fsession.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:07:34.240 [info] > git show --textconv :src/models/deal.py [16ms]
+2025-09-26 23:07:34.240 [info] > git ls-files --stage -- src/models/deal.py [6ms]
+2025-09-26 23:07:34.241 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/models/deal.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmodels%2Fdeal.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:07:34.242 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/models/deal.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmodels%2Fdeal.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:08:24.178 [info] > git show --textconv :src/schemas/article.py [18ms]
+2025-09-26 23:08:24.178 [info] > git ls-files --stage -- src/schemas/article.py [3ms]
+2025-09-26 23:08:24.179 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/schemas/article.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fschemas%2Farticle.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:08:24.180 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/schemas/article.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fschemas%2Farticle.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:08:24.231 [info] > git check-ignore -v -z --stdin [2ms]
+2025-09-26 23:08:25.848 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [3ms]
+2025-09-26 23:08:25.981 [info] > git blame --root --incremental c0d2d03cb685f119ec4242e31d566e1cad2c3d4d -- src/schemas/article.py [8ms]
+2025-09-26 23:08:25.981 [info] fatal: no such path src/schemas/article.py in c0d2d03cb685f119ec4242e31d566e1cad2c3d4d
+2025-09-26 23:08:49.100 [info] > git show --textconv :src/schemas/deal.py [15ms]
+2025-09-26 23:08:49.101 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/schemas/deal.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fschemas%2Fdeal.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:08:49.103 [info] > git ls-files --stage -- src/schemas/deal.py [4ms]
+2025-09-26 23:08:49.103 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/schemas/deal.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fschemas%2Fdeal.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:08:49.220 [info] > git check-ignore -v -z --stdin [10ms]
+2025-09-26 23:08:50.113 [info] > git blame --root --incremental c0d2d03cb685f119ec4242e31d566e1cad2c3d4d -- src/schemas/deal.py [5ms]
+2025-09-26 23:08:50.113 [info] fatal: no such path src/schemas/deal.py in c0d2d03cb685f119ec4242e31d566e1cad2c3d4d
+2025-09-26 23:10:21.604 [info] > git show --textconv :src/schemas/article.py [14ms]
+2025-09-26 23:10:21.606 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/schemas/article.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fschemas%2Farticle.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:10:21.611 [info] > git ls-files --stage -- src/schemas/article.py [8ms]
+2025-09-26 23:10:21.612 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/schemas/article.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fschemas%2Farticle.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:10:21.982 [info] > git show --textconv :src/schemas/deal.py [12ms]
+2025-09-26 23:10:21.983 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/schemas/deal.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fschemas%2Fdeal.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:10:21.984 [info] > git ls-files --stage -- src/schemas/deal.py [3ms]
+2025-09-26 23:10:21.985 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/schemas/deal.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fschemas%2Fdeal.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:10:23.629 [info] > git show --textconv :src/schemas/article.py [20ms]
+2025-09-26 23:10:23.630 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/schemas/article.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fschemas%2Farticle.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:10:23.631 [info] > git ls-files --stage -- src/schemas/article.py [4ms]
+2025-09-26 23:10:23.631 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/schemas/article.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fschemas%2Farticle.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:10:25.857 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [3ms]
+2025-09-26 23:10:26.168 [info] > git show --textconv :src/schemas/deal.py [19ms]
+2025-09-26 23:10:26.168 [info] > git ls-files --stage -- src/schemas/deal.py [3ms]
+2025-09-26 23:10:26.169 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/schemas/deal.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fschemas%2Fdeal.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:10:26.170 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/schemas/deal.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fschemas%2Fdeal.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:10:26.994 [info] > git show --textconv :src/schemas/article.py [14ms]
+2025-09-26 23:10:26.995 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/schemas/article.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fschemas%2Farticle.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:10:26.996 [info] > git ls-files --stage -- src/schemas/article.py [3ms]
+2025-09-26 23:10:26.996 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/schemas/article.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fschemas%2Farticle.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:10:41.411 [info] > git show --textconv :src/models/deal.py [16ms]
+2025-09-26 23:10:41.411 [info] > git ls-files --stage -- src/models/deal.py [3ms]
+2025-09-26 23:10:41.412 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/models/deal.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmodels%2Fdeal.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:10:41.417 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/models/deal.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmodels%2Fdeal.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:10:44.855 [info] > git show --textconv :src/db/session.py [13ms]
+2025-09-26 23:10:44.856 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/db/session.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fdb%2Fsession.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:10:44.856 [info] > git ls-files --stage -- src/db/session.py [3ms]
+2025-09-26 23:10:44.857 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/db/session.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fdb%2Fsession.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:11:19.576 [info] > git show --textconv :src/config.py [18ms]
+2025-09-26 23:11:19.577 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/config.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fconfig.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:11:19.579 [info] > git ls-files --stage -- src/config.py [6ms]
+2025-09-26 23:11:19.580 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/config.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fconfig.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:11:23.489 [info] > git blame --root --incremental c0d2d03cb685f119ec4242e31d566e1cad2c3d4d -- src/config.py [8ms]
+2025-09-26 23:11:23.489 [info] fatal: no such path src/config.py in c0d2d03cb685f119ec4242e31d566e1cad2c3d4d
+2025-09-26 23:12:25.858 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [4ms]
+2025-09-26 23:13:29.089 [info] > git show --textconv :src/article_repo.py [15ms]
+2025-09-26 23:13:29.094 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:13:29.095 [info] > git ls-files --stage -- src/article_repo.py [8ms]
+2025-09-26 23:13:29.096 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:13:29.121 [info] > git check-ignore -v -z --stdin [3ms]
+2025-09-26 23:13:30.757 [info] > git blame --root --incremental c0d2d03cb685f119ec4242e31d566e1cad2c3d4d -- src/article_repo.py [16ms]
+2025-09-26 23:13:30.757 [info] fatal: no such path src/article_repo.py in c0d2d03cb685f119ec4242e31d566e1cad2c3d4d
+2025-09-26 23:14:25.849 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [3ms]
+2025-09-26 23:16:08.243 [info] > git show --textconv :src/matching.py [12ms]
+2025-09-26 23:16:08.244 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/matching.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmatching.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:16:08.248 [info] > git ls-files --stage -- src/matching.py [6ms]
+2025-09-26 23:16:08.248 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/matching.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmatching.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:16:08.415 [info] > git check-ignore -v -z --stdin [3ms]
+2025-09-26 23:16:18.741 [info] > git blame --root --incremental c0d2d03cb685f119ec4242e31d566e1cad2c3d4d -- src/matching.py [7ms]
+2025-09-26 23:16:18.741 [info] fatal: no such path src/matching.py in c0d2d03cb685f119ec4242e31d566e1cad2c3d4d
+2025-09-26 23:16:25.848 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [4ms]
+2025-09-26 23:16:28.259 [info] > git show --textconv :src/db/session.py [16ms]
+2025-09-26 23:16:28.265 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/db/session.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fdb%2Fsession.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:16:28.266 [info] > git ls-files --stage -- src/db/session.py [9ms]
+2025-09-26 23:16:28.267 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/db/session.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fdb%2Fsession.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:16:33.267 [info] > git show --textconv :src/matching.py [22ms]
+2025-09-26 23:16:33.267 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/matching.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmatching.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:16:33.271 [info] > git ls-files --stage -- src/matching.py [6ms]
+2025-09-26 23:16:33.272 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/matching.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmatching.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:16:52.012 [info] > git show --textconv :src/article_repo.py [20ms]
+2025-09-26 23:16:52.014 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:16:52.016 [info] > git ls-files --stage -- src/article_repo.py [9ms]
+2025-09-26 23:16:52.017 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:17:48.233 [info] > git show --textconv :src/matching.py [21ms]
+2025-09-26 23:17:48.234 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/matching.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmatching.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:17:48.236 [info] > git ls-files --stage -- src/matching.py [7ms]
+2025-09-26 23:17:48.236 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/matching.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmatching.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:18:25.862 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [15ms]
+2025-09-26 23:18:56.339 [info] > git show --textconv :main. [15ms]
+2025-09-26 23:18:56.340 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/main..git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fmain.%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:18:56.341 [info] > git ls-files --stage -- main. [4ms]
+2025-09-26 23:18:56.342 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/main..git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fmain.%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:18:56.447 [info] > git check-ignore -v -z --stdin [4ms]
+2025-09-26 23:18:58.515 [info] > git show --textconv :src/matching.py [18ms]
+2025-09-26 23:18:58.515 [info] > git ls-files --stage -- src/matching.py [5ms]
+2025-09-26 23:18:58.516 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/matching.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmatching.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:18:58.517 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/matching.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmatching.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:20:25.852 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [4ms]
+2025-09-26 23:22:25.849 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [4ms]
+2025-09-26 23:24:25.852 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [6ms]
+2025-09-26 23:24:34.292 [info] > git show --textconv :src/article_repo.py [14ms]
+2025-09-26 23:24:34.293 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:24:34.297 [info] > git ls-files --stage -- src/article_repo.py [8ms]
+2025-09-26 23:24:34.298 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:24:35.613 [info] > git show --textconv :src/matching.py [19ms]
+2025-09-26 23:24:35.614 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/matching.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmatching.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:24:35.616 [info] > git ls-files --stage -- src/matching.py [7ms]
+2025-09-26 23:24:35.617 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/matching.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmatching.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:24:36.262 [info] > git show --textconv :src/article_repo.py [17ms]
+2025-09-26 23:24:36.262 [info] > git ls-files --stage -- src/article_repo.py [4ms]
+2025-09-26 23:24:36.263 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:24:36.263 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:25:28.603 [info] > git show --textconv :src/db/session.py [20ms]
+2025-09-26 23:25:28.605 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/db/session.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fdb%2Fsession.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:25:28.606 [info] > git ls-files --stage -- src/db/session.py [4ms]
+2025-09-26 23:25:28.607 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/db/session.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fdb%2Fsession.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:25:29.064 [info] > git show --textconv :src/matching.py [9ms]
+2025-09-26 23:25:29.065 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/matching.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmatching.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:25:29.066 [info] > git ls-files --stage -- src/matching.py [3ms]
+2025-09-26 23:25:29.066 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/matching.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmatching.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:26:25.852 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [6ms]
+2025-09-26 23:26:31.252 [info] > git show --textconv :src/utils/utils_deals.py [10ms]
+2025-09-26 23:26:31.253 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:26:31.254 [info] > git ls-files --stage -- src/utils/utils_deals.py [3ms]
+2025-09-26 23:26:31.255 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:26:31.334 [info] > git check-ignore -v -z --stdin [3ms]
+2025-09-26 23:26:32.835 [info] > git blame --root --incremental c0d2d03cb685f119ec4242e31d566e1cad2c3d4d -- src/utils/utils_deals.py [9ms]
+2025-09-26 23:26:32.835 [info] fatal: no such path src/utils/utils_deals.py in c0d2d03cb685f119ec4242e31d566e1cad2c3d4d
+2025-09-26 23:27:40.275 [info] > git show --textconv :src/schemas/article.py [14ms]
+2025-09-26 23:27:40.276 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/schemas/article.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fschemas%2Farticle.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:27:40.278 [info] > git ls-files --stage -- src/schemas/article.py [8ms]
+2025-09-26 23:27:40.279 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/schemas/article.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fschemas%2Farticle.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:27:43.108 [info] > git show --textconv :src/utils/utils_deals.py [13ms]
+2025-09-26 23:27:43.109 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:27:43.113 [info] > git ls-files --stage -- src/utils/utils_deals.py [7ms]
+2025-09-26 23:27:43.113 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:27:44.762 [info] > git show --textconv :src/article_repo.py [13ms]
+2025-09-26 23:27:44.764 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:27:44.768 [info] > git ls-files --stage -- src/article_repo.py [7ms]
+2025-09-26 23:27:44.768 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:27:50.668 [info] > git show --textconv :src/utils/utils_deals.py [15ms]
+2025-09-26 23:27:50.669 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:27:50.671 [info] > git ls-files --stage -- src/utils/utils_deals.py [7ms]
+2025-09-26 23:27:50.672 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:27:55.238 [info] > git show --textconv :src/article_repo.py [11ms]
+2025-09-26 23:27:55.239 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:27:55.244 [info] > git ls-files --stage -- src/article_repo.py [7ms]
+2025-09-26 23:27:55.244 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:27:57.679 [info] > git show --textconv :src/utils/utils_deals.py [12ms]
+2025-09-26 23:27:57.681 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:27:57.688 [info] > git ls-files --stage -- src/utils/utils_deals.py [11ms]
+2025-09-26 23:27:57.688 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:27:59.761 [info] > git show --textconv :src/article_repo.py [12ms]
+2025-09-26 23:27:59.763 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:27:59.764 [info] > git ls-files --stage -- src/article_repo.py [4ms]
+2025-09-26 23:27:59.764 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:28:01.586 [info] > git show --textconv :src/utils/utils_deals.py [22ms]
+2025-09-26 23:28:01.587 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:28:01.588 [info] > git ls-files --stage -- src/utils/utils_deals.py [13ms]
+2025-09-26 23:28:01.588 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:28:25.853 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [7ms]
+2025-09-26 23:30:25.855 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [5ms]
+2025-09-26 23:32:25.853 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [6ms]
+2025-09-26 23:32:30.248 [info] > git show --textconv :src/models/article.py [19ms]
+2025-09-26 23:32:30.249 [info] > git ls-files --stage -- src/models/article.py [6ms]
+2025-09-26 23:32:30.250 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/models/article.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmodels%2Farticle.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:32:30.251 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/models/article.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmodels%2Farticle.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:32:37.316 [info] > git show --textconv :src/utils/utils_deals.py [19ms]
+2025-09-26 23:32:37.317 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:32:37.326 [info] > git ls-files --stage -- src/utils/utils_deals.py [11ms]
+2025-09-26 23:32:37.326 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:33:07.282 [info] > git show --textconv :src/models/deal.py [18ms]
+2025-09-26 23:33:07.283 [info] > git ls-files --stage -- src/models/deal.py [2ms]
+2025-09-26 23:33:07.283 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/models/deal.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmodels%2Fdeal.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:33:07.284 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/models/deal.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmodels%2Fdeal.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:33:11.658 [info] > git show --textconv :src/utils/utils_deals.py [21ms]
+2025-09-26 23:33:11.659 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:33:11.661 [info] > git ls-files --stage -- src/utils/utils_deals.py [8ms]
+2025-09-26 23:33:11.661 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:34:17.181 [info] > git show --textconv :src/schemas/deal.py [19ms]
+2025-09-26 23:34:17.182 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/schemas/deal.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fschemas%2Fdeal.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:34:17.183 [info] > git ls-files --stage -- src/schemas/deal.py [4ms]
+2025-09-26 23:34:17.184 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/schemas/deal.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fschemas%2Fdeal.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:34:21.298 [info] > git show --textconv :src/schemas/article.py [17ms]
+2025-09-26 23:34:21.298 [info] > git ls-files --stage -- src/schemas/article.py [5ms]
+2025-09-26 23:34:21.299 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/schemas/article.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fschemas%2Farticle.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:34:21.300 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/schemas/article.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fschemas%2Farticle.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:34:23.674 [info] > git show --textconv :src/models/article.py [20ms]
+2025-09-26 23:34:23.674 [info] > git ls-files --stage -- src/models/article.py [6ms]
+2025-09-26 23:34:23.674 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/models/article.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmodels%2Farticle.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:34:23.675 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/models/article.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmodels%2Farticle.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:34:25.855 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [7ms]
+2025-09-26 23:34:26.011 [info] > git show --textconv :src/utils/utils_deals.py [13ms]
+2025-09-26 23:34:26.012 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:34:26.013 [info] > git ls-files --stage -- src/utils/utils_deals.py [3ms]
+2025-09-26 23:34:26.014 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:36:25.854 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [3ms]
+2025-09-26 23:38:25.856 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [5ms]
+2025-09-26 23:40:25.858 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [7ms]
+2025-09-26 23:42:25.858 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [5ms]
+2025-09-26 23:44:25.855 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [4ms]
+2025-09-26 23:46:25.856 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [5ms]
+2025-09-26 23:48:25.860 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [9ms]
+2025-09-26 23:50:25.860 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [6ms]
+2025-09-26 23:51:52.955 [info] > git show --textconv :src/models/article.py [16ms]
+2025-09-26 23:51:52.957 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/models/article.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmodels%2Farticle.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:51:52.960 [info] > git ls-files --stage -- src/models/article.py [8ms]
+2025-09-26 23:51:52.960 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/models/article.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmodels%2Farticle.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:51:57.924 [info] > git show --textconv :src/utils/utils_deals.py [18ms]
+2025-09-26 23:51:57.924 [info] > git ls-files --stage -- src/utils/utils_deals.py [3ms]
+2025-09-26 23:51:57.925 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:51:57.926 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:52:25.857 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [5ms]
+2025-09-26 23:53:44.426 [info] > git show --textconv :src/utils/utils.aggregation.py [15ms]
+2025-09-26 23:53:44.427 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils.aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils.aggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:53:44.428 [info] > git ls-files --stage -- src/utils/utils.aggregation.py [4ms]
+2025-09-26 23:53:44.429 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils.aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils.aggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:53:44.527 [info] > git check-ignore -v -z --stdin [3ms]
+2025-09-26 23:53:51.295 [info] > git blame --root --incremental c0d2d03cb685f119ec4242e31d566e1cad2c3d4d -- src/utils/utils.aggregation.py [4ms]
+2025-09-26 23:53:51.295 [info] fatal: no such path src/utils/utils.aggregation.py in c0d2d03cb685f119ec4242e31d566e1cad2c3d4d
+2025-09-26 23:54:25.864 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [6ms]
+2025-09-26 23:54:53.925 [info] > git show --textconv :aggregation.py [15ms]
+2025-09-26 23:54:53.926 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:54:53.927 [info] > git ls-files --stage -- aggregation.py [4ms]
+2025-09-26 23:54:53.927 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:54:53.971 [info] > git check-ignore -v -z --stdin [8ms]
+2025-09-26 23:54:55.684 [info] > git blame --root --incremental c0d2d03cb685f119ec4242e31d566e1cad2c3d4d -- aggregation.py [5ms]
+2025-09-26 23:54:55.684 [info] fatal: no such path aggregation.py in c0d2d03cb685f119ec4242e31d566e1cad2c3d4d
+2025-09-26 23:55:15.603 [info] > git show --textconv :src/aggregation.py [11ms]
+2025-09-26 23:55:15.604 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:55:15.608 [info] > git ls-files --stage -- src/aggregation.py [6ms]
+2025-09-26 23:55:15.608 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:55:15.720 [info] > git check-ignore -v -z --stdin [2ms]
+2025-09-26 23:55:20.226 [info] > git show --textconv :src/utils/utils.aggregation.py [18ms]
+2025-09-26 23:55:20.226 [info] > git ls-files --stage -- src/utils/utils.aggregation.py [7ms]
+2025-09-26 23:55:20.226 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils.aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils.aggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:55:20.227 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils.aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils.aggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:55:35.907 [info] > git show --textconv :src/aggregation.py [16ms]
+2025-09-26 23:55:35.908 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:55:35.909 [info] > git ls-files --stage -- src/aggregation.py [5ms]
+2025-09-26 23:55:35.910 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:55:37.350 [info] > git blame --root --incremental c0d2d03cb685f119ec4242e31d566e1cad2c3d4d -- src/aggregation.py [4ms]
+2025-09-26 23:55:37.350 [info] fatal: no such path src/aggregation.py in c0d2d03cb685f119ec4242e31d566e1cad2c3d4d
+2025-09-26 23:56:09.102 [info] > git show --textconv :src/utils/utils.aggregation.py [15ms]
+2025-09-26 23:56:09.103 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils.aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils.aggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:56:09.105 [info] > git ls-files --stage -- src/utils/utils.aggregation.py [6ms]
+2025-09-26 23:56:09.105 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils.aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils.aggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:56:10.478 [info] > git show --textconv :src/aggregation.py [13ms]
+2025-09-26 23:56:10.479 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:56:10.480 [info] > git ls-files --stage -- src/aggregation.py [3ms]
+2025-09-26 23:56:10.480 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:56:17.325 [info] > git show --textconv :src/utils/utils.aggregation.py [22ms]
+2025-09-26 23:56:17.326 [info] > git ls-files --stage -- src/utils/utils.aggregation.py [7ms]
+2025-09-26 23:56:17.327 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils.aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils.aggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:56:17.329 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils.aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils.aggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:56:19.280 [info] > git show --textconv :src/aggregation.py [36ms]
+2025-09-26 23:56:19.281 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:56:19.309 [info] > git ls-files --stage -- src/aggregation.py [30ms]
+2025-09-26 23:56:19.310 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:56:25.858 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [5ms]
+2025-09-26 23:58:17.059 [info] > git show --textconv :src/aggregation.py [26ms]
+2025-09-26 23:58:17.063 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:58:17.072 [info] > git ls-files --stage -- src/aggregation.py [16ms]
+2025-09-26 23:58:17.072 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:58:25.865 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [5ms]
+2025-09-26 23:58:59.575 [info] > git show --textconv :src/utils/utils.aggregation.py [21ms]
+2025-09-26 23:58:59.577 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils.aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils.aggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:58:59.578 [info] > git ls-files --stage -- src/utils/utils.aggregation.py [9ms]
+2025-09-26 23:58:59.579 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils.aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils.aggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:59:06.641 [info] > git show --textconv :src/utils/utils_aggregation.py [22ms]
+2025-09-26 23:59:06.642 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils_aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_aggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:59:06.665 [info] > git ls-files --stage -- src/utils/utils_aggregation.py [26ms]
+2025-09-26 23:59:06.666 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils_aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_aggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:59:06.837 [info] > git blame --root --incremental c0d2d03cb685f119ec4242e31d566e1cad2c3d4d -- src/utils/utils_aggregation.py [26ms]
+2025-09-26 23:59:06.837 [info] fatal: no such path src/utils/utils_aggregation.py in c0d2d03cb685f119ec4242e31d566e1cad2c3d4d
+2025-09-26 23:59:06.842 [info] > git check-ignore -v -z --stdin [11ms]
+2025-09-26 23:59:14.473 [info] > git show --textconv :src/aggregation.py [17ms]
+2025-09-26 23:59:14.474 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:59:14.475 [info] > git ls-files --stage -- src/aggregation.py [5ms]
+2025-09-26 23:59:14.476 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:59:41.270 [info] > git show --textconv :src/utils/utils_aggregation.py [17ms]
+2025-09-26 23:59:41.271 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils_aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_aggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-26 23:59:41.272 [info] > git ls-files --stage -- src/utils/utils_aggregation.py [6ms]
+2025-09-26 23:59:41.273 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils_aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_aggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:00:06.862 [info] > git show --textconv :src/utils/utils.py [22ms]
+2025-09-27 00:00:06.864 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:00:06.877 [info] > git ls-files --stage -- src/utils/utils.py [20ms]
+2025-09-27 00:00:06.878 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:00:06.879 [info] > git check-ignore -v -z --stdin [2ms]
+2025-09-27 00:00:25.864 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [8ms]
+2025-09-27 00:00:29.476 [info] > git show --textconv :src/utils/utils_aggregation.py [18ms]
+2025-09-27 00:00:29.477 [info] > git ls-files --stage -- src/utils/utils_aggregation.py [6ms]
+2025-09-27 00:00:29.479 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils_aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_aggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:00:29.481 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils_aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_aggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:01:02.944 [info] > git show --textconv :src/aggregation.py [16ms]
+2025-09-27 00:01:02.946 [info] > git ls-files --stage -- src/aggregation.py [5ms]
+2025-09-27 00:01:02.947 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:01:02.957 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:01:19.181 [info] > git show --textconv :src/utils/utils_deals.py [14ms]
+2025-09-27 00:01:19.182 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:01:19.183 [info] > git ls-files --stage -- src/utils/utils_deals.py [3ms]
+2025-09-27 00:01:19.184 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:01:29.950 [info] > git show --textconv :src/article_repo.py [20ms]
+2025-09-27 00:01:29.951 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:01:29.956 [info] > git ls-files --stage -- src/article_repo.py [12ms]
+2025-09-27 00:01:29.956 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:01:48.626 [info] > git show --textconv :src/article_repo.py [19ms]
+2025-09-27 00:01:48.628 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:01:48.633 [info] > git ls-files --stage -- src/article_repo.py [9ms]
+2025-09-27 00:01:48.633 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:01:50.204 [info] > git show --textconv :src/utils/utils_deals.py [22ms]
+2025-09-27 00:01:50.206 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:01:50.207 [info] > git ls-files --stage -- src/utils/utils_deals.py [4ms]
+2025-09-27 00:01:50.207 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:02:12.439 [info] > git show --textconv :src/aggregation.py [15ms]
+2025-09-27 00:02:12.441 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:02:12.442 [info] > git ls-files --stage -- src/aggregation.py [5ms]
+2025-09-27 00:02:12.443 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:02:14.244 [info] > git show --textconv :src/utils/utils_deals.py [14ms]
+2025-09-27 00:02:14.245 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:02:14.247 [info] > git ls-files --stage -- src/utils/utils_deals.py [4ms]
+2025-09-27 00:02:14.248 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:02:18.375 [info] > git show --textconv :src/aggregation.py [28ms]
+2025-09-27 00:02:18.378 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:02:18.380 [info] > git ls-files --stage -- src/aggregation.py [7ms]
+2025-09-27 00:02:18.381 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:02:25.877 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [17ms]
+2025-09-27 00:02:31.256 [info] > git show --textconv :src/utils/utils_deals.py [22ms]
+2025-09-27 00:02:31.260 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:02:31.263 [info] > git ls-files --stage -- src/utils/utils_deals.py [9ms]
+2025-09-27 00:02:31.264 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:02:32.578 [info] > git show --textconv :src/article_repo.py [16ms]
+2025-09-27 00:02:32.579 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:02:32.580 [info] > git ls-files --stage -- src/article_repo.py [3ms]
+2025-09-27 00:02:32.580 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:02:32.982 [info] > git show --textconv :src/aggregation.py [20ms]
+2025-09-27 00:02:32.983 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:02:32.985 [info] > git ls-files --stage -- src/aggregation.py [8ms]
+2025-09-27 00:02:32.985 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:02:36.452 [info] > git show --textconv :src/utils/utils_deals.py [16ms]
+2025-09-27 00:02:36.453 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:02:36.456 [info] > git ls-files --stage -- src/utils/utils_deals.py [6ms]
+2025-09-27 00:02:36.457 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:03:11.739 [info] > git show --textconv :src/schemas/article.py [14ms]
+2025-09-27 00:03:11.740 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/schemas/article.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fschemas%2Farticle.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:03:11.743 [info] > git ls-files --stage -- src/schemas/article.py [5ms]
+2025-09-27 00:03:11.744 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/schemas/article.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fschemas%2Farticle.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:03:13.735 [info] > git show --textconv :src/aggregation.py [15ms]
+2025-09-27 00:03:13.737 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:03:13.744 [info] > git ls-files --stage -- src/aggregation.py [10ms]
+2025-09-27 00:03:13.745 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:03:14.229 [info] > git show --textconv :src/article_repo.py [20ms]
+2025-09-27 00:03:14.230 [info] > git ls-files --stage -- src/article_repo.py [6ms]
+2025-09-27 00:03:14.235 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:03:14.235 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:04:25.868 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [6ms]
+2025-09-27 00:04:29.433 [info] > git show --textconv :src/aggregation.py [18ms]
+2025-09-27 00:04:29.434 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:04:29.436 [info] > git ls-files --stage -- src/aggregation.py [8ms]
+2025-09-27 00:04:29.436 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:04:33.558 [info] > git show --textconv :src/article_repo.py [17ms]
+2025-09-27 00:04:33.559 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:04:33.560 [info] > git ls-files --stage -- src/article_repo.py [3ms]
+2025-09-27 00:04:33.560 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:04:37.235 [info] > git show --textconv :src/utils/utils_deals.py [17ms]
+2025-09-27 00:04:37.236 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:04:37.238 [info] > git ls-files --stage -- src/utils/utils_deals.py [6ms]
+2025-09-27 00:04:37.238 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:04:40.718 [info] > git show --textconv :src/matching.py [19ms]
+2025-09-27 00:04:40.719 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/matching.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmatching.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:04:40.722 [info] > git ls-files --stage -- src/matching.py [8ms]
+2025-09-27 00:04:40.722 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/matching.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmatching.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:04:41.225 [info] > git show --textconv :src/config.py [25ms]
+2025-09-27 00:04:41.225 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/config.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fconfig.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:04:41.242 [info] > git ls-files --stage -- src/config.py [20ms]
+2025-09-27 00:04:41.242 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/config.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fconfig.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:04:41.657 [info] > git show --textconv :src/article_repo.py [26ms]
+2025-09-27 00:04:41.658 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:04:41.674 [info] > git ls-files --stage -- src/article_repo.py [18ms]
+2025-09-27 00:04:41.675 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:04:42.388 [info] > git show --textconv :src/aggregation.py [19ms]
+2025-09-27 00:04:42.388 [info] > git ls-files --stage -- src/aggregation.py [5ms]
+2025-09-27 00:04:42.389 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:04:42.389 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:04:42.848 [info] > git show --textconv :src/__init__.py [15ms]
+2025-09-27 00:04:42.849 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/__init__.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2F__init__.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:04:42.850 [info] > git ls-files --stage -- src/__init__.py [3ms]
+2025-09-27 00:04:42.851 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/__init__.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2F__init__.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:04:43.364 [info] > git show --textconv :src/utils/utils_deals.py [14ms]
+2025-09-27 00:04:43.365 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:04:43.365 [info] > git ls-files --stage -- src/utils/utils_deals.py [2ms]
+2025-09-27 00:04:43.366 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:05:07.931 [info] > git show --textconv :src/aggregation.py [22ms]
+2025-09-27 00:05:07.931 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:05:07.933 [info] > git ls-files --stage -- src/aggregation.py [13ms]
+2025-09-27 00:05:07.934 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:05:28.156 [info] > git show --textconv :src/article_repo.py [13ms]
+2025-09-27 00:05:28.157 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:05:28.158 [info] > git ls-files --stage -- src/article_repo.py [2ms]
+2025-09-27 00:05:28.158 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:05:30.668 [info] > git show --textconv :src/aggregation.py [16ms]
+2025-09-27 00:05:30.669 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:05:30.674 [info] > git ls-files --stage -- src/aggregation.py [7ms]
+2025-09-27 00:05:30.675 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:05:33.594 [info] > git show --textconv :src/article_repo.py [15ms]
+2025-09-27 00:05:33.595 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:05:33.596 [info] > git ls-files --stage -- src/article_repo.py [4ms]
+2025-09-27 00:05:33.596 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:05:38.514 [info] > git show --textconv :src/config.py [15ms]
+2025-09-27 00:05:38.515 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/config.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fconfig.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:05:38.516 [info] > git ls-files --stage -- src/config.py [3ms]
+2025-09-27 00:05:38.516 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/config.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fconfig.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:05:39.024 [info] > git show --textconv :src/matching.py [17ms]
+2025-09-27 00:05:39.025 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/matching.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmatching.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:05:39.027 [info] > git ls-files --stage -- src/matching.py [8ms]
+2025-09-27 00:05:39.027 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/matching.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmatching.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:05:39.452 [info] > git show --textconv :src/config.py [17ms]
+2025-09-27 00:05:39.453 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/config.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fconfig.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:05:39.456 [info] > git ls-files --stage -- src/config.py [6ms]
+2025-09-27 00:05:39.456 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/config.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fconfig.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:05:39.864 [info] > git show --textconv :src/aggregation.py [17ms]
+2025-09-27 00:05:39.865 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:05:39.867 [info] > git ls-files --stage -- src/aggregation.py [5ms]
+2025-09-27 00:05:39.868 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:06:16.672 [info] > git show --textconv :src/utils/utils_aggregation.py [23ms]
+2025-09-27 00:06:16.672 [info] > git ls-files --stage -- src/utils/utils_aggregation.py [7ms]
+2025-09-27 00:06:16.674 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils_aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_aggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:06:16.675 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils_aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_aggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:06:18.358 [info] > git show --textconv :src/utils/utils_deals.py [21ms]
+2025-09-27 00:06:18.359 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:06:18.361 [info] > git ls-files --stage -- src/utils/utils_deals.py [8ms]
+2025-09-27 00:06:18.361 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:06:25.861 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [4ms]
+2025-09-27 00:07:02.957 [info] > git show --textconv :src/aggregation.py [14ms]
+2025-09-27 00:07:02.959 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:07:02.960 [info] > git ls-files --stage -- src/aggregation.py [5ms]
+2025-09-27 00:07:02.961 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:07:42.938 [info] > git show --textconv :src/utils/utils_aggregation.py [20ms]
+2025-09-27 00:07:42.938 [info] > git ls-files --stage -- src/utils/utils_aggregation.py [6ms]
+2025-09-27 00:07:42.939 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils_aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_aggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:07:42.940 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils_aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_aggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:07:43.572 [info] > git show --textconv :src/aggregation.py [15ms]
+2025-09-27 00:07:43.573 [info] > git ls-files --stage -- src/aggregation.py [4ms]
+2025-09-27 00:07:43.573 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:07:43.574 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:07:47.794 [info] > git show --textconv :src/article_repo.py [14ms]
+2025-09-27 00:07:47.795 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:07:47.798 [info] > git ls-files --stage -- src/article_repo.py [6ms]
+2025-09-27 00:07:47.798 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:07:48.604 [info] > git show --textconv :src/aggregation.py [28ms]
+2025-09-27 00:07:48.607 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:07:48.611 [info] > git ls-files --stage -- src/aggregation.py [15ms]
+2025-09-27 00:07:48.612 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:08:08.614 [info] > git show --textconv :src/utils/utils_deals.py [12ms]
+2025-09-27 00:08:08.615 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:08:08.617 [info] > git ls-files --stage -- src/utils/utils_deals.py [3ms]
+2025-09-27 00:08:08.617 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:08:25.865 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [4ms]
+2025-09-27 00:10:25.885 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [12ms]
+2025-09-27 00:10:47.572 [info] > git show --textconv :src/db/session.py [18ms]
+2025-09-27 00:10:47.575 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/db/session.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fdb%2Fsession.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:10:47.576 [info] > git ls-files --stage -- src/db/session.py [6ms]
+2025-09-27 00:10:47.577 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/db/session.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fdb%2Fsession.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:10:58.354 [info] > git show --textconv :main.py [23ms]
+2025-09-27 00:10:58.355 [info] > git ls-files --stage -- main.py [8ms]
+2025-09-27 00:10:58.355 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/main.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fmain.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:10:58.356 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/main.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fmain.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:10:58.491 [info] > git check-ignore -v -z --stdin [2ms]
+2025-09-27 00:11:34.300 [info] > git blame --root --incremental c0d2d03cb685f119ec4242e31d566e1cad2c3d4d -- main.py [4ms]
+2025-09-27 00:11:34.300 [info] fatal: no such path main.py in c0d2d03cb685f119ec4242e31d566e1cad2c3d4d
+2025-09-27 00:12:25.876 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [4ms]
+2025-09-27 00:12:40.152 [info] > git show --textconv :src/article_repo.py [17ms]
+2025-09-27 00:12:40.153 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:12:40.155 [info] > git ls-files --stage -- src/article_repo.py [8ms]
+2025-09-27 00:12:40.155 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:13:02.459 [info] > git show --textconv :main.py [16ms]
+2025-09-27 00:13:02.461 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/main.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fmain.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:13:02.463 [info] > git ls-files --stage -- main.py [7ms]
+2025-09-27 00:13:02.464 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/main.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fmain.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:13:03.972 [info] > git show --textconv :src/db/session.py [16ms]
+2025-09-27 00:13:03.973 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/db/session.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fdb%2Fsession.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:13:03.974 [info] > git ls-files --stage -- src/db/session.py [3ms]
+2025-09-27 00:13:03.975 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/db/session.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fdb%2Fsession.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:13:04.596 [info] > git show --textconv :src/utils/utils_deals.py [19ms]
+2025-09-27 00:13:04.597 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:13:04.599 [info] > git ls-files --stage -- src/utils/utils_deals.py [6ms]
+2025-09-27 00:13:04.600 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:13:12.052 [info] > git show --textconv :src/utils/utils_aggregation.py [15ms]
+2025-09-27 00:13:12.053 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils_aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_aggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:13:12.057 [info] > git ls-files --stage -- src/utils/utils_aggregation.py [7ms]
+2025-09-27 00:13:12.057 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils_aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_aggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:13:13.367 [info] > git show --textconv :src/utils/utils_deals.py [12ms]
+2025-09-27 00:13:13.368 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:13:13.369 [info] > git ls-files --stage -- src/utils/utils_deals.py [4ms]
+2025-09-27 00:13:13.370 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:13:14.137 [info] > git show --textconv :src/utils/utils_aggregation.py [10ms]
+2025-09-27 00:13:14.137 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils_aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_aggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:13:14.138 [info] > git ls-files --stage -- src/utils/utils_aggregation.py [2ms]
+2025-09-27 00:13:14.138 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils_aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_aggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:13:14.905 [info] > git show --textconv :src/utils/utils_deals.py [11ms]
+2025-09-27 00:13:14.906 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:13:14.909 [info] > git ls-files --stage -- src/utils/utils_deals.py [7ms]
+2025-09-27 00:13:14.909 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:13:19.691 [info] > git show --textconv :src/aggregation.py [18ms]
+2025-09-27 00:13:19.691 [info] > git ls-files --stage -- src/aggregation.py [5ms]
+2025-09-27 00:13:19.692 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:13:19.693 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:13:20.768 [info] > git show --textconv :src/article_repo.py [14ms]
+2025-09-27 00:13:20.771 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:13:20.772 [info] > git ls-files --stage -- src/article_repo.py [7ms]
+2025-09-27 00:13:20.772 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/article_repo.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Farticle_repo.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:13:22.053 [info] > git show --textconv :src/matching.py [13ms]
+2025-09-27 00:13:22.055 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/matching.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmatching.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:13:22.056 [info] > git ls-files --stage -- src/matching.py [4ms]
+2025-09-27 00:13:22.057 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/matching.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmatching.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:13:26.433 [info] > git show --textconv :main.py [13ms]
+2025-09-27 00:13:26.434 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/main.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fmain.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:13:26.435 [info] > git ls-files --stage -- main.py [4ms]
+2025-09-27 00:13:26.436 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/main.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fmain.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:13:36.566 [info] > git show --textconv :src/utils/utils_deals.py [13ms]
+2025-09-27 00:13:36.567 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:13:36.568 [info] > git ls-files --stage -- src/utils/utils_deals.py [4ms]
+2025-09-27 00:13:36.569 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:13:41.703 [info] > git show --textconv :main.py [13ms]
+2025-09-27 00:13:41.704 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/main.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fmain.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:13:41.705 [info] > git ls-files --stage -- main.py [3ms]
+2025-09-27 00:13:41.705 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/main.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fmain.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:14:24.039 [info] > git show --textconv :src/matching.py [10ms]
+2025-09-27 00:14:24.039 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/matching.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmatching.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:14:24.053 [info] > git ls-files --stage -- src/matching.py [15ms]
+2025-09-27 00:14:24.053 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/matching.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Fmatching.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:14:25.879 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [4ms]
+2025-09-27 00:14:27.649 [info] > git show --textconv :src/aggregation.py [15ms]
+2025-09-27 00:14:27.650 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:14:27.651 [info] > git ls-files --stage -- src/aggregation.py [5ms]
+2025-09-27 00:14:27.652 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Faggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:14:28.732 [info] > git show --textconv :src/utils/utils_aggregation.py [11ms]
+2025-09-27 00:14:28.732 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils_aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_aggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:14:28.733 [info] > git ls-files --stage -- src/utils/utils_aggregation.py [2ms]
+2025-09-27 00:14:28.733 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils_aggregation.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_aggregation.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:14:29.311 [info] > git show --textconv :main.py [18ms]
+2025-09-27 00:14:29.314 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/main.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fmain.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:14:29.316 [info] > git ls-files --stage -- main.py [7ms]
+2025-09-27 00:14:29.317 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/main.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fmain.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:16:25.880 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [5ms]
+2025-09-27 00:18:25.877 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [4ms]
+2025-09-27 00:19:36.804 [info] > git show --textconv :src/utils/utils_deals.py [17ms]
+2025-09-27 00:19:36.804 [info] > git ls-files --stage -- src/utils/utils_deals.py [1ms]
+2025-09-27 00:19:36.805 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:19:36.806 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/src/utils/utils_deals.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fsrc%2Futils%2Futils_deals.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:20:01.886 [info] > git show --textconv :main.py [18ms]
+2025-09-27 00:20:01.887 [warning] [GitFileSystemProvider][readFile] File not found - git:/home/ydahbi/deals/main.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fmain.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:20:01.888 [info] > git ls-files --stage -- main.py [5ms]
+2025-09-27 00:20:01.889 [warning] [GitFileSystemProvider][stat] File not found - git:/home/ydahbi/deals/main.py.git?%7B%22path%22%3A%22%2Fhome%2Fydahbi%2Fdeals%2Fmain.py%22%2C%22ref%22%3A%22%22%7D
+2025-09-27 00:20:25.883 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [6ms]
+2025-09-27 00:22:25.883 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [6ms]
+2025-09-27 00:24:25.879 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [4ms]
+2025-09-27 00:26:25.890 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [9ms]
+2025-09-27 00:28:25.881 [info] > git diff --name-status -z --diff-filter=ADMR @{upstream} [3ms]

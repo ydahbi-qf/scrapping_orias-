@@ -1,0 +1,1777 @@
+2025-09-18 12:24:42.562 [info] [certificates] Removed 5 expired certificates
+2025-09-18 12:24:44.445 [info] [fetcher] Using Helix fetcher, Electron fetcher is not available.
+2025-09-18 12:24:44.446 [info] [code-referencing] Public code references are enabled.
+2025-09-18 12:24:45.059 [info] [fetcher] Using Helix fetcher, Electron fetcher is not available.
+2025-09-18 12:25:33.121 [info] [fetchCompletions] Request a5a3423f-64ab-4b35-9b9c-55c0fdcdf9af at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 4401.958758000001ms
+2025-09-18 12:25:33.127 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'a5a3423f-64ab-4b35-9b9c-55c0fdcdf9af',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:33.137 [info] [fetchCompletions] Request 467416fc-736f-49ec-a5d1-355a9b071345 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 4596.356548999996ms
+2025-09-18 12:25:33.139 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '467416fc-736f-49ec-a5d1-355a9b071345',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:33.140 [info] [fetchCompletions] Request b033308f-8ca8-45a8-881d-423449b487f2 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 5341.017301ms
+2025-09-18 12:25:33.142 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'b033308f-8ca8-45a8-881d-423449b487f2',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:33.302 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'b033308f-8ca8-45a8-881d-423449b487f2',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:33.303 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'b033308f-8ca8-45a8-881d-423449b487f2',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:33.303 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'b033308f-8ca8-45a8-881d-423449b487f2',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:33.303 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'b033308f-8ca8-45a8-881d-423449b487f2',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:33.303 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'b033308f-8ca8-45a8-881d-423449b487f2',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:33.303 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'b033308f-8ca8-45a8-881d-423449b487f2',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:33.303 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'b033308f-8ca8-45a8-881d-423449b487f2',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:33.303 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'b033308f-8ca8-45a8-881d-423449b487f2',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:33.303 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'b033308f-8ca8-45a8-881d-423449b487f2',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:33.303 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'b033308f-8ca8-45a8-881d-423449b487f2',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:33.303 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'b033308f-8ca8-45a8-881d-423449b487f2',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:33.303 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'b033308f-8ca8-45a8-881d-423449b487f2',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:33.303 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'b033308f-8ca8-45a8-881d-423449b487f2',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:33.303 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'b033308f-8ca8-45a8-881d-423449b487f2',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:33.303 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'b033308f-8ca8-45a8-881d-423449b487f2',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:33.303 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'b033308f-8ca8-45a8-881d-423449b487f2',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:33.303 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'b033308f-8ca8-45a8-881d-423449b487f2',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:33.307 [error] [AsyncCompletionManager] [467416fc-736f-49ec-a5d1-355a9b071345] Request errored with AbortError: The operation was aborted
+    at EventEmitter.stream.<computed>.AbortError.cause (node:internal/streams/add-abort-signal:46:22)
+    at EventEmitter.emit (node:events:530:35)
+    at YB.dispatchEvent (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/node_modules/@adobe/helix-fetch/src/fetch/abort.js:67:41)
+    at YB.fire (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/node_modules/@adobe/helix-fetch/src/fetch/abort.js:72:10)
+    at aP.abort (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/node_modules/@adobe/helix-fetch/src/fetch/abort.js:137:39)
+    at /home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/lib/src/networking.ts:253:19
+    at mZ.invoke (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/node_modules/vscode-jsonrpc/lib/common/events.js:55:39)
+    at e.fire (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/node_modules/vscode-jsonrpc/lib/common/events.js:117:36)
+    at CT.cancel (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/node_modules/vscode-jsonrpc/lib/common/cancellation.js:41:31)
+    at gZ.cancel (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/node_modules/vscode-jsonrpc/lib/common/cancellation.js:82:25)
+    at Nl.cancelRequest (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/lib/src/ghostText/asyncCompletions.ts:270:41)
+    at Object.next (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/lib/src/ghostText/asyncCompletions.ts:232:22)
+    at S6.next (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/lib/src/util/subject.ts:23:22)
+    at S6.next (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/lib/src/util/subject.ts:52:15)
+    at Nl.updateCompletion (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/lib/src/ghostText/asyncCompletions.ts:100:25)
+    at finishedCb (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/lib/src/ghostText/ghostText.ts:937:44)
+    at e.processSSEInner (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/lib/src/openai/stream.ts:460:35)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at e.item [as processSSE] (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/lib/src/openai/stream.ts:310:13)
+    at item (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/lib/src/common/iterableHelpers.ts:5:22)
+    at asyncIterableFilter (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/lib/src/common/iterableHelpers.ts:14:22)
+    at /home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/lib/src/ghostText/ghostText.ts:245:30 {
+  code: 'ABORT_ERR',
+  [cause]: undefined
+}
+2025-09-18 12:25:33.307 [error] [AsyncCompletionManager] [a5a3423f-64ab-4b35-9b9c-55c0fdcdf9af] Request errored with AbortError: The operation was aborted
+    at EventEmitter.stream.<computed>.AbortError.cause (node:internal/streams/add-abort-signal:46:22)
+    at EventEmitter.emit (node:events:530:35)
+    at YB.dispatchEvent (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/node_modules/@adobe/helix-fetch/src/fetch/abort.js:67:41)
+    at YB.fire (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/node_modules/@adobe/helix-fetch/src/fetch/abort.js:72:10)
+    at aP.abort (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/node_modules/@adobe/helix-fetch/src/fetch/abort.js:137:39)
+    at /home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/lib/src/networking.ts:253:19
+    at mZ.invoke (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/node_modules/vscode-jsonrpc/lib/common/events.js:55:39)
+    at e.fire (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/node_modules/vscode-jsonrpc/lib/common/events.js:117:36)
+    at CT.cancel (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/node_modules/vscode-jsonrpc/lib/common/cancellation.js:41:31)
+    at gZ.cancel (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/node_modules/vscode-jsonrpc/lib/common/cancellation.js:82:25)
+    at Nl.cancelRequest (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/lib/src/ghostText/asyncCompletions.ts:270:41)
+    at Object.next (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/lib/src/ghostText/asyncCompletions.ts:232:22)
+    at S6.next (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/lib/src/util/subject.ts:23:22)
+    at S6.next (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/lib/src/util/subject.ts:52:15)
+    at Nl.updateCompletion (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/lib/src/ghostText/asyncCompletions.ts:100:25)
+    at finishedCb (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/lib/src/ghostText/ghostText.ts:937:44)
+    at e.processSSEInner (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/lib/src/openai/stream.ts:460:35)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at e.item [as processSSE] (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/lib/src/openai/stream.ts:310:13)
+    at item (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/lib/src/common/iterableHelpers.ts:5:22)
+    at asyncIterableFilter (/home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/lib/src/common/iterableHelpers.ts:14:22)
+    at /home/ydahbi/.vscode-server/extensions/github.copilot-1.317.0/lib/src/ghostText/ghostText.ts:245:30 {
+  code: 'ABORT_ERR',
+  [cause]: undefined
+}
+2025-09-18 12:25:52.522 [info] [fetchCompletions] Request 7cfef003-175a-40d8-8d6b-64d0ade94d81 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 182.2206040000019ms
+2025-09-18 12:25:52.524 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7cfef003-175a-40d8-8d6b-64d0ade94d81',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:52.596 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7cfef003-175a-40d8-8d6b-64d0ade94d81',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:52.596 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7cfef003-175a-40d8-8d6b-64d0ade94d81',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:52.596 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7cfef003-175a-40d8-8d6b-64d0ade94d81',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:52.596 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7cfef003-175a-40d8-8d6b-64d0ade94d81',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:52.596 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7cfef003-175a-40d8-8d6b-64d0ade94d81',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:52.596 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7cfef003-175a-40d8-8d6b-64d0ade94d81',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:52.596 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7cfef003-175a-40d8-8d6b-64d0ade94d81',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:52.596 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7cfef003-175a-40d8-8d6b-64d0ade94d81',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:52.596 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7cfef003-175a-40d8-8d6b-64d0ade94d81',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:52.599 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-09-18 12:25:52.870 [info] [fetchCompletions] Request 3abf1957-52be-43e8-8372-42744c9c57b3 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 229.69336300001305ms
+2025-09-18 12:25:52.873 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '3abf1957-52be-43e8-8372-42744c9c57b3',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:53.147 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '3abf1957-52be-43e8-8372-42744c9c57b3',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:53.147 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '3abf1957-52be-43e8-8372-42744c9c57b3',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:53.147 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '3abf1957-52be-43e8-8372-42744c9c57b3',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:53.147 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '3abf1957-52be-43e8-8372-42744c9c57b3',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:53.147 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '3abf1957-52be-43e8-8372-42744c9c57b3',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:53.147 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '3abf1957-52be-43e8-8372-42744c9c57b3',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:53.147 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '3abf1957-52be-43e8-8372-42744c9c57b3',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:53.147 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '3abf1957-52be-43e8-8372-42744c9c57b3',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:53.147 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '3abf1957-52be-43e8-8372-42744c9c57b3',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:53.160 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-09-18 12:25:55.971 [info] [fetchCompletions] Request 89d571b2-432a-4f17-93cd-e836595862d0 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 157.9329790000047ms
+2025-09-18 12:25:55.972 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '89d571b2-432a-4f17-93cd-e836595862d0',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:56.075 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '89d571b2-432a-4f17-93cd-e836595862d0',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:56.075 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '89d571b2-432a-4f17-93cd-e836595862d0',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:56.075 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '89d571b2-432a-4f17-93cd-e836595862d0',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:56.075 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '89d571b2-432a-4f17-93cd-e836595862d0',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:56.075 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '89d571b2-432a-4f17-93cd-e836595862d0',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:56.075 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '89d571b2-432a-4f17-93cd-e836595862d0',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:56.075 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '89d571b2-432a-4f17-93cd-e836595862d0',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:56.075 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '89d571b2-432a-4f17-93cd-e836595862d0',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:56.076 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '89d571b2-432a-4f17-93cd-e836595862d0',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:56.076 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '89d571b2-432a-4f17-93cd-e836595862d0',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:56.084 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-09-18 12:25:56.256 [info] [fetchCompletions] Request 93832331-460d-4ad1-a4a1-3fe3daac5658 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 143.90740899999219ms
+2025-09-18 12:25:56.257 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '93832331-460d-4ad1-a4a1-3fe3daac5658',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:56.364 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '93832331-460d-4ad1-a4a1-3fe3daac5658',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:56.364 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '93832331-460d-4ad1-a4a1-3fe3daac5658',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:56.364 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '93832331-460d-4ad1-a4a1-3fe3daac5658',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:56.364 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '93832331-460d-4ad1-a4a1-3fe3daac5658',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:56.364 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '93832331-460d-4ad1-a4a1-3fe3daac5658',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:56.364 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '93832331-460d-4ad1-a4a1-3fe3daac5658',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:56.364 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '93832331-460d-4ad1-a4a1-3fe3daac5658',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:56.364 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '93832331-460d-4ad1-a4a1-3fe3daac5658',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:56.364 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '93832331-460d-4ad1-a4a1-3fe3daac5658',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:56.364 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '93832331-460d-4ad1-a4a1-3fe3daac5658',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:25:56.366 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-09-18 12:26:01.166 [info] [fetchCompletions] Request 6e9ca830-0ec5-4a5a-89cf-56f39b003b83 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 162.91071700000612ms
+2025-09-18 12:26:01.168 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '6e9ca830-0ec5-4a5a-89cf-56f39b003b83',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:01.270 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '6e9ca830-0ec5-4a5a-89cf-56f39b003b83',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:01.270 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '6e9ca830-0ec5-4a5a-89cf-56f39b003b83',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:01.270 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '6e9ca830-0ec5-4a5a-89cf-56f39b003b83',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:01.278 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-09-18 12:26:16.695 [info] [fetchCompletions] Request 7d8c10fc-411f-4346-80ef-e9682dcd51a1 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 170.99395000000368ms
+2025-09-18 12:26:16.696 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7d8c10fc-411f-4346-80ef-e9682dcd51a1',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:16.764 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7d8c10fc-411f-4346-80ef-e9682dcd51a1',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:16.765 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7d8c10fc-411f-4346-80ef-e9682dcd51a1',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:16.765 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7d8c10fc-411f-4346-80ef-e9682dcd51a1',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:16.765 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7d8c10fc-411f-4346-80ef-e9682dcd51a1',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:16.765 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7d8c10fc-411f-4346-80ef-e9682dcd51a1',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:16.765 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7d8c10fc-411f-4346-80ef-e9682dcd51a1',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:16.765 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7d8c10fc-411f-4346-80ef-e9682dcd51a1',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:16.765 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7d8c10fc-411f-4346-80ef-e9682dcd51a1',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:16.765 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7d8c10fc-411f-4346-80ef-e9682dcd51a1',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:17.021 [info] [fetchCompletions] Request 0b8ebc65-0ae7-4e05-943c-e548565328bb at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 166.62304799999401ms
+2025-09-18 12:26:17.023 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '0b8ebc65-0ae7-4e05-943c-e548565328bb',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:17.103 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '0b8ebc65-0ae7-4e05-943c-e548565328bb',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:17.103 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '0b8ebc65-0ae7-4e05-943c-e548565328bb',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:17.103 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '0b8ebc65-0ae7-4e05-943c-e548565328bb',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:17.103 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '0b8ebc65-0ae7-4e05-943c-e548565328bb',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:17.103 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '0b8ebc65-0ae7-4e05-943c-e548565328bb',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:17.103 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '0b8ebc65-0ae7-4e05-943c-e548565328bb',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:17.103 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '0b8ebc65-0ae7-4e05-943c-e548565328bb',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:17.104 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-09-18 12:26:17.409 [info] [fetchCompletions] Request 7cf5321e-7a11-486c-a3a7-92dc154cf0be at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 163.30399000000034ms
+2025-09-18 12:26:17.410 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7cf5321e-7a11-486c-a3a7-92dc154cf0be',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:17.520 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7cf5321e-7a11-486c-a3a7-92dc154cf0be',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:17.520 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7cf5321e-7a11-486c-a3a7-92dc154cf0be',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:17.520 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7cf5321e-7a11-486c-a3a7-92dc154cf0be',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:17.520 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7cf5321e-7a11-486c-a3a7-92dc154cf0be',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:17.520 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7cf5321e-7a11-486c-a3a7-92dc154cf0be',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:17.520 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7cf5321e-7a11-486c-a3a7-92dc154cf0be',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:17.520 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7cf5321e-7a11-486c-a3a7-92dc154cf0be',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:17.520 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7cf5321e-7a11-486c-a3a7-92dc154cf0be',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:17.520 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7cf5321e-7a11-486c-a3a7-92dc154cf0be',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:17.520 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7cf5321e-7a11-486c-a3a7-92dc154cf0be',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:17.520 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7cf5321e-7a11-486c-a3a7-92dc154cf0be',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:17.520 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7cf5321e-7a11-486c-a3a7-92dc154cf0be',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:17.521 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-09-18 12:26:17.762 [info] [fetchCompletions] Request 4a874683-43b4-449c-a47d-ab235d0053dc at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 223.1438610000041ms
+2025-09-18 12:26:17.764 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '4a874683-43b4-449c-a47d-ab235d0053dc',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:17.848 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '4a874683-43b4-449c-a47d-ab235d0053dc',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:17.848 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '4a874683-43b4-449c-a47d-ab235d0053dc',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:17.848 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '4a874683-43b4-449c-a47d-ab235d0053dc',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:17.848 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '4a874683-43b4-449c-a47d-ab235d0053dc',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:17.848 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '4a874683-43b4-449c-a47d-ab235d0053dc',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:17.848 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '4a874683-43b4-449c-a47d-ab235d0053dc',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:17.849 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-09-18 12:26:18.994 [info] [fetchCompletions] Request 564cd85f-b919-44a5-b740-e0ee2b3a5e94 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 167.5620879999915ms
+2025-09-18 12:26:18.995 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '564cd85f-b919-44a5-b740-e0ee2b3a5e94',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.165 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '564cd85f-b919-44a5-b740-e0ee2b3a5e94',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.165 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '564cd85f-b919-44a5-b740-e0ee2b3a5e94',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.165 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '564cd85f-b919-44a5-b740-e0ee2b3a5e94',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.165 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '564cd85f-b919-44a5-b740-e0ee2b3a5e94',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.165 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '564cd85f-b919-44a5-b740-e0ee2b3a5e94',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.165 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '564cd85f-b919-44a5-b740-e0ee2b3a5e94',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.165 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '564cd85f-b919-44a5-b740-e0ee2b3a5e94',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.165 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '564cd85f-b919-44a5-b740-e0ee2b3a5e94',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.165 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '564cd85f-b919-44a5-b740-e0ee2b3a5e94',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.165 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '564cd85f-b919-44a5-b740-e0ee2b3a5e94',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.165 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '564cd85f-b919-44a5-b740-e0ee2b3a5e94',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.165 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '564cd85f-b919-44a5-b740-e0ee2b3a5e94',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.165 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '564cd85f-b919-44a5-b740-e0ee2b3a5e94',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.165 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '564cd85f-b919-44a5-b740-e0ee2b3a5e94',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.165 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '564cd85f-b919-44a5-b740-e0ee2b3a5e94',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.165 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '564cd85f-b919-44a5-b740-e0ee2b3a5e94',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.165 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '564cd85f-b919-44a5-b740-e0ee2b3a5e94',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.165 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '564cd85f-b919-44a5-b740-e0ee2b3a5e94',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.165 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '564cd85f-b919-44a5-b740-e0ee2b3a5e94',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.165 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '564cd85f-b919-44a5-b740-e0ee2b3a5e94',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.167 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '564cd85f-b919-44a5-b740-e0ee2b3a5e94',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.313 [info] [fetchCompletions] Request fb232352-f361-43d2-b0be-24260981abde at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 142.58640300000843ms
+2025-09-18 12:26:19.315 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'fb232352-f361-43d2-b0be-24260981abde',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.502 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'fb232352-f361-43d2-b0be-24260981abde',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.502 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'fb232352-f361-43d2-b0be-24260981abde',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.502 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'fb232352-f361-43d2-b0be-24260981abde',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.502 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'fb232352-f361-43d2-b0be-24260981abde',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.502 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'fb232352-f361-43d2-b0be-24260981abde',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.502 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'fb232352-f361-43d2-b0be-24260981abde',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.502 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'fb232352-f361-43d2-b0be-24260981abde',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.502 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'fb232352-f361-43d2-b0be-24260981abde',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.502 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'fb232352-f361-43d2-b0be-24260981abde',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.502 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'fb232352-f361-43d2-b0be-24260981abde',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.502 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'fb232352-f361-43d2-b0be-24260981abde',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.502 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'fb232352-f361-43d2-b0be-24260981abde',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.503 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'fb232352-f361-43d2-b0be-24260981abde',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.503 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'fb232352-f361-43d2-b0be-24260981abde',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.503 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'fb232352-f361-43d2-b0be-24260981abde',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.503 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'fb232352-f361-43d2-b0be-24260981abde',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.503 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'fb232352-f361-43d2-b0be-24260981abde',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.503 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'fb232352-f361-43d2-b0be-24260981abde',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.503 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'fb232352-f361-43d2-b0be-24260981abde',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.504 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-09-18 12:26:19.525 [info] [fetchCompletions] Request 13b711ca-40fc-460f-959e-885b7b9c72ad at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 168.78943199999048ms
+2025-09-18 12:26:19.526 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '13b711ca-40fc-460f-959e-885b7b9c72ad',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.754 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '13b711ca-40fc-460f-959e-885b7b9c72ad',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.754 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '13b711ca-40fc-460f-959e-885b7b9c72ad',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.754 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '13b711ca-40fc-460f-959e-885b7b9c72ad',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.754 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '13b711ca-40fc-460f-959e-885b7b9c72ad',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.754 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '13b711ca-40fc-460f-959e-885b7b9c72ad',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.754 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '13b711ca-40fc-460f-959e-885b7b9c72ad',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.754 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '13b711ca-40fc-460f-959e-885b7b9c72ad',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.754 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '13b711ca-40fc-460f-959e-885b7b9c72ad',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.754 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '13b711ca-40fc-460f-959e-885b7b9c72ad',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.754 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '13b711ca-40fc-460f-959e-885b7b9c72ad',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.754 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '13b711ca-40fc-460f-959e-885b7b9c72ad',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.754 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '13b711ca-40fc-460f-959e-885b7b9c72ad',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.755 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '13b711ca-40fc-460f-959e-885b7b9c72ad',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.755 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '13b711ca-40fc-460f-959e-885b7b9c72ad',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.755 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '13b711ca-40fc-460f-959e-885b7b9c72ad',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.755 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '13b711ca-40fc-460f-959e-885b7b9c72ad',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.755 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '13b711ca-40fc-460f-959e-885b7b9c72ad',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.755 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '13b711ca-40fc-460f-959e-885b7b9c72ad',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.755 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '13b711ca-40fc-460f-959e-885b7b9c72ad',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.755 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '13b711ca-40fc-460f-959e-885b7b9c72ad',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:19.755 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-09-18 12:26:19.967 [info] [fetchCompletions] Request d29da64e-ee1e-422f-82c7-bf3173235508 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 121.9774560000078ms
+2025-09-18 12:26:19.968 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'd29da64e-ee1e-422f-82c7-bf3173235508',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:20.146 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'd29da64e-ee1e-422f-82c7-bf3173235508',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:20.146 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'd29da64e-ee1e-422f-82c7-bf3173235508',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:20.146 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'd29da64e-ee1e-422f-82c7-bf3173235508',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:20.146 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'd29da64e-ee1e-422f-82c7-bf3173235508',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:20.146 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'd29da64e-ee1e-422f-82c7-bf3173235508',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:20.146 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'd29da64e-ee1e-422f-82c7-bf3173235508',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:20.146 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'd29da64e-ee1e-422f-82c7-bf3173235508',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:20.146 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'd29da64e-ee1e-422f-82c7-bf3173235508',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:20.146 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'd29da64e-ee1e-422f-82c7-bf3173235508',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:20.146 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'd29da64e-ee1e-422f-82c7-bf3173235508',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:20.146 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'd29da64e-ee1e-422f-82c7-bf3173235508',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:20.146 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'd29da64e-ee1e-422f-82c7-bf3173235508',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:20.146 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'd29da64e-ee1e-422f-82c7-bf3173235508',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:20.146 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'd29da64e-ee1e-422f-82c7-bf3173235508',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:20.146 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'd29da64e-ee1e-422f-82c7-bf3173235508',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:20.146 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'd29da64e-ee1e-422f-82c7-bf3173235508',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:20.146 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'd29da64e-ee1e-422f-82c7-bf3173235508',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:20.146 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'd29da64e-ee1e-422f-82c7-bf3173235508',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:20.147 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-09-18 12:26:20.424 [info] [fetchCompletions] Request 7b3fa8c3-41c2-44d6-a32a-32b43d27070c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 146.19980299999588ms
+2025-09-18 12:26:20.426 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7b3fa8c3-41c2-44d6-a32a-32b43d27070c',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:20.474 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7b3fa8c3-41c2-44d6-a32a-32b43d27070c',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:20.474 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7b3fa8c3-41c2-44d6-a32a-32b43d27070c',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:20.474 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7b3fa8c3-41c2-44d6-a32a-32b43d27070c',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:20.475 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-09-18 12:26:22.591 [info] [fetchCompletions] Request d6ccc440-dbc4-4538-b5d3-2402454a635d at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 140.75052099999448ms
+2025-09-18 12:26:22.593 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'd6ccc440-dbc4-4538-b5d3-2402454a635d',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:22.658 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'd6ccc440-dbc4-4538-b5d3-2402454a635d',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:22.658 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'd6ccc440-dbc4-4538-b5d3-2402454a635d',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:22.658 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: 'd6ccc440-dbc4-4538-b5d3-2402454a635d',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:22.659 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-09-18 12:26:22.957 [info] [fetchCompletions] Request 30dc1c58-d920-4027-b92b-f9a02336b564 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 204.21283800000674ms
+2025-09-18 12:26:22.959 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '30dc1c58-d920-4027-b92b-f9a02336b564',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:23.069 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '30dc1c58-d920-4027-b92b-f9a02336b564',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:23.069 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '30dc1c58-d920-4027-b92b-f9a02336b564',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:23.069 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '30dc1c58-d920-4027-b92b-f9a02336b564',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:23.069 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '30dc1c58-d920-4027-b92b-f9a02336b564',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:23.069 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '30dc1c58-d920-4027-b92b-f9a02336b564',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:23.069 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '30dc1c58-d920-4027-b92b-f9a02336b564',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:23.069 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '30dc1c58-d920-4027-b92b-f9a02336b564',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:23.071 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-09-18 12:26:24.141 [info] [fetchCompletions] Request 7dd16cd8-7769-4ace-af60-208439d67794 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 179.88443199999165ms
+2025-09-18 12:26:24.142 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7dd16cd8-7769-4ace-af60-208439d67794',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:24.549 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7dd16cd8-7769-4ace-af60-208439d67794',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:24.549 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7dd16cd8-7769-4ace-af60-208439d67794',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:24.549 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7dd16cd8-7769-4ace-af60-208439d67794',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:24.549 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7dd16cd8-7769-4ace-af60-208439d67794',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:24.549 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7dd16cd8-7769-4ace-af60-208439d67794',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:24.555 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7dd16cd8-7769-4ace-af60-208439d67794',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:24.555 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7dd16cd8-7769-4ace-af60-208439d67794',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:24.556 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7dd16cd8-7769-4ace-af60-208439d67794',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:24.556 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7dd16cd8-7769-4ace-af60-208439d67794',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:24.556 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7dd16cd8-7769-4ace-af60-208439d67794',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:24.556 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7dd16cd8-7769-4ace-af60-208439d67794',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:24.556 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7dd16cd8-7769-4ace-af60-208439d67794',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:24.556 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7dd16cd8-7769-4ace-af60-208439d67794',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:24.556 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7dd16cd8-7769-4ace-af60-208439d67794',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:24.556 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7dd16cd8-7769-4ace-af60-208439d67794',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:24.557 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-09-18 12:26:25.196 [info] [fetchCompletions] Request 9ac9d3bc-7ba5-4a18-a818-35b6107a7a9c at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 115.23472399999446ms
+2025-09-18 12:26:25.197 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '9ac9d3bc-7ba5-4a18-a818-35b6107a7a9c',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:25.388 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '9ac9d3bc-7ba5-4a18-a818-35b6107a7a9c',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:25.388 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '9ac9d3bc-7ba5-4a18-a818-35b6107a7a9c',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:25.388 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '9ac9d3bc-7ba5-4a18-a818-35b6107a7a9c',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:25.388 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '9ac9d3bc-7ba5-4a18-a818-35b6107a7a9c',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:25.389 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-09-18 12:26:25.532 [info] [fetchCompletions] Request 899de515-c103-4feb-b5e3-b94e3acbd113 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 121.83636100000876ms
+2025-09-18 12:26:25.533 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '899de515-c103-4feb-b5e3-b94e3acbd113',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:25.695 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '899de515-c103-4feb-b5e3-b94e3acbd113',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:25.695 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '899de515-c103-4feb-b5e3-b94e3acbd113',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:25.695 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '899de515-c103-4feb-b5e3-b94e3acbd113',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:25.695 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '899de515-c103-4feb-b5e3-b94e3acbd113',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:25.695 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '899de515-c103-4feb-b5e3-b94e3acbd113',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:25.698 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '899de515-c103-4feb-b5e3-b94e3acbd113',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:25.698 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '899de515-c103-4feb-b5e3-b94e3acbd113',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:25.698 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '899de515-c103-4feb-b5e3-b94e3acbd113',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:25.698 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '899de515-c103-4feb-b5e3-b94e3acbd113',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:25.698 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '899de515-c103-4feb-b5e3-b94e3acbd113',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:25.698 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '899de515-c103-4feb-b5e3-b94e3acbd113',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:25.709 [info] [streamChoices] solution 0 returned. finish reason: [stop]
+2025-09-18 12:26:26.703 [info] [fetchCompletions] Request 7d27cc0d-e26c-4c37-83d1-7d4809e00b80 at <https://proxy.individual.githubcopilot.com/v1/engines/gpt-41-copilot/completions> finished with 200 status after 155.6143630000006ms
+2025-09-18 12:26:26.704 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7d27cc0d-e26c-4c37-83d1-7d4809e00b80',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:26.746 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7d27cc0d-e26c-4c37-83d1-7d4809e00b80',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:26.746 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7d27cc0d-e26c-4c37-83d1-7d4809e00b80',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:26.746 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7d27cc0d-e26c-4c37-83d1-7d4809e00b80',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:26.746 [error] [streamChoices] Request id invalid, should have "completionId" and "created": {
+  headerRequestId: '7d27cc0d-e26c-4c37-83d1-7d4809e00b80',
+  completionId: '',
+  created: 0,
+  serverExperiments: '',
+  deploymentId: ''
+}
+2025-09-18 12:26:26.748 [info] [streamChoices] solution 0 returned. finish reason: [stop]

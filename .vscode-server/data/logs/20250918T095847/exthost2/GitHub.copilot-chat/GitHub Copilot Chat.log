@@ -1,0 +1,13 @@
+2025-09-18 12:24:42.451 [info] Can't use the Electron fetcher in this environment.
+2025-09-18 12:24:42.451 [info] Using the Node fetch fetcher.
+2025-09-18 12:24:42.451 [info] Initializing Git extension service.
+2025-09-18 12:24:42.451 [info] Successfully activated the vscode.git extension.
+2025-09-18 12:24:42.451 [info] Enablement state of the vscode.git extension: true.
+2025-09-18 12:24:42.451 [info] Successfully registered Git commit message provider.
+2025-09-18 12:24:44.194 [info] Logged in as ydahbi-qf
+2025-09-18 12:24:45.090 [info] Got Copilot token for ydahbi-qf
+2025-09-18 12:24:45.888 [info] copilot token chat_enabled: true, sku: trial_30_monthly_subscriber_quota
+2025-09-18 12:24:45.888 [info] GitHub.vscode-pull-request-github extension is not yet activated.
+2025-09-18 12:24:45.922 [info] Registering default platform agent...
+2025-09-18 12:24:46.356 [info] Fetched model metadata in 1251ms 8ed71355-57b2-4092-b9ff-d22939893d3a
+2025-09-18 12:24:46.364 [info] activationBlocker from 'languageModelAccess' took for 4940ms

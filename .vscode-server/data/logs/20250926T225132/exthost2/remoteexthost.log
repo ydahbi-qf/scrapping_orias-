@@ -1,0 +1,44 @@
+2025-09-26 22:52:12.811 [info] Extension host with pid 512197 started
+2025-09-26 22:52:12.829 [info] Lock '/home/ydahbi/.vscode-server/data/User/workspaceStorage/cc5f4b05715c43672266e86c04ece4bb/vscode.lock': Lock acquired.
+2025-09-26 22:52:13.256 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: false, activationEvent: '*', root cause: vscode.git
+2025-09-26 22:52:13.258 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-09-26 22:52:13.259 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:markdown'
+2025-09-26 22:52:13.260 [info] ExtensionService#_doActivateExtension vscode.markdown-language-features, startup: false, activationEvent: 'onLanguage:markdown'
+2025-09-26 22:52:13.655 [info] ExtensionService#_doActivateExtension ms-python.python, startup: false, activationEvent: 'onLanguage:python', root cause: ms-python.debugpy
+2025-09-26 22:52:13.660 [info] ExtensionService#_doActivateExtension ms-toolsai.jupyter, startup: false, activationEvent: 'onLanguage:python'
+2025-09-26 22:52:14.291 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: '*'
+2025-09-26 22:52:14.292 [info] ExtensionService#_doActivateExtension vscode.github, startup: false, activationEvent: '*'
+2025-09-26 22:52:15.227 [info] ExtensionService#_doActivateExtension ms-toolsai.jupyter-renderers, startup: false, activationEvent: 'api', root cause: ms-toolsai.jupyter
+2025-09-26 22:52:16.382 [info] ExtensionService#_doActivateExtension ms-python.debugpy, startup: false, activationEvent: 'onLanguage:python'
+2025-09-26 22:52:16.383 [info] ExtensionService#_doActivateExtension ms-python.vscode-pylance, startup: false, activationEvent: 'onLanguage:python'
+2025-09-26 22:52:17.334 [info] Eager extensions activated
+2025-09-26 22:52:17.336 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-09-26 22:52:17.337 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-09-26 22:52:17.338 [info] ExtensionService#_doActivateExtension GitHub.copilot, startup: false, activationEvent: 'onStartupFinished'
+2025-09-26 22:52:17.338 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onStartupFinished'
+2025-09-26 22:52:39.475 [error] Error: Repository not initialized
+    at O.run (/home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/extensions/git/dist/main.js:2:598295)
+    at O.checkIgnore (/home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/extensions/git/dist/main.js:2:597102)
+    at h.checkIgnoreSoon (/home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/extensions/git/dist/main.js:2:433841)
+    at Timeout._onTimeout (/home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/extensions/git/dist/main.js:2:439040)
+    at listOnTimeout (node:internal/timers:581:17)
+    at processTimers (node:internal/timers:519:7)
+2025-09-26 22:52:40.477 [error] Error: Repository not initialized
+    at O.run (/home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/extensions/git/dist/main.js:2:598295)
+    at O.checkIgnore (/home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/extensions/git/dist/main.js:2:597102)
+    at h.checkIgnoreSoon (/home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/extensions/git/dist/main.js:2:433841)
+    at Timeout._onTimeout (/home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/extensions/git/dist/main.js:2:439040)
+    at listOnTimeout (node:internal/timers:581:17)
+    at processTimers (node:internal/timers:519:7)
+2025-09-26 22:59:25.035 [info] ExtensionService#_doActivateExtension ms-azuretools.vscode-containers, startup: false, activationEvent: 'onLanguage:dockerfile'
+2025-09-27 00:01:57.777 [error] [GitHub.copilot-chat] provider FAILED
+2025-09-27 00:01:57.779 [error] Error: Illegal value for `line`
+    at bU.u (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:118:1045)
+    at Object.lineAt (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:118:72)
+    at SE.provideGenerateUsingCopilotCodeAction (/home/ydahbi/.vscode-server/extensions/github.copilot-chat-0.26.7/dist/extension.js:1259:7923)
+    at SE.provideCodeActions (/home/ydahbi/.vscode-server/extensions/github.copilot-chat-0.26.7/dist/extension.js:1259:7705)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at cm.provideCodeActions (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:135:136459)
+2025-09-27 00:13:44.156 [warning] GitHub.copilot-chat - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.rewrite.review.copilot'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-09-27 00:13:53.685 [warning] GitHub.copilot-chat - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.rewrite.review.copilot'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.
+2025-09-27 00:14:16.070 [warning] GitHub.copilot-chat - Code actions of kind 'quickfix' requested but returned code action is of kind 'refactor.rewrite.review.copilot'. Code action will be dropped. Please check 'CodeActionContext.only' to only return requested code actions.

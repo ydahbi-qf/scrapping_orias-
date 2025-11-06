@@ -1,0 +1,141 @@
+Visual Studio Code (1.99.2, ssh-remote, desktop)
+Jupyter Extension Version: 2025.3.0.
+Python Extension Version: 2025.14.0.
+Pylance Extension Version: 2025.6.1.
+Platform: linux (x64).
+Home = /home/ydahbi
+Temp Storage folder ~/.vscode-server/data/User/globalStorage/ms-toolsai.jupyter/version-2025.3.0
+Workspace folder ~/base_deals
+12:24:36.240 [info] Telemetry level is off
+12:24:36.240 [info] Experiments are disabled, only manually opted experiments are active.
+12:24:56.213 [info] Starting Kernel (Python Path: /bin/python3, Unknown, 3.11.2) for '~/base_deals/app/test.ipynb' (disableUI=true)
+12:24:56.227 [warn] Failed to get activated env vars for /bin/python3 in 205ms
+12:24:56.257 [info] Process Execution: /bin/python3 -c "import site;print("USER_BASE_VALUE");print(site.USER_BASE);print("USER_BASE_VALUE");"
+12:24:56.501 [info] Process Execution: /bin/python3 -m pip list
+12:24:56.557 [warn] Failed to get activated env vars for /bin/python3 in 163ms
+12:24:56.579 [info] Process Execution: /bin/python3 -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+12:24:56.591 [info] Process Execution: /bin/python3 -m ipykernel_launcher --f=/run/user/1016/jupyter/runtime/kernel-v36ef3779b31641d7f113049e18b016656f8bbaf69.json
+    > cwd: ~/base_deals/app
+12:24:56.654 [warn] Stderr output when getting ipykernel version & path Traceback (most recent call last):
+    File "<string>", line 1, in <module>
+    ModuleNotFoundError: No module named 'ipykernel' for /bin/python3
+12:24:56.663 [error] Disposing kernel process due to an error Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    > Kernel Id = .jvsc74a57bd0916dbcbb3f70747c44a77c7bcd40155683ae19c65e1c03b4aa3499c5328201f1./bin/python3./bin/python3.-m#ipykernel_launcher
+    > Interpreter Id = /bin/python3
+    > at ChildProcess.<anonymous> (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:296:45046)
+    > stdErr = /bin/python3: No module named ipykernel_launcher
+12:24:56.668 [error] Failed to connect raw kernel session: Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+12:24:56.668 [error] Failed to connect raw kernel session: Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+12:24:56.669 [warn] Failed to shutdown kernel, .jvsc74a57bd0916dbcbb3f70747c44a77c7bcd40155683ae19c65e1c03b4aa3499c5328201f1./bin/python3./bin/python3.-m#ipykernel_launcher TypeError: Cannot read properties of undefined (reading 'dispose')
+    at oT.shutdown (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:301:13745)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at sT.shutdown (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:301:22578)
+12:24:56.671 [warn] Error occurred while trying to start the kernel, options.disableUI=true Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    > Kernel Id = .jvsc74a57bd0916dbcbb3f70747c44a77c7bcd40155683ae19c65e1c03b4aa3499c5328201f1./bin/python3./bin/python3.-m#ipykernel_launcher
+    > Interpreter Id = /bin/python3
+    > at ChildProcess.<anonymous> (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:296:45046)
+    > stdErr = /bin/python3: No module named ipykernel_launcher
+12:26:27.728 [info] Starting Kernel (Python Path: /bin/python3, Unknown, 3.11.2) for '~/base_deals/app/test.ipynb' (disableUI=false)
+12:26:27.866 [warn] Failed to get activated env vars for /bin/python3 in 126ms
+12:26:27.879 [info] Process Execution: /bin/python3 -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+12:26:27.886 [info] Process Execution: /bin/python3 -m ipykernel_launcher --f=/run/user/1016/jupyter/runtime/kernel-v39aee5d4744cd530746039130a06cd9b91c955bda.json
+    > cwd: ~/base_deals/app
+12:26:27.918 [warn] Stderr output when getting ipykernel version & path Traceback (most recent call last):
+    File "<string>", line 1, in <module>
+    ModuleNotFoundError: No module named 'ipykernel' for /bin/python3
+12:26:27.920 [error] Disposing kernel process due to an error Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    > Kernel Id = .jvsc74a57bd0916dbcbb3f70747c44a77c7bcd40155683ae19c65e1c03b4aa3499c5328201f1./bin/python3./bin/python3.-m#ipykernel_launcher
+    > Interpreter Id = /bin/python3
+    > at ChildProcess.<anonymous> (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:296:45046)
+    > stdErr = /bin/python3: No module named ipykernel_launcher
+12:26:27.921 [error] Failed to connect raw kernel session: Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+12:26:27.921 [error] Failed to connect raw kernel session: Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+12:26:27.922 [warn] Failed to shutdown kernel, .jvsc74a57bd0916dbcbb3f70747c44a77c7bcd40155683ae19c65e1c03b4aa3499c5328201f1./bin/python3./bin/python3.-m#ipykernel_launcher TypeError: Cannot read properties of undefined (reading 'dispose')
+    at oT.shutdown (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:301:13745)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at sT.shutdown (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:301:22578)
+12:26:27.923 [warn] Error occurred while trying to start the kernel, options.disableUI=false Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    > Kernel Id = .jvsc74a57bd0916dbcbb3f70747c44a77c7bcd40155683ae19c65e1c03b4aa3499c5328201f1./bin/python3./bin/python3.-m#ipykernel_launcher
+    > Interpreter Id = /bin/python3
+    > at ChildProcess.<anonymous> (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:296:45046)
+    > stdErr = /bin/python3: No module named ipykernel_launcher
+12:26:27.924 [warn] Kernel Error, context = start Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    > Kernel Id = .jvsc74a57bd0916dbcbb3f70747c44a77c7bcd40155683ae19c65e1c03b4aa3499c5328201f1./bin/python3./bin/python3.-m#ipykernel_launcher
+    > Interpreter Id = /bin/python3
+    > at ChildProcess.<anonymous> (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:296:45046)
+    > stdErr = /bin/python3: No module named ipykernel_launcher
+12:26:27.974 [warn] Failed to get activated env vars for /bin/python3 in 48ms
+12:26:27.986 [info] Process Execution: /bin/python3 -c "import ipykernel;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+12:26:28.035 [info] Check & install missing Kernel dependencies for /bin/python3, ui.disabled=false for resource '~/base_deals/app/test.ipynb'
+12:26:28.047 [info] Process Execution: /bin/python3 -c "import ipykernel;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+12:26:28.100 [info] Process Execution: /bin/python3 -c "import pip;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+12:26:34.536 [info] Process Execution: /bin/python3 -c "import pip;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+12:26:34.610 [info] Process Execution: /bin/python3 -m pip install -U --user ipykernel
+12:26:35.356 [error] Failed to install ipykernel error: externally-managed-environment
+
+× This environment is externally managed
+╰─> To install Python packages system-wide, try apt install
+    python3-xyz, where xyz is the package you are trying to
+    install.
+    
+    If you wish to install a non-Debian-packaged Python package,
+    create a virtual environment using python3 -m venv path/to/venv.
+    Then use path/to/venv/bin/python and path/to/venv/bin/pip. Make
+    sure you have python3-full installed.
+    
+    If you wish to install a non-Debian packaged Python application,
+    it may be easiest to use pipx install xyz, which will manage a
+    virtual environment for you. Make sure you have pipx installed.
+    
+    See /usr/share/doc/python3.11/README.venv for more information.
+
+note: If you believe this is a mistake, please contact your Python installation or OS distribution provider. You can override this, at the risk of breaking your Python installation or OS, by passing --break-system-packages.
+hint: See PEP 668 for the detailed specification.
+
+12:26:35.358 [info] Dispose Kernel '~/base_deals/app/test.ipynb' associated with '~/base_deals/app/test.ipynb'
+12:26:35.360 [error] Error in notebook cell execution Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    > Kernel Id = .jvsc74a57bd0916dbcbb3f70747c44a77c7bcd40155683ae19c65e1c03b4aa3499c5328201f1./bin/python3./bin/python3.-m#ipykernel_launcher
+    > Interpreter Id = /bin/python3
+    > at ChildProcess.<anonymous> (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:296:45046)
+    > stdErr = /bin/python3: No module named ipykernel_launcher
+12:26:35.362 [error] Error in execution (get message for cell) Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    > Kernel Id = .jvsc74a57bd0916dbcbb3f70747c44a77c7bcd40155683ae19c65e1c03b4aa3499c5328201f1./bin/python3./bin/python3.-m#ipykernel_launcher
+    > Interpreter Id = /bin/python3
+    > at ChildProcess.<anonymous> (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:296:45046)
+    > stdErr = /bin/python3: No module named ipykernel_launcher
+12:26:35.374 [info] Process Execution: /bin/python3 -c "import ipykernel;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+12:26:38.783 [info] Starting Kernel (Python Path: /bin/python3, Unknown, 3.11.2) for '~/base_deals/app/test.ipynb' (disableUI=false)
+12:26:38.798 [info] Process Execution: /bin/python3 -c "import ipykernel; print(ipykernel.__version__); print("5dc3a68c-e34e-4080-9c3e-2a532b2ccb4d"); print(ipykernel.__file__)"
+12:26:38.834 [info] Process Execution: /bin/python3 -m ipykernel_launcher --f=/run/user/1016/jupyter/runtime/kernel-v36eb7def86942dd101ee9f3804207e98e79c11242.json
+    > cwd: ~/base_deals/app
+12:26:38.838 [warn] Stderr output when getting ipykernel version & path Traceback (most recent call last):
+    File "<string>", line 1, in <module>
+    ModuleNotFoundError: No module named 'ipykernel' for /bin/python3
+12:26:38.860 [error] Disposing kernel process due to an error Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    > Kernel Id = .jvsc74a57bd0916dbcbb3f70747c44a77c7bcd40155683ae19c65e1c03b4aa3499c5328201f1./bin/python3./bin/python3.-m#ipykernel_launcher
+    > Interpreter Id = /bin/python3
+    > at ChildProcess.<anonymous> (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:296:45046)
+    > stdErr = /bin/python3: No module named ipykernel_launcher
+12:26:38.862 [error] Failed to connect raw kernel session: Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+12:26:38.863 [error] Failed to connect raw kernel session: Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+12:26:38.863 [warn] Failed to shutdown kernel, .jvsc74a57bd0916dbcbb3f70747c44a77c7bcd40155683ae19c65e1c03b4aa3499c5328201f1./bin/python3./bin/python3.-m#ipykernel_launcher TypeError: Cannot read properties of undefined (reading 'dispose')
+    at oT.shutdown (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:301:13745)
+    at processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at sT.shutdown (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:301:22578)
+12:26:38.864 [warn] Error occurred while trying to start the kernel, options.disableUI=false Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    > Kernel Id = .jvsc74a57bd0916dbcbb3f70747c44a77c7bcd40155683ae19c65e1c03b4aa3499c5328201f1./bin/python3./bin/python3.-m#ipykernel_launcher
+    > Interpreter Id = /bin/python3
+    > at ChildProcess.<anonymous> (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:296:45046)
+    > stdErr = /bin/python3: No module named ipykernel_launcher
+12:26:38.865 [warn] Kernel Error, context = start Error: The kernel died. Error: /bin/python3: No module named ipykernel_launcher... View Jupyter [log](command:jupyter.viewOutput) for further details.
+    > Kernel Id = .jvsc74a57bd0916dbcbb3f70747c44a77c7bcd40155683ae19c65e1c03b4aa3499c5328201f1./bin/python3./bin/python3.-m#ipykernel_launcher
+    > Interpreter Id = /bin/python3
+    > at ChildProcess.<anonymous> (/home/~/.vscode-server/extensions/ms-toolsai.jupyter-2025.3.0-linux-x64/dist/extension.node.js:296:45046)
+    > stdErr = /bin/python3: No module named ipykernel_launcher
+12:26:38.878 [info] Process Execution: /bin/python3 -c "import ipykernel;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+12:26:38.914 [info] Check & install missing Kernel dependencies for /bin/python3, ui.disabled=false for resource '~/base_deals/app/test.ipynb'
+12:26:38.925 [info] Process Execution: /bin/python3 -c "import ipykernel;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+12:26:38.964 [info] Process Execution: /bin/python3 -c "import pip;print('6af208d0-cb9c-427f-b937-ff563e17efdf')"
+12:26:41.322 [info] Dispose Kernel '~/base_deals/app/test.ipynb' associated with '~/base_deals/app/test.ipynb'
+12:28:24.417 [info] Dispose Kernel '~/base_deals/app/test.ipynb' associated with '~/base_deals/app/test.ipynb'
+12:28:24.417 [info] Dispose Kernel '~/base_deals/app/test.ipynb' associated with '~/base_deals/app/test.ipynb'

@@ -1,0 +1,24 @@
+{
+    "update.mode": "none",
+    "update.enableWindowsBackgroundUpdates": false,
+    "update.showReleaseNotes": false,
+    "telemetry.telemetryLevel": "off",
+    "typescript.surveys.enabled": false,
+    "extensions.autoCheckUpdates": false,
+    "extensions.autoUpdate": false,
+    "remote.SSH.configFile": "C:\\Users\\ydahbi\\.ssh\\config.txt",
+    "remote.SSH.remotePlatform": {
+        "10.23.3.104": "linux",
+        "cpu_OX": "linux",
+        "cpu_ox": "linux"
+    },
+    "workbench.layoutControl.enabled": false,
+    "github.copilot.enable": {
+        "*": false,
+        "plaintext": false,
+        "markdown": false,
+        "scminput": false,
+        "python": true
+    },
+    "jupyter.askForKernelRestart": false
+}

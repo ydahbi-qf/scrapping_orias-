@@ -1,0 +1,12 @@
+2025-09-22 10:09:41.479 [info] Extension host with pid 262533 started
+2025-09-22 10:09:41.645 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-09-22 10:09:41.774 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-09-22 10:09:41.811 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-09-22 10:09:41.834 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-09-22 10:09:42.229 [info] Eager extensions activated
+2025-09-22 10:09:42.230 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-09-22 10:09:42.231 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-09-22 10:09:42.232 [info] ExtensionService#_doActivateExtension GitHub.copilot, startup: false, activationEvent: 'onStartupFinished'
+2025-09-22 10:09:42.232 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onStartupFinished'
+2025-09-22 10:10:38.544 [info] Extension host terminating: received terminate message from renderer
+2025-09-22 10:10:38.604 [info] Extension host with pid 262533 exiting with code 0

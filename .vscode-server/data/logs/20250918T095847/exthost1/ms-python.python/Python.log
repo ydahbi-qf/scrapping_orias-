@@ -1,0 +1,67 @@
+2025-09-18 09:59:08.515 [info] Telemetry level is off
+2025-09-18 09:59:08.515 [info] Experiments are disabled, only manually opted experiments are active.
+2025-09-18 09:59:08.515 [warning] Dir "/home/ydahbi/base_deals/.pixi/envs" is not watchable (directory does not exist)
+2025-09-18 09:59:11.748 [info] Python interpreter path: /bin/python3
+2025-09-18 09:59:12.281 [info] > pyenv which python
+2025-09-18 09:59:12.281 [info] cwd: .
+2025-09-18 09:59:17.395 [info] Starting Pylance language server.
+2025-09-18 10:02:25.625 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/models/deals.py
+2025-09-18 10:06:35.942 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/schemas/deals.py
+2025-09-18 10:06:47.455 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/schemas/deals.py
+2025-09-18 10:07:31.789 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/schemas/deals.py
+2025-09-18 10:17:57.013 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/schemas/deals.py
+2025-09-18 10:25:20.740 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/schemas/deals.py
+2025-09-18 10:25:38.493 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/schemas/deals.py
+2025-09-18 10:46:19.765 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/models/deals.py
+2025-09-18 10:47:09.902 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/models/deals.py
+2025-09-18 10:48:38.801 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/models/deals.py
+2025-09-18 10:53:40.599 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/models/deals.py
+2025-09-18 10:58:30.596 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/schemas/deals.py
+2025-09-18 10:59:11.757 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/schemas/deals.py
+2025-09-18 10:59:35.410 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/db/session.py
+2025-09-18 11:00:33.754 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/schemas/deals.py
+2025-09-18 11:05:07.048 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/schemas/deals.py
+2025-09-18 11:14:02.789 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/schemas/deals.py
+2025-09-18 11:14:21.601 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/schemas/deals.py
+2025-09-18 11:14:36.601 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/schemas/deals.py
+2025-09-18 11:20:50.654 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/schemas/deals.py
+2025-09-18 11:21:52.657 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/schemas/deals.py
+2025-09-18 11:25:06.094 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/schemas/deals.py
+2025-09-18 11:29:05.721 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/schemas/deals.py
+2025-09-18 11:36:19.957 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/models/deals.py
+2025-09-18 11:36:52.678 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/models/deals.py
+2025-09-18 11:37:03.491 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/models/deals.py
+2025-09-18 11:40:32.552 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/schemas/deals.py
+2025-09-18 11:40:53.778 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/models/deals.py
+2025-09-18 11:43:02.231 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils.py/utils_agregation.py
+2025-09-18 11:43:24.216 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils.py/utils_agregation.py
+2025-09-18 11:43:52.480 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/agregation/financial_value.py
+2025-09-18 11:46:15.915 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils.py/utils_agregation.py
+2025-09-18 11:49:12.627 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/agregation/numeric_agg.py
+2025-09-18 11:51:35.657 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/agregation/numeric_agg.py
+2025-09-18 11:52:18.179 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/schemas/deals.py
+2025-09-18 12:00:38.036 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/agregation/numeric_agg.py
+2025-09-18 12:00:58.782 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/agregation/numeric_agg.py
+2025-09-18 12:01:03.726 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/agregation/numeric_agg.py
+2025-09-18 12:01:07.698 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/agregation/numeric_agg.py
+2025-09-18 12:02:06.623 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/agregation/numeric_agg.py
+2025-09-18 12:04:18.734 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/agregation/numeric_agg.py
+2025-09-18 12:05:55.085 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/agregation/numeric_agg.py
+2025-09-18 12:06:05.502 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/agregation/numeric_agg.py
+2025-09-18 12:10:05.806 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/agregation/numeric_agg.py
+2025-09-18 12:10:41.056 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/agregation/numeric_agg.py
+2025-09-18 12:12:01.456 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/agregation/numeric_agg.py
+2025-09-18 12:13:15.180 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/agregation/numeric_agg.py
+2025-09-18 12:13:28.796 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils.py/utils_agregation.py
+2025-09-18 12:13:59.074 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals
+2025-09-18 12:14:25.083 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/agregation/numeric_aggr.py
+2025-09-18 12:16:01.221 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/aggregation/numeric_aggr.py
+2025-09-18 12:17:39.765 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/aggregation/numeric_aggr.py
+2025-09-18 12:18:26.395 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/aggregation/numeric_aggr.py
+2025-09-18 12:18:54.595 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/aggregation/numeric_aggr.py
+2025-09-18 12:19:07.570 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/aggregation/numeric_aggr.py
+2025-09-18 12:20:09.792 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/aggregation/numeric_aggr.py
+2025-09-18 12:20:46.748 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/aggregation/rules.py
+2025-09-18 12:22:57.720 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils.py/utils_aggr.py
+2025-09-18 12:24:09.267 [info] > conda info --json
+2025-09-18 12:24:26.247 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/aggregation/rules.py

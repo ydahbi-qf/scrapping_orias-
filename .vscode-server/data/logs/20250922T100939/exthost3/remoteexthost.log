@@ -1,0 +1,264 @@
+2025-09-22 15:31:52.375 [info] Extension host with pid 318833 started
+2025-09-22 15:31:52.457 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2025-09-22 15:31:52.851 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2025-09-22 15:31:52.897 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2025-09-22 15:31:52.898 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2025-09-22 15:31:53.276 [info] Eager extensions activated
+2025-09-22 15:31:53.277 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2025-09-22 15:31:53.277 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2025-09-22 15:31:53.278 [info] ExtensionService#_doActivateExtension GitHub.copilot, startup: false, activationEvent: 'onStartupFinished'
+2025-09-22 15:31:53.278 [info] ExtensionService#_doActivateExtension GitHub.copilot-chat, startup: false, activationEvent: 'onStartupFinished'
+2025-09-22 15:37:06.289 [info] Extension host terminating: renderer disconnected for too long (2)
+2025-09-22 15:37:06.322 [error] Canceled: Canceled
+    at Vc (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:7:1218)
+    at file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157760
+    at Array.forEach (<anonymous>)
+    at i4.dispose (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157700)
+    at vV.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:115:10084)
+    at oP.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:116:1434)
+    at es (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:5701)
+    at s6.a (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:2614)
+    at s6.h (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:28:75468)
+    at listOnTimeout (node:internal/timers:581:17)
+    at processTimers (node:internal/timers:519:7) setContext undefined
+2025-09-22 15:37:06.323 [error] Canceled: Canceled
+    at Vc (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:7:1218)
+    at file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157760
+    at Array.forEach (<anonymous>)
+    at i4.dispose (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157700)
+    at vV.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:115:10084)
+    at oP.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:116:1434)
+    at es (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:5701)
+    at s6.a (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:2614)
+    at s6.h (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:28:75468)
+    at listOnTimeout (node:internal/timers:581:17)
+    at processTimers (node:internal/timers:519:7) setContext undefined
+2025-09-22 15:37:06.324 [error] Canceled: Canceled
+    at Vc (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:7:1218)
+    at file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157760
+    at Array.forEach (<anonymous>)
+    at i4.dispose (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157700)
+    at vV.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:115:10084)
+    at oP.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:116:1434)
+    at es (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:5701)
+    at s6.a (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:2614)
+    at s6.h (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:28:75468)
+    at listOnTimeout (node:internal/timers:581:17)
+    at processTimers (node:internal/timers:519:7) setContext undefined
+2025-09-22 15:37:06.324 [error] Canceled: Canceled
+    at Vc (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:7:1218)
+    at file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157760
+    at Array.forEach (<anonymous>)
+    at i4.dispose (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157700)
+    at vV.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:115:10084)
+    at oP.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:116:1434)
+    at es (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:5701)
+    at s6.a (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:2614)
+    at s6.h (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:28:75468)
+    at listOnTimeout (node:internal/timers:581:17)
+    at processTimers (node:internal/timers:519:7) setContext undefined
+2025-09-22 15:37:06.325 [error] Canceled: Canceled
+    at Vc (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:7:1218)
+    at file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157760
+    at Array.forEach (<anonymous>)
+    at i4.dispose (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157700)
+    at vV.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:115:10084)
+    at oP.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:116:1434)
+    at es (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:5701)
+    at s6.a (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:2614)
+    at s6.h (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:28:75468)
+    at listOnTimeout (node:internal/timers:581:17)
+    at processTimers (node:internal/timers:519:7) setContext undefined
+2025-09-22 15:37:06.325 [error] Canceled: Canceled
+    at Vc (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:7:1218)
+    at file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157760
+    at Array.forEach (<anonymous>)
+    at i4.dispose (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157700)
+    at vV.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:115:10084)
+    at oP.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:116:1434)
+    at es (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:5701)
+    at s6.a (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:2614)
+    at s6.h (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:28:75468)
+    at listOnTimeout (node:internal/timers:581:17)
+    at processTimers (node:internal/timers:519:7) setContext undefined
+2025-09-22 15:37:06.326 [error] Canceled: Canceled
+    at Vc (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:7:1218)
+    at file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157760
+    at Array.forEach (<anonymous>)
+    at i4.dispose (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157700)
+    at vV.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:115:10084)
+    at oP.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:116:1434)
+    at es (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:5701)
+    at s6.a (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:2614)
+    at s6.h (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:28:75468)
+    at listOnTimeout (node:internal/timers:581:17)
+    at processTimers (node:internal/timers:519:7) setContext undefined
+2025-09-22 15:37:06.326 [error] Canceled: Canceled
+    at Vc (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:7:1218)
+    at file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157760
+    at Array.forEach (<anonymous>)
+    at i4.dispose (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157700)
+    at vV.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:115:10084)
+    at oP.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:116:1434)
+    at es (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:5701)
+    at s6.a (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:2614)
+    at s6.h (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:28:75468)
+    at listOnTimeout (node:internal/timers:581:17)
+    at processTimers (node:internal/timers:519:7) setContext undefined
+2025-09-22 15:37:06.327 [error] Canceled: Canceled
+    at Vc (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:7:1218)
+    at file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157760
+    at Array.forEach (<anonymous>)
+    at i4.dispose (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157700)
+    at vV.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:115:10084)
+    at oP.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:116:1434)
+    at es (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:5701)
+    at s6.a (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:2614)
+    at s6.h (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:28:75468)
+    at listOnTimeout (node:internal/timers:581:17)
+    at processTimers (node:internal/timers:519:7) setContext undefined
+2025-09-22 15:37:06.330 [error] Canceled: Canceled
+    at Vc (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:7:1218)
+    at file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157760
+    at Array.forEach (<anonymous>)
+    at i4.dispose (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157700)
+    at vV.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:115:10084)
+    at oP.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:116:1434)
+    at es (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:5701)
+    at s6.a (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:2614)
+    at s6.h (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:28:75468)
+    at listOnTimeout (node:internal/timers:581:17)
+    at processTimers (node:internal/timers:519:7) setContext undefined
+2025-09-22 15:37:06.331 [error] Canceled: Canceled
+    at Vc (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:7:1218)
+    at file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157760
+    at Array.forEach (<anonymous>)
+    at i4.dispose (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157700)
+    at vV.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:115:10084)
+    at oP.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:116:1434)
+    at es (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:5701)
+    at s6.a (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:2614)
+    at s6.h (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:28:75468)
+    at listOnTimeout (node:internal/timers:581:17)
+    at processTimers (node:internal/timers:519:7) setContext undefined
+2025-09-22 15:37:06.331 [error] Canceled: Canceled
+    at Vc (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:7:1218)
+    at file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157760
+    at Array.forEach (<anonymous>)
+    at i4.dispose (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157700)
+    at vV.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:115:10084)
+    at oP.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:116:1434)
+    at es (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:5701)
+    at s6.a (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:2614)
+    at s6.h (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:28:75468)
+    at listOnTimeout (node:internal/timers:581:17)
+    at processTimers (node:internal/timers:519:7) setContext undefined
+2025-09-22 15:37:06.332 [error] Canceled: Canceled
+    at Vc (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:7:1218)
+    at file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157760
+    at Array.forEach (<anonymous>)
+    at i4.dispose (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157700)
+    at vV.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:115:10084)
+    at oP.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:116:1434)
+    at es (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:5701)
+    at s6.a (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:2614)
+    at s6.h (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:28:75468)
+    at listOnTimeout (node:internal/timers:581:17)
+    at processTimers (node:internal/timers:519:7) setContext undefined
+2025-09-22 15:37:06.332 [error] Canceled: Canceled
+    at Vc (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:7:1218)
+    at file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157760
+    at Array.forEach (<anonymous>)
+    at i4.dispose (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157700)
+    at vV.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:115:10084)
+    at oP.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:116:1434)
+    at es (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:5701)
+    at s6.a (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:2614)
+    at s6.h (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:28:75468)
+    at listOnTimeout (node:internal/timers:581:17)
+    at processTimers (node:internal/timers:519:7) setContext undefined
+2025-09-22 15:37:06.333 [error] Canceled: Canceled
+    at Vc (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:7:1218)
+    at file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157760
+    at Array.forEach (<anonymous>)
+    at i4.dispose (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157700)
+    at vV.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:115:10084)
+    at oP.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:116:1434)
+    at es (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:5701)
+    at s6.a (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:2614)
+    at s6.h (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:28:75468)
+    at listOnTimeout (node:internal/timers:581:17)
+    at processTimers (node:internal/timers:519:7) setContext undefined
+2025-09-22 15:37:06.337 [error] Canceled: Canceled
+    at Vc (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:7:1218)
+    at file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157760
+    at Array.forEach (<anonymous>)
+    at i4.dispose (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157700)
+    at vV.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:115:10084)
+    at oP.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:116:1434)
+    at es (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:5701)
+    at s6.a (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:2614)
+    at s6.h (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:28:75468)
+    at listOnTimeout (node:internal/timers:581:17)
+    at processTimers (node:internal/timers:519:7) setContext undefined
+2025-09-22 15:37:06.337 [error] Canceled: Canceled
+    at Vc (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:7:1218)
+    at file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157760
+    at Array.forEach (<anonymous>)
+    at i4.dispose (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157700)
+    at vV.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:115:10084)
+    at oP.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:116:1434)
+    at es (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:5701)
+    at s6.a (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:2614)
+    at s6.h (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:28:75468)
+    at listOnTimeout (node:internal/timers:581:17)
+    at processTimers (node:internal/timers:519:7) setContext undefined
+2025-09-22 15:37:06.338 [error] Canceled: Canceled
+    at Vc (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:7:1218)
+    at file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157760
+    at Array.forEach (<anonymous>)
+    at i4.dispose (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157700)
+    at vV.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:115:10084)
+    at oP.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:116:1434)
+    at es (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:5701)
+    at s6.a (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:2614)
+    at s6.h (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:28:75468)
+    at listOnTimeout (node:internal/timers:581:17)
+    at processTimers (node:internal/timers:519:7) setContext undefined
+2025-09-22 15:37:06.338 [error] Canceled: Canceled
+    at Vc (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:7:1218)
+    at file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157760
+    at Array.forEach (<anonymous>)
+    at i4.dispose (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157700)
+    at vV.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:115:10084)
+    at oP.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:116:1434)
+    at es (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:5701)
+    at s6.a (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:2614)
+    at s6.h (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:28:75468)
+    at listOnTimeout (node:internal/timers:581:17)
+    at processTimers (node:internal/timers:519:7) setContext undefined
+2025-09-22 15:37:06.339 [error] Canceled: Canceled
+    at Vc (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:7:1218)
+    at file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157760
+    at Array.forEach (<anonymous>)
+    at i4.dispose (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157700)
+    at vV.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:115:10084)
+    at oP.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:116:1434)
+    at es (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:5701)
+    at s6.a (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:2614)
+    at s6.h (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:28:75468)
+    at listOnTimeout (node:internal/timers:581:17)
+    at processTimers (node:internal/timers:519:7) setContext undefined
+2025-09-22 15:37:06.339 [error] Canceled: Canceled
+    at Vc (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:7:1218)
+    at file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157760
+    at Array.forEach (<anonymous>)
+    at i4.dispose (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:29:157700)
+    at vV.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:115:10084)
+    at oP.terminate (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:116:1434)
+    at es (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:5701)
+    at s6.a (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:197:2614)
+    at s6.h (file:///home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/out/vs/workbench/api/node/extensionHostProcess.js:28:75468)
+    at listOnTimeout (node:internal/timers:581:17)
+    at processTimers (node:internal/timers:519:7) setContext undefined
+2025-09-22 15:37:06.364 [info] Extension host with pid 318833 exiting with code 0

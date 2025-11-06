@@ -1,0 +1,4 @@
+Listening on 127.0.0.1:42029
+[2025-09-26 22:55:45] info Disposed of connection to running server.
+[2025-09-26 22:55:45] info Checking /home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/log.txt and /home/ydahbi/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/pid.txt for a running server...
+[2025-09-26 22:55:45] info Found running server (pid=511943)

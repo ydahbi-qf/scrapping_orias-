@@ -1,0 +1,96 @@
+2025-09-21 17:39:50.936 [info] Telemetry level is off
+2025-09-21 17:39:50.936 [info] Experiments are disabled, only manually opted experiments are active.
+2025-09-21 17:39:50.937 [warning] Dir "/home/ydahbi/base_deals/.pixi/envs" is not watchable (directory does not exist)
+2025-09-21 17:39:55.459 [info] Skipping ActivatedEnv Detection:  process.env.VSCODE_CLI !== '1'
+2025-09-21 17:39:55.483 [info] Python interpreter path: ./.venv/bin/python
+2025-09-21 17:39:57.120 [info] > pyenv which python
+2025-09-21 17:39:57.120 [info] cwd: .
+2025-09-21 17:39:58.443 [info] > conda info --json
+2025-09-21 17:40:00.950 [info] Starting Environment refresh
+2025-09-21 17:40:00.950 [info] Searching for interpreters in posix paths locator
+2025-09-21 17:40:00.953 [info] Searching for pyenv environments
+2025-09-21 17:40:00.953 [info] Searching for conda environments
+2025-09-21 17:40:00.954 [info] Searching for global virtual environments
+2025-09-21 17:40:00.954 [info] Searching for custom virtual environments
+2025-09-21 17:40:01.065 [info] > hatch env show --json
+2025-09-21 17:40:01.065 [info] cwd: .
+2025-09-21 17:40:01.085 [info] pyenv is not installed
+2025-09-21 17:40:01.085 [info] Finished searching for pyenv environments: 133 milliseconds
+2025-09-21 17:40:01.085 [info] Finished searching for custom virtual envs: 132 milliseconds
+2025-09-21 17:40:01.154 [info] Finished searching for global virtual envs: 200 milliseconds
+2025-09-21 17:40:01.245 [info] Found: /bin/python3 --> /bin/python3.11
+2025-09-21 17:40:01.485 [info] Found: /bin/python3.11 --> /bin/python3.11
+2025-09-21 17:40:01.783 [info] Found: /usr/bin/python3 --> /usr/bin/python3.11
+2025-09-21 17:40:02.106 [info] Found: /usr/bin/python3.11 --> /usr/bin/python3.11
+2025-09-21 17:40:02.151 [info] > . ./.venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode-server/extensions/ms-python.python-2025.14.0-linux-x64/python_files/printEnvVariables.py
+2025-09-21 17:40:02.151 [info] shell: bash
+2025-09-21 17:40:02.187 [info] > . ./.venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode-server/extensions/ms-python.python-2025.14.0-linux-x64/python_files/printEnvVariables.py
+2025-09-21 17:40:02.187 [info] shell: bash
+2025-09-21 17:40:02.208 [info] > ./.venv/bin/python -I ~/.vscode-server/extensions/ms-python.python-2025.14.0-linux-x64/python_files/get_output_via_markers.py ~/.vscode-server/extensions/ms-python.python-2025.14.0-linux-x64/python_files/interpreterInfo.py
+2025-09-21 17:40:02.332 [info] Finished searching for interpreters in posix paths locator: 1355 milliseconds
+2025-09-21 17:40:02.332 [info] > /bin/python3 -I ~/.vscode-server/extensions/ms-python.python-2025.14.0-linux-x64/python_files/get_output_via_markers.py ~/.vscode-server/extensions/ms-python.python-2025.14.0-linux-x64/python_files/interpreterInfo.py
+2025-09-21 17:40:03.292 [info] > /usr/bin/python3 -I ~/.vscode-server/extensions/ms-python.python-2025.14.0-linux-x64/python_files/get_output_via_markers.py ~/.vscode-server/extensions/ms-python.python-2025.14.0-linux-x64/python_files/interpreterInfo.py
+2025-09-21 17:40:03.292 [info] Environments refresh paths discovered (event): 2352 milliseconds
+2025-09-21 17:40:03.292 [info] Environments refresh paths discovered: 2352 milliseconds
+2025-09-21 17:40:06.852 [info] Environments refresh finished (event): 5912 milliseconds
+2025-09-21 17:40:06.885 [info] Environment refresh took 5947 milliseconds
+2025-09-21 17:40:06.945 [info] Starting Pylance language server.
+2025-09-21 17:41:27.268 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_article.py
+2025-09-21 17:43:34.119 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_article.py
+2025-09-21 17:45:22.452 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/orchestrator.py
+2025-09-21 17:45:28.032 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/orchestrator.py
+2025-09-21 17:46:55.618 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/orchestrator.py
+2025-09-21 17:47:21.921 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/orchestrator.py
+2025-09-21 17:47:43.298 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/orchestrator.py
+2025-09-21 17:47:50.200 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/orchestrator.py
+2025-09-21 17:51:16.065 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_aggregation.py
+2025-09-21 17:51:33.743 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_aggregation.py
+2025-09-21 17:51:41.052 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_aggregation.py
+2025-09-21 17:51:45.715 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_aggregation.py
+2025-09-21 17:54:16.436 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_aggregation.py
+2025-09-21 17:54:47.784 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_aggregation.py
+2025-09-21 17:55:03.991 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_aggregation.py
+2025-09-21 17:55:30.910 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/orchestrator.py
+2025-09-21 17:56:43.543 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_aggregation.py
+2025-09-21 17:56:52.214 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_aggregation.py
+2025-09-21 17:58:05.876 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_deal.py
+2025-09-21 17:58:50.307 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_deal.py
+2025-09-21 17:59:00.048 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_deal.py
+2025-09-21 17:59:18.345 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_deal.py
+2025-09-21 17:59:20.807 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_deal.py
+2025-09-21 18:00:12.008 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_deal.py
+2025-09-21 18:01:03.851 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_deal.py
+2025-09-21 18:02:21.646 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/orchestrator.py
+2025-09-21 18:02:36.338 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_matching.py
+2025-09-21 18:03:53.931 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_matching.py
+2025-09-21 18:04:19.067 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_matching.py
+2025-09-21 18:04:24.283 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_matching.py
+2025-09-21 18:06:10.925 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_matching.py
+2025-09-21 18:21:50.888 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_matching.py
+2025-09-21 18:23:52.236 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_matching.py
+2025-09-21 18:24:31.665 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_matching.py
+2025-09-21 18:24:46.452 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_matching.py
+2025-09-21 18:25:03.716 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_matching.py
+2025-09-21 18:25:47.522 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/orchestrator.py
+2025-09-21 18:26:15.358 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/orchestrator.py
+2025-09-21 18:26:39.342 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/orchestrator.py
+2025-09-21 18:26:57.752 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/orchestrator.py
+2025-09-21 18:27:13.481 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_deal.py
+2025-09-21 18:27:21.818 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_deal.py
+2025-09-21 18:27:41.408 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_deal.py
+2025-09-21 18:31:45.004 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_deal.py
+2025-09-21 18:32:30.538 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_agregation.py
+2025-09-21 18:33:07.251 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_agregation.py
+2025-09-21 18:33:24.453 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/utils_deal.py
+2025-09-21 18:40:41.974 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/models/deals.py
+2025-09-21 18:57:17.693 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/orchestrator.py
+2025-09-21 18:58:07.712 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/orchestrator.py
+2025-09-21 19:07:50.763 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/orchestrator.py
+2025-09-21 19:08:00.946 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/orchestrator.py
+2025-09-21 19:13:02.206 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/orchestrator.py
+2025-09-21 19:29:52.232 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/db_service.py
+2025-09-21 19:31:07.540 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/db_service.py
+2025-09-21 19:31:34.943 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/db_service.py
+2025-09-21 19:31:57.012 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/db_service.py
+2025-09-21 19:32:10.932 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/db_service.py
+2025-09-21 19:32:54.109 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/db_service.py

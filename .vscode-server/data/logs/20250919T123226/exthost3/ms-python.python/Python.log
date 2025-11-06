@@ -1,0 +1,73 @@
+2025-09-19 19:46:26.893 [info] Telemetry level is off
+2025-09-19 19:46:26.894 [info] Experiments are disabled, only manually opted experiments are active.
+2025-09-19 19:46:26.894 [warning] Dir "/home/ydahbi/base_deals/.pixi/envs" is not watchable (directory does not exist)
+2025-09-19 19:46:32.340 [info] Skipping ActivatedEnv Detection:  process.env.VSCODE_CLI !== '1'
+2025-09-19 19:46:32.779 [info] > ./.venv/bin/python -I ~/.vscode-server/extensions/ms-python.python-2025.14.0-linux-x64/python_files/get_output_via_markers.py ~/.vscode-server/extensions/ms-python.python-2025.14.0-linux-x64/python_files/interpreterInfo.py
+2025-09-19 19:46:32.867 [info] Python interpreter path: ./.venv/bin/python
+2025-09-19 19:46:33.501 [info] > pyenv which python
+2025-09-19 19:46:33.501 [info] cwd: .
+2025-09-19 19:46:40.938 [info] > conda info --json
+2025-09-19 19:46:44.570 [info] Starting Pylance language server.
+2025-09-19 19:48:00.540 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/orchestrator.py
+2025-09-19 19:48:31.716 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/schemas/deals.py
+2025-09-19 19:53:41.282 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/schemas/deals.py
+2025-09-19 19:59:18.489 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/orchestrator.py
+2025-09-19 20:00:45.166 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/orchestrator.py
+2025-09-19 20:04:58.573 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/orchestrator.py
+2025-09-19 20:12:14.499 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/aggregation.py
+2025-09-19 20:13:11.291 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/aggregation.py
+2025-09-19 20:19:23.560 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/orchestrator.py
+2025-09-19 20:31:53.671 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/orchestrator.py
+2025-09-19 20:44:25.752 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/orchestrator.py
+2025-09-19 20:49:15.774 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/aggregation.py
+2025-09-19 20:49:22.417 [info] Starting Environment refresh
+2025-09-19 20:49:22.417 [info] Searching for interpreters in posix paths locator
+2025-09-19 20:49:22.429 [info] Searching for pyenv environments
+2025-09-19 20:49:22.429 [info] Searching for conda environments
+2025-09-19 20:49:22.430 [info] Searching for global virtual environments
+2025-09-19 20:49:22.430 [info] Searching for custom virtual environments
+2025-09-19 20:49:22.557 [info] pyenv is not installed
+2025-09-19 20:49:22.558 [info] Finished searching for pyenv environments: 130 milliseconds
+2025-09-19 20:49:22.559 [info] Finished searching for custom virtual envs: 129 milliseconds
+2025-09-19 20:49:22.574 [info] > hatch env show --json
+2025-09-19 20:49:22.575 [info] cwd: .
+2025-09-19 20:49:22.625 [info] Finished searching for global virtual envs: 197 milliseconds
+2025-09-19 20:49:22.732 [info] Found: /bin/python3 --> /bin/python3.11
+2025-09-19 20:49:22.770 [info] Found: /bin/python3.11 --> /bin/python3.11
+2025-09-19 20:49:22.926 [info] Found: /usr/bin/python3 --> /usr/bin/python3.11
+2025-09-19 20:49:22.930 [info] Found: /usr/bin/python3.11 --> /usr/bin/python3.11
+2025-09-19 20:49:23.044 [info] Finished searching for interpreters in posix paths locator: 628 milliseconds
+2025-09-19 20:49:23.044 [info] > /bin/python3 -I ~/.vscode-server/extensions/ms-python.python-2025.14.0-linux-x64/python_files/get_output_via_markers.py ~/.vscode-server/extensions/ms-python.python-2025.14.0-linux-x64/python_files/interpreterInfo.py
+2025-09-19 20:49:23.060 [info] > /usr/bin/python3 -I ~/.vscode-server/extensions/ms-python.python-2025.14.0-linux-x64/python_files/get_output_via_markers.py ~/.vscode-server/extensions/ms-python.python-2025.14.0-linux-x64/python_files/interpreterInfo.py
+2025-09-19 20:49:23.060 [info] Environments refresh paths discovered (event): 657 milliseconds
+2025-09-19 20:49:23.060 [info] Environments refresh paths discovered: 657 milliseconds
+2025-09-19 20:49:23.129 [info] Environments refresh finished (event): 726 milliseconds
+2025-09-19 20:49:23.148 [info] Environment refresh took 746 milliseconds
+2025-09-19 20:49:23.214 [info] > . ./.venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode-server/extensions/ms-python.python-2025.14.0-linux-x64/python_files/printEnvVariables.py
+2025-09-19 20:49:23.214 [info] shell: bash
+2025-09-19 20:49:23.255 [info] > . ./.venv/bin/activate && echo 'e8b39361-0157-4923-80e1-22d70d46dee6' && python ~/.vscode-server/extensions/ms-python.python-2025.14.0-linux-x64/python_files/printEnvVariables.py
+2025-09-19 20:49:23.255 [info] shell: bash
+2025-09-19 20:49:27.517 [info] Running installed packages checker:  {
+  id: '/home/ydahbi/base_deals/.venv/bin/python',
+  sysPrefix: '/home/ydahbi/base_deals/.venv',
+  envType: 'Venv',
+  envName: '.venv',
+  envPath: '/home/ydahbi/base_deals/.venv',
+  path: '/home/ydahbi/base_deals/.venv/bin/python',
+  architecture: 3,
+  sysVersion: '3.11.2 (main, Nov 30 2024, 21:22:50) [GCC 12.2.0]',
+  version: {
+    raw: '3.11.2',
+    major: 3,
+    minor: 11,
+    patch: 2,
+    build: [],
+    prerelease: [ 'final', '0' ]
+  },
+  displayName: "Python 3.11.2 ('.venv')",
+  detailedDisplayName: "Python 3.11.2 ('.venv': venv)",
+  type: 'Virtual'
+} /home/ydahbi/.vscode-server/extensions/ms-python.python-2025.14.0-linux-x64/python_files/installed_check.py /home/ydahbi/base_deals/requirements.txt
+2025-09-19 20:49:27.517 [info] > ./.venv/bin/python ~/.vscode-server/extensions/ms-python.python-2025.14.0-linux-x64/python_files/installed_check.py ./requirements.txt
+2025-09-19 20:49:39.681 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/service/db_service.py
+2025-09-19 20:50:21.677 [info] Discover tests for workspace name: base_deals - uri: /home/ydahbi/base_deals/app/utils/aggregation.py

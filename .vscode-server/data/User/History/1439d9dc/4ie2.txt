@@ -1,0 +1,2 @@
+Give me an exhaustive list of all the information present in this image. Indicate everything that is visible, whether it is text, objects, data, symbols, or any other element. Do not make any interpretation, just extract what is displayed.
+
